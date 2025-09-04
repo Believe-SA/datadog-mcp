@@ -6,7 +6,7 @@ This document summarizes the minimal Go tests implemented for the DataDog MCP se
 
 ### 📁 **Test Structure**
 
-```
+```bash
 internal/
 ├── client/
 │   └── client_test.go          # DataDog client tests
@@ -22,19 +22,23 @@ internal/
 ### 🧪 **Test Coverage**
 
 #### **Client Tests** (`internal/client/client_test.go`)
+
 - ✅ `TestNewDataDogClient` - Tests client creation with API key
 - ✅ `TestNewDataDogClientWithAppKey` - Tests client creation with app key
 - ✅ `TestMinFunction` - Tests the min helper function
 
 #### **Dashboard Tool Tests** (`internal/tools/dashboards_test.go`)
+
 - ✅ `TestListDashboardsArgs` - Tests dashboard listing arguments
 - ✅ `TestGetDashboardArgs` - Tests dashboard retrieval arguments
 
 #### **Event Tool Tests** (`internal/tools/events_test.go`)
+
 - ✅ `TestListEventsArgs` - Tests event listing with time range and filters
 - ✅ `TestCreateEventArgs` - Tests event creation arguments
 
 #### **Type Tests** (`internal/types/types_test.go`)
+
 - ✅ `TestListDashboardsArgs` - Tests dashboard argument types
 - ✅ `TestGetDashboardArgs` - Tests dashboard ID validation
 - ✅ `TestListEventsArgs` - Tests event listing argument types
@@ -43,6 +47,7 @@ internal/
 ### 🛠️ **Test Utilities**
 
 **`internal/testutil/testutil.go`** provides shared helper functions:
+
 - `StringPtr(s string) *string` - Creates string pointers for optional fields
 - `Int64Ptr(i int64) *int64` - Creates int64 pointers for optional fields
 
@@ -60,7 +65,7 @@ go test ./internal/types
 
 ### 📊 **Test Results**
 
-```
+```bash
 === RUN   TestNewDataDogClient
 --- PASS: TestNewDataDogClient (0.00s)
 === RUN   TestNewDataDogClientWithAppKey
@@ -93,12 +98,14 @@ PASS
 ### 🎯 **Test Philosophy**
 
 These are **minimal, focused tests** that verify:
+
 1. **Type Safety** - Argument types work correctly
 2. **Client Creation** - DataDog client initializes properly
 3. **Data Validation** - Required fields are handled correctly
 4. **Optional Fields** - Pointer types work as expected
 
 The tests are designed to be:
+
 - **Fast** - No external API calls
 - **Reliable** - No flaky behavior
 - **Maintainable** - Easy to understand and modify
