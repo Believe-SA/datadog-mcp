@@ -1,0 +1,5 @@
+[tools]
+cocogitto = "latest"
+node = "latest"
+pdm = "latest"
+python = "latest"
