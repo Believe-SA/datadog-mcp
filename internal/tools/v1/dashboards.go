@@ -1,5 +1,5 @@
-// internal/tools/dashboards.go
-package tools
+// internal/tools/v1/dashboards.go
+package v1
 
 import (
 	"context"
@@ -15,7 +15,7 @@ import (
 
 // ListDashboards lists all dashboards in DataDog
 func ListDashboards(ctx context.Context, client *client.DataDogClient, args types.ListDashboardsArgs) (*mcp.CallToolResult, any, error) {
-	log.Printf("🔍 Calling DataDog API: ListDashboards with filter: %v", args.Filter)
+	log.Printf("🔍 Calling DataDog API v1: ListDashboards with filter: %v", args.Filter)
 
 	// Call the real DataDog API
 	resp, err := client.Client.ListDashboardsWithResponse(ctx, &v1.ListDashboardsParams{})
@@ -77,7 +77,7 @@ func ListDashboards(ctx context.Context, client *client.DataDogClient, args type
 
 // GetDashboard gets details of a specific dashboard
 func GetDashboard(ctx context.Context, client *client.DataDogClient, args types.GetDashboardArgs) (*mcp.CallToolResult, any, error) {
-	log.Printf("🔍 Calling DataDog API: GetDashboard with ID: %s", args.DashboardID)
+	log.Printf("🔍 Calling DataDog API v1: GetDashboard with ID: %s", args.DashboardID)
 	log.Printf("🔍 Request context: %+v", ctx)
 
 	// Call the real DataDog API

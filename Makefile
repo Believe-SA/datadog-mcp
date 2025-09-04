@@ -82,8 +82,15 @@ clean:
 	@rm -f $(BINARY_NAME)
 	@echo "Clean complete"
 
-# Clean everything (schemas and build artifacts)
-clean-all: clean-schemas clean
+# Clean split OpenAPI files
+clean-split:
+	@echo "Cleaning split OpenAPI files..."
+	@rm -rf schemas/v1/split
+	@rm -rf schemas/v2/split
+	@echo "Split files cleaned"
+
+# Clean everything (schemas, split files, and build artifacts)
+clean-all: clean-schemas clean-split clean
 
 # Run tests
 test:
@@ -191,13 +198,19 @@ lint: install-go-tools
 	fi
 
 # Install all development tools
-install-dev-tools: install-go-tools install-oapi-codegen
+install-dev-tools: install-go-tools install-oapi-codegen install-redocly
 	@echo "✅ All development tools installed"
 
 # Install oapi-codegen tool
 install-oapi-codegen:
 	@echo "Installing oapi-codegen tool..."
 	go install github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen@latest
+
+# Install redocly CLI tool
+install-redocly:
+	@echo "Installing redocly CLI tool..."
+	npm install -g @redocly/cli@latest
+	@echo "✅ redocly CLI installed"
 
 # Generate API client code from DataDog schemas
 generate: generate-v1 generate-v2
@@ -215,6 +228,26 @@ generate-v2: install-oapi-codegen download-schemas
 	# @mkdir -p internal/api/v2
 	# oapi-codegen -generate types,client -package v2 $(V2_FILE) > internal/api/v2/client.gen.go
 	@echo "API client code for DataDog API v2 not generated"
+
+# Split OpenAPI specifications into smaller files
+split: split-v1 split-v2
+	@echo "OpenAPI specifications split:"
+	@echo "  - schemas/v1/split/ (DataDog API v1 split files)"
+	@echo "  - schemas/v2/split/ (DataDog API v2 split files)"
+
+# Split DataDog API v1 OpenAPI specification
+split-v1: install-redocly
+	@echo "Splitting DataDog API v1 OpenAPI specification..."
+	@mkdir -p schemas/v1/split
+	redocly split $(V1_FILE) --outDir schemas/v1/split/
+	@echo "✅ DataDog API v1 OpenAPI split completed"
+
+# Split DataDog API v2 OpenAPI specification
+split-v2: install-redocly
+	@echo "Splitting DataDog API v2 OpenAPI specification..."
+	@mkdir -p schemas/v2/split
+	redocly split $(V2_FILE) --outDir schemas/v2/split/
+	@echo "✅ DataDog API v2 OpenAPI split completed"
 
 # Build Docker image
 docker-build:
@@ -328,7 +361,8 @@ help:
 	@echo "  \033[1;32mbuild-local\033[0m      - Build for current platform"
 	@echo "  \033[1;32mbuild-all\033[0m        - Build for multiple platforms"
 	@echo "  \033[1;32mclean\033[0m            - Remove build artifacts"
-	@echo "  \033[1;32mclean-all\033[0m        - Remove schemas and build artifacts"
+	@echo "  \033[1;32mclean-split\033[0m      - Remove split OpenAPI files"
+	@echo "  \033[1;32mclean-all\033[0m        - Remove schemas, split files, and build artifacts"
 	@echo ""
 	@echo "\033[1;33mTesting:\033[0m"
 	@echo "  \033[1;32mtest\033[0m             - Run tests"
@@ -343,6 +377,12 @@ help:
 	@echo "\033[1;33mCode Generation:\033[0m"
 	@echo "  \033[1;32mgenerate\033[0m         - Generate API client code from DataDog schemas"
 	@echo "  \033[1;32minstall-oapi-codegen\033[0m - Install oapi-codegen tool"
+	@echo ""
+	@echo "\033[1;33mOpenAPI Management:\033[0m"
+	@echo "  \033[1;32msplit\033[0m            - Split OpenAPI specs into smaller files"
+	@echo "  \033[1;32msplit-v1\033[0m         - Split DataDog API v1 OpenAPI spec"
+	@echo "  \033[1;32msplit-v2\033[0m         - Split DataDog API v2 OpenAPI spec"
+	@echo "  \033[1;32minstall-redocly\033[0m  - Install redocly CLI tool"
 	@echo ""
 	@echo "\033[1;33mDependencies:\033[0m"
 	@echo "  \033[1;32mdeps\033[0m             - Install dependencies"

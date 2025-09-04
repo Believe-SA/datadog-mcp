@@ -80,4 +80,3 @@ func TestCreateEventArgs(t *testing.T) {
 		t.Errorf("Expected second tag to be 'team:backend', got '%s'", args.Tags[1])
 	}
 }
-

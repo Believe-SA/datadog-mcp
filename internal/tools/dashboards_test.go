@@ -33,4 +33,3 @@ func TestGetDashboardArgs(t *testing.T) {
 		t.Errorf("Expected DashboardID to be 'test-dashboard-123', got '%s'", args.DashboardID)
 	}
 }
-

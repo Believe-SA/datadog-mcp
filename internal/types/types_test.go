@@ -83,4 +83,3 @@ func TestCreateEventArgs(t *testing.T) {
 		t.Errorf("Expected 2 tags, got %d", len(args.Tags))
 	}
 }
-

@@ -1,6 +1,6 @@
 # DataDog MCP Server - Available Tools
 
-This document lists all the tools that can be implemented in the DataDog MCP server based on the DataDog API v1 specification.
+This document lists all the tools that can be implemented in the DataDog MCP server, organized by API version. Tools are prefixed with their API version (e.g., `v1_`, `v2_`) to ensure clear segregation and avoid conflicts.
 
 ## Implementation Status Legend
 
@@ -11,29 +11,29 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 
 ---
 
-## 📊 **Dashboard Tools**
+## 📊 **Dashboard Tools (API v1)**
 
-### ✅ list_dashboards
+### ✅ v1_list_dashboards
 
-**Retrieve a list of dashboards from DataDog.**
+**Retrieve a list of dashboards from DataDog (API v1).**
 
 - **Inputs:**
   - `filter` (optional string): Filter dashboards by name or tag
 - **Returns:** Array of dashboards with URL references
 - **API Method:** `ListDashboardsWithResponse`
 
-### ✅ get_dashboard
+### ✅ v1_get_dashboard
 
-**Retrieve a specific dashboard from DataDog.**
+**Retrieve a specific dashboard from DataDog (API v1).**
 
 - **Inputs:**
   - `dashboard_id` (string): ID of the dashboard to fetch
 - **Returns:** Dashboard details including title, widgets, etc.
 - **API Method:** `GetDashboardWithResponse`
 
-### ❌ create_dashboard
+### ❌ v1_create_dashboard
 
-**Create a new dashboard in DataDog.**
+**Create a new dashboard in DataDog (API v1).**
 
 - **Inputs:**
   - `title` (string): Dashboard title
@@ -42,9 +42,9 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 - **Returns:** Created dashboard details
 - **API Method:** `CreateDashboardWithResponse`
 
-### ❌ update_dashboard
+### ❌ v1_update_dashboard
 
-**Update an existing dashboard in DataDog.**
+**Update an existing dashboard in DataDog (API v1).**
 
 - **Inputs:**
   - `dashboard_id` (string): ID of the dashboard to update
@@ -64,11 +64,11 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 
 ---
 
-## 📅 **Event Tools**
+## 📅 **Event Tools (API v1)**
 
-### ✅ list_events
+### ✅ v1_list_events
 
-**List events from DataDog.**
+**List events from DataDog (API v1).**
 
 - **Inputs:**
   - `start` (optional number): Start time in epoch seconds
@@ -78,9 +78,9 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 - **Returns:** Array of matching events
 - **API Method:** `ListEventsWithResponse`
 
-### ✅ create_event
+### ✅ v1_create_event
 
-**Create a new event in DataDog.**
+**Create a new event in DataDog (API v1).**
 
 - **Inputs:**
   - `title` (string): Event title
@@ -411,9 +411,9 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 
 ## 🔧 **Utility Tools**
 
-### ✅ test_connection
+### ✅ v1_test_connection
 
-**Test DataDog API connectivity and authentication.**
+**Test DataDog API v1 connectivity and authentication.**
 
 - **Inputs:** None
 - **Returns:** Connection status and authentication confirmation
@@ -425,13 +425,13 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 
 | Category | Implemented | Not Implemented | Total |
 |----------|-------------|-----------------|-------|
-| **Dashboard** | 2 | 3 | 5 |
-| **Event** | 2 | 1 | 3 |
-| **Monitor** | 0 | 5 | 5 |
-| **Metrics** | 0 | 4 | 4 |
-| **Host** | 0 | 4 | 4 |
-| **Downtime** | 0 | 4 | 4 |
-| **Log** | 0 | 3 | 3 |
+| **Dashboard (v1)** | 2 | 3 | 5 |
+| **Event (v1)** | 2 | 1 | 3 |
+| **Monitor (v1)** | 0 | 5 | 5 |
+| **Metrics (v1)** | 0 | 4 | 4 |
+| **Host (v1)** | 0 | 4 | 4 |
+| **Downtime (v1)** | 0 | 4 | 4 |
+| **Log (v1)** | 0 | 3 | 3 |
 | **Trace** | 0 | 1 | 1 |
 | **RUM** | 0 | 5 | 5 |
 | **Utility** | 1 | 0 | 1 |
@@ -450,9 +450,19 @@ This document lists all the tools that can be implemented in the DataDog MCP ser
 
 ---
 
+## 🚀 **Future API v2 Support**
+
+The codebase is structured to support multiple API versions:
+
+- **Current Implementation**: All tools use DataDog API v1 with `v1_` prefix
+- **Future v2 Support**: Tools will be prefixed with `v2_` when implemented
+- **Namespace Structure**: Code is organized in `internal/tools/v1/` and future `internal/tools/v2/`
+- **Clear Segregation**: No conflicts between API versions, allowing both to coexist
+
 ## 📝 **Notes**
 
 - **v1 API Limitation:** RUM and Trace tools require the DataDog API v2
 - **Current Focus:** The implemented tools cover the most commonly used DataDog operations
 - **Modular Design:** The refactored code structure makes it easy to add new tools by concern
 - **Testing:** All implemented tools have corresponding test coverage
+- **Version Prefixing:** All tools are prefixed with their API version for clear identification

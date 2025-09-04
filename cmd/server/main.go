@@ -7,7 +7,7 @@ import (
 	"os"
 
 	"github.com/chussenot/datadog-mcp/internal/client"
-	"github.com/chussenot/datadog-mcp/internal/tools"
+	v1 "github.com/chussenot/datadog-mcp/internal/tools/v1"
 	"github.com/chussenot/datadog-mcp/internal/types"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
@@ -48,44 +48,44 @@ func main() {
 		Version: "1.0.0",
 	}, opts)
 
-	log.Println("📝 Registering DataDog tools...")
+	log.Println("📝 Registering DataDog v1 tools...")
 
 	// Register dashboard tools
 	mcp.AddTool(server, &mcp.Tool{
-		Name:        "list_dashboards",
-		Description: "List all dashboards in DataDog",
+		Name:        "v1_list_dashboards",
+		Description: "List all dashboards in DataDog (API v1)",
 	}, func(ctx context.Context, req *mcp.CallToolRequest, args types.ListDashboardsArgs) (*mcp.CallToolResult, any, error) {
-		return tools.ListDashboards(ctx, ddClient, args)
+		return v1.ListDashboards(ctx, ddClient, args)
 	})
 
 	mcp.AddTool(server, &mcp.Tool{
-		Name:        "get_dashboard",
-		Description: "Get details of a specific dashboard",
+		Name:        "v1_get_dashboard",
+		Description: "Get details of a specific dashboard (API v1)",
 	}, func(ctx context.Context, req *mcp.CallToolRequest, args types.GetDashboardArgs) (*mcp.CallToolResult, any, error) {
-		return tools.GetDashboard(ctx, ddClient, args)
+		return v1.GetDashboard(ctx, ddClient, args)
 	})
 
 	// Register event tools
 	mcp.AddTool(server, &mcp.Tool{
-		Name:        "list_events",
-		Description: "List events from DataDog",
+		Name:        "v1_list_events",
+		Description: "List events from DataDog (API v1)",
 	}, func(ctx context.Context, req *mcp.CallToolRequest, args types.ListEventsArgs) (*mcp.CallToolResult, any, error) {
-		return tools.ListEvents(ctx, ddClient, args)
+		return v1.ListEvents(ctx, ddClient, args)
 	})
 
 	mcp.AddTool(server, &mcp.Tool{
-		Name:        "create_event",
-		Description: "Create a new event in DataDog",
+		Name:        "v1_create_event",
+		Description: "Create a new event in DataDog (API v1)",
 	}, func(ctx context.Context, req *mcp.CallToolRequest, args types.CreateEventArgs) (*mcp.CallToolResult, any, error) {
-		return tools.CreateEvent(ctx, ddClient, args)
+		return v1.CreateEvent(ctx, ddClient, args)
 	})
 
 	// Register connection test tool
 	mcp.AddTool(server, &mcp.Tool{
-		Name:        "test_connection",
-		Description: "Test DataDog API connectivity and authentication",
+		Name:        "v1_test_connection",
+		Description: "Test DataDog API v1 connectivity and authentication",
 	}, func(ctx context.Context, req *mcp.CallToolRequest, args struct{}) (*mcp.CallToolResult, any, error) {
-		return tools.TestConnection(ctx, ddClient)
+		return v1.TestConnection(ctx, ddClient)
 	})
 
 	log.Println("✅ DataDog tools registered successfully")

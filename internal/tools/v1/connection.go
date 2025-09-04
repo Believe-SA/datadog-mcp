@@ -1,5 +1,5 @@
-// internal/tools/connection.go
-package tools
+// internal/tools/v1/connection.go
+package v1
 
 import (
 	"context"
@@ -14,7 +14,7 @@ import (
 
 // TestConnection tests DataDog API connectivity and authentication
 func TestConnection(ctx context.Context, client *client.DataDogClient) (*mcp.CallToolResult, any, error) {
-	log.Printf("🧪 Testing DataDog API connection...")
+	log.Printf("🧪 Testing DataDog API v1 connection...")
 
 	// Try to list dashboards as a simple connectivity test
 	resp, err := client.Client.ListDashboardsWithResponse(ctx, &v1.ListDashboardsParams{})
@@ -56,7 +56,7 @@ func TestConnection(ctx context.Context, client *client.DataDogClient) (*mcp.Cal
 	log.Printf("✅ Connection test successful!")
 	result := map[string]interface{}{
 		"status":      "success",
-		"message":     "DataDog API connection is working",
+		"message":     "DataDog API v1 connection is working",
 		"status_code": resp.StatusCode(),
 		"headers":     resp.HTTPResponse.Header,
 	}

@@ -1,5 +1,5 @@
-// internal/tools/events.go
-package tools
+// internal/tools/v1/events.go
+package v1
 
 import (
 	"context"
@@ -41,7 +41,7 @@ func ListEvents(ctx context.Context, client *client.DataDogClient, args types.Li
 		params.Tags = args.Tags
 	}
 
-	log.Printf("🔍 Calling DataDog API: ListEvents with params: %+v", params)
+	log.Printf("🔍 Calling DataDog API v1: ListEvents with params: %+v", params)
 	resp, err := client.Client.ListEventsWithResponse(ctx, params)
 	if err != nil {
 		log.Printf("❌ API call error: %v", err)
@@ -109,7 +109,7 @@ func CreateEvent(ctx context.Context, client *client.DataDogClient, args types.C
 		Tags:     &args.Tags,
 	}
 
-	log.Printf("🔍 Calling DataDog API: CreateEvent with title: %s", args.Title)
+	log.Printf("🔍 Calling DataDog API v1: CreateEvent with title: %s", args.Title)
 	resp, err := client.Client.CreateEventWithResponse(ctx, event)
 	if err != nil {
 		log.Printf("❌ API call error: %v", err)

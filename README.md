@@ -62,16 +62,19 @@ DataDog is a leading observability platform that provides:
 
 - **[Available Tools](docs/tools.md)** - Complete list of implementable DataDog tools
 - **[Test Documentation](docs/tests.md)** - Test coverage and implementation details
+- **[OpenAPI Splitting](docs/openapi-splitting.md)** - How to split large OpenAPI specifications
 
 ## 🛠️ Available Tools
 
 Currently implemented tools include:
 
-- **Dashboard Management**: List and retrieve dashboards
-- **Event Management**: Create and list events
-- **Connection Testing**: Verify API connectivity
-- **Monitor Management**: (Coming soon)
-- **Metrics & Logs**: (Coming soon)
+- **Dashboard Management (v1)**: `v1_list_dashboards`, `v1_get_dashboard`
+- **Event Management (v1)**: `v1_list_events`, `v1_create_event`
+- **Connection Testing (v1)**: `v1_test_connection`
+- **Monitor Management (v1)**: (Coming soon)
+- **Metrics & Logs (v1)**: (Coming soon)
+
+All tools are prefixed with their API version (e.g., `v1_`, `v2_`) for clear segregation and future v2 API support.
 
 See [docs/tools.md](docs/tools.md) for the complete list and implementation status.
 
@@ -87,6 +90,19 @@ make test
 # Generate API client
 make generate
 
+# Split OpenAPI specifications
+make split
+
 # Build and test
 make build
 ```
+
+### OpenAPI Management
+
+The project includes tools for managing large OpenAPI specifications:
+
+- **Split Specifications**: Break down large OpenAPI files into smaller, manageable pieces
+- **Code Generation**: Generate Go client code from OpenAPI specifications
+- **Version Support**: Separate handling for DataDog API v1 and v2
+
+See [OpenAPI Splitting Guide](docs/openapi-splitting.md) for detailed usage.
