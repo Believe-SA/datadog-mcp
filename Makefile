@@ -170,7 +170,7 @@ install-go-tools:
 	@echo "Installing goimports..."
 	go install golang.org/x/tools/cmd/goimports@latest
 	@echo "Installing gocyclo..."
-	go install github.com/fzipp/gocyclo@latest
+	go install github.com/fzipp/gocyclo/cmd/gocyclo@latest
 	@echo "Installing golangci-lint..."
 	go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
 	@echo "✅ Go linting tools installed"

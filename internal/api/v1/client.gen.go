@@ -39554,7 +39554,7 @@ type ClientWithResponsesInterface interface {
 	CreateMonitorWithResponse(ctx context.Context, body CreateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateMonitorResponse, error)
 
 	// CheckCanDeleteMonitorWithResponse request
-	CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorResponse, error)
+	CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorHTTPResponse, error)
 
 	// SearchMonitorGroupsWithResponse request
 	SearchMonitorGroupsWithResponse(ctx context.Context, params *SearchMonitorGroupsParams, reqEditors ...RequestEditorFn) (*SearchMonitorGroupsResponse, error)
@@ -39671,7 +39671,7 @@ type ClientWithResponsesInterface interface {
 	DeleteSLOTimeframeInBulkWithResponse(ctx context.Context, body DeleteSLOTimeframeInBulkJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResponse, error)
 
 	// CheckCanDeleteSLOWithResponse request
-	CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOResponse, error)
+	CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOHTTPResponse, error)
 
 	// ListSLOCorrectionWithResponse request
 	ListSLOCorrectionWithResponse(ctx context.Context, params *ListSLOCorrectionParams, reqEditors ...RequestEditorFn) (*ListSLOCorrectionResponse, error)
@@ -39693,7 +39693,7 @@ type ClientWithResponsesInterface interface {
 	UpdateSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, body UpdateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResponse, error)
 
 	// SearchSLOWithResponse request
-	SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOResponse, error)
+	SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOHTTPResponse, error)
 
 	// DeleteSLOWithResponse request
 	DeleteSLOWithResponse(ctx context.Context, sloId string, params *DeleteSLOParams, reqEditors ...RequestEditorFn) (*DeleteSLOResponse, error)
@@ -42817,7 +42817,7 @@ func (r CreateMonitorResponse) StatusCode() int {
 	return 0
 }
 
-type CheckCanDeleteMonitorResponse struct {
+type CheckCanDeleteMonitorHTTPResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *CheckCanDeleteMonitorResponse
@@ -42828,7 +42828,7 @@ type CheckCanDeleteMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CheckCanDeleteMonitorResponse) Status() string {
+func (r CheckCanDeleteMonitorHTTPResponse) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42836,7 +42836,7 @@ func (r CheckCanDeleteMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CheckCanDeleteMonitorResponse) StatusCode() int {
+func (r CheckCanDeleteMonitorHTTPResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -43602,7 +43602,7 @@ func (r DeleteSLOTimeframeInBulkResponse) StatusCode() int {
 	return 0
 }
 
-type CheckCanDeleteSLOResponse struct {
+type CheckCanDeleteSLOHTTPResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *CheckCanDeleteSLOResponse
@@ -43613,7 +43613,7 @@ type CheckCanDeleteSLOResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CheckCanDeleteSLOResponse) Status() string {
+func (r CheckCanDeleteSLOHTTPResponse) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43621,7 +43621,7 @@ func (r CheckCanDeleteSLOResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CheckCanDeleteSLOResponse) StatusCode() int {
+func (r CheckCanDeleteSLOHTTPResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -43753,7 +43753,7 @@ func (r UpdateSLOCorrectionResponse) StatusCode() int {
 	return 0
 }
 
-type SearchSLOResponse struct {
+type SearchSLOHTTPResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SearchSLOResponse
@@ -43763,7 +43763,7 @@ type SearchSLOResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SearchSLOResponse) Status() string {
+func (r SearchSLOHTTPResponse) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43771,7 +43771,7 @@ func (r SearchSLOResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SearchSLOResponse) StatusCode() int {
+func (r SearchSLOHTTPResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -47351,7 +47351,7 @@ func (c *ClientWithResponses) CreateMonitorWithResponse(ctx context.Context, bod
 }
 
 // CheckCanDeleteMonitorWithResponse request returning *CheckCanDeleteMonitorResponse
-func (c *ClientWithResponses) CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorResponse, error) {
+func (c *ClientWithResponses) CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorHTTPResponse, error) {
 	rsp, err := c.CheckCanDeleteMonitor(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -47726,7 +47726,7 @@ func (c *ClientWithResponses) DeleteSLOTimeframeInBulkWithResponse(ctx context.C
 }
 
 // CheckCanDeleteSLOWithResponse request returning *CheckCanDeleteSLOResponse
-func (c *ClientWithResponses) CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOResponse, error) {
+func (c *ClientWithResponses) CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOHTTPResponse, error) {
 	rsp, err := c.CheckCanDeleteSLO(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -47796,7 +47796,7 @@ func (c *ClientWithResponses) UpdateSLOCorrectionWithResponse(ctx context.Contex
 }
 
 // SearchSLOWithResponse request returning *SearchSLOResponse
-func (c *ClientWithResponses) SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOResponse, error) {
+func (c *ClientWithResponses) SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOHTTPResponse, error) {
 	rsp, err := c.SearchSLO(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
@@ -54042,14 +54042,14 @@ func ParseCreateMonitorResponse(rsp *http.Response) (*CreateMonitorResponse, err
 }
 
 // ParseCheckCanDeleteMonitorResponse parses an HTTP response from a CheckCanDeleteMonitorWithResponse call
-func ParseCheckCanDeleteMonitorResponse(rsp *http.Response) (*CheckCanDeleteMonitorResponse, error) {
+func ParseCheckCanDeleteMonitorResponse(rsp *http.Response) (*CheckCanDeleteMonitorHTTPResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CheckCanDeleteMonitorResponse{
+	response := &CheckCanDeleteMonitorHTTPResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55569,14 +55569,14 @@ func ParseDeleteSLOTimeframeInBulkResponse(rsp *http.Response) (*DeleteSLOTimefr
 }
 
 // ParseCheckCanDeleteSLOResponse parses an HTTP response from a CheckCanDeleteSLOWithResponse call
-func ParseCheckCanDeleteSLOResponse(rsp *http.Response) (*CheckCanDeleteSLOResponse, error) {
+func ParseCheckCanDeleteSLOResponse(rsp *http.Response) (*CheckCanDeleteSLOHTTPResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CheckCanDeleteSLOResponse{
+	response := &CheckCanDeleteSLOHTTPResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55858,14 +55858,14 @@ func ParseUpdateSLOCorrectionResponse(rsp *http.Response) (*UpdateSLOCorrectionR
 }
 
 // ParseSearchSLOResponse parses an HTTP response from a SearchSLOWithResponse call
-func ParseSearchSLOResponse(rsp *http.Response) (*SearchSLOResponse, error) {
+func ParseSearchSLOResponse(rsp *http.Response) (*SearchSLOHTTPResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SearchSLOResponse{
+	response := &SearchSLOHTTPResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
