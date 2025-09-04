@@ -39101,900 +39101,900 @@ func WithBaseURL(baseURL string) ClientOption {
 // ClientWithResponsesInterface is the interface specification for the client with responses above.
 type ClientWithResponsesInterface interface {
 	// GetIPRangesWithResponse request
-	GetIPRangesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetIPRangesResponse, error)
+	GetIPRangesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetIPRangesResp, error)
 
 	// ListAPIKeysWithResponse request
-	ListAPIKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAPIKeysResponse, error)
+	ListAPIKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAPIKeysResp, error)
 
 	// CreateAPIKeyWithBodyWithResponse request with any body
-	CreateAPIKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAPIKeyResponse, error)
+	CreateAPIKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAPIKeyResp, error)
 
-	CreateAPIKeyWithResponse(ctx context.Context, body CreateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAPIKeyResponse, error)
+	CreateAPIKeyWithResponse(ctx context.Context, body CreateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAPIKeyResp, error)
 
 	// DeleteAPIKeyWithResponse request
-	DeleteAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteAPIKeyResponse, error)
+	DeleteAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteAPIKeyResp, error)
 
 	// GetAPIKeyWithResponse request
-	GetAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetAPIKeyResponse, error)
+	GetAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetAPIKeyResp, error)
 
 	// UpdateAPIKeyWithBodyWithResponse request with any body
-	UpdateAPIKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResponse, error)
+	UpdateAPIKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResp, error)
 
-	UpdateAPIKeyWithResponse(ctx context.Context, key string, body UpdateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResponse, error)
+	UpdateAPIKeyWithResponse(ctx context.Context, key string, body UpdateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResp, error)
 
 	// ListApplicationKeysWithResponse request
-	ListApplicationKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListApplicationKeysResponse, error)
+	ListApplicationKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListApplicationKeysResp, error)
 
 	// CreateApplicationKeyWithBodyWithResponse request with any body
-	CreateApplicationKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResponse, error)
+	CreateApplicationKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResp, error)
 
-	CreateApplicationKeyWithResponse(ctx context.Context, body CreateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResponse, error)
+	CreateApplicationKeyWithResponse(ctx context.Context, body CreateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResp, error)
 
 	// DeleteApplicationKeyWithResponse request
-	DeleteApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteApplicationKeyResponse, error)
+	DeleteApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteApplicationKeyResp, error)
 
 	// GetApplicationKeyWithResponse request
-	GetApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetApplicationKeyResponse, error)
+	GetApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetApplicationKeyResp, error)
 
 	// UpdateApplicationKeyWithBodyWithResponse request with any body
-	UpdateApplicationKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResponse, error)
+	UpdateApplicationKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResp, error)
 
-	UpdateApplicationKeyWithResponse(ctx context.Context, key string, body UpdateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResponse, error)
+	UpdateApplicationKeyWithResponse(ctx context.Context, key string, body UpdateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResp, error)
 
 	// SubmitServiceCheckWithBodyWithResponse request with any body
-	SubmitServiceCheckWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResponse, error)
+	SubmitServiceCheckWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResp, error)
 
-	SubmitServiceCheckWithResponse(ctx context.Context, body SubmitServiceCheckJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResponse, error)
+	SubmitServiceCheckWithResponse(ctx context.Context, body SubmitServiceCheckJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResp, error)
 
 	// GetDailyCustomReportsWithResponse request
-	GetDailyCustomReportsWithResponse(ctx context.Context, params *GetDailyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetDailyCustomReportsResponse, error)
+	GetDailyCustomReportsWithResponse(ctx context.Context, params *GetDailyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetDailyCustomReportsResp, error)
 
 	// GetSpecifiedDailyCustomReportsWithResponse request
-	GetSpecifiedDailyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedDailyCustomReportsResponse, error)
+	GetSpecifiedDailyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedDailyCustomReportsResp, error)
 
 	// DeleteDashboardsWithBodyWithResponse request with any body
-	DeleteDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteDashboardsResponse, error)
+	DeleteDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteDashboardsResp, error)
 
-	DeleteDashboardsWithResponse(ctx context.Context, body DeleteDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteDashboardsResponse, error)
+	DeleteDashboardsWithResponse(ctx context.Context, body DeleteDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteDashboardsResp, error)
 
 	// ListDashboardsWithResponse request
-	ListDashboardsWithResponse(ctx context.Context, params *ListDashboardsParams, reqEditors ...RequestEditorFn) (*ListDashboardsResponse, error)
+	ListDashboardsWithResponse(ctx context.Context, params *ListDashboardsParams, reqEditors ...RequestEditorFn) (*ListDashboardsResp, error)
 
 	// RestoreDashboardsWithBodyWithResponse request with any body
-	RestoreDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RestoreDashboardsResponse, error)
+	RestoreDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RestoreDashboardsResp, error)
 
-	RestoreDashboardsWithResponse(ctx context.Context, body RestoreDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*RestoreDashboardsResponse, error)
+	RestoreDashboardsWithResponse(ctx context.Context, body RestoreDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*RestoreDashboardsResp, error)
 
 	// CreateDashboardWithBodyWithResponse request with any body
-	CreateDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardResponse, error)
+	CreateDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardResp, error)
 
-	CreateDashboardWithResponse(ctx context.Context, body CreateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardResponse, error)
+	CreateDashboardWithResponse(ctx context.Context, body CreateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardResp, error)
 
 	// ListDashboardListsWithResponse request
-	ListDashboardListsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListDashboardListsResponse, error)
+	ListDashboardListsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListDashboardListsResp, error)
 
 	// CreateDashboardListWithBodyWithResponse request with any body
-	CreateDashboardListWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardListResponse, error)
+	CreateDashboardListWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardListResp, error)
 
-	CreateDashboardListWithResponse(ctx context.Context, body CreateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardListResponse, error)
+	CreateDashboardListWithResponse(ctx context.Context, body CreateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardListResp, error)
 
 	// DeleteDashboardListWithResponse request
-	DeleteDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*DeleteDashboardListResponse, error)
+	DeleteDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*DeleteDashboardListResp, error)
 
 	// GetDashboardListWithResponse request
-	GetDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*GetDashboardListResponse, error)
+	GetDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*GetDashboardListResp, error)
 
 	// UpdateDashboardListWithBodyWithResponse request with any body
-	UpdateDashboardListWithBodyWithResponse(ctx context.Context, listId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardListResponse, error)
+	UpdateDashboardListWithBodyWithResponse(ctx context.Context, listId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardListResp, error)
 
-	UpdateDashboardListWithResponse(ctx context.Context, listId int64, body UpdateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardListResponse, error)
+	UpdateDashboardListWithResponse(ctx context.Context, listId int64, body UpdateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardListResp, error)
 
 	// CreatePublicDashboardWithBodyWithResponse request with any body
-	CreatePublicDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResponse, error)
+	CreatePublicDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResp, error)
 
-	CreatePublicDashboardWithResponse(ctx context.Context, body CreatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResponse, error)
+	CreatePublicDashboardWithResponse(ctx context.Context, body CreatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResp, error)
 
 	// DeletePublicDashboardWithResponse request
-	DeletePublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*DeletePublicDashboardResponse, error)
+	DeletePublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*DeletePublicDashboardResp, error)
 
 	// GetPublicDashboardWithResponse request
-	GetPublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*GetPublicDashboardResponse, error)
+	GetPublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*GetPublicDashboardResp, error)
 
 	// UpdatePublicDashboardWithBodyWithResponse request with any body
-	UpdatePublicDashboardWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResponse, error)
+	UpdatePublicDashboardWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResp, error)
 
-	UpdatePublicDashboardWithResponse(ctx context.Context, token string, body UpdatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResponse, error)
+	UpdatePublicDashboardWithResponse(ctx context.Context, token string, body UpdatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResp, error)
 
 	// DeletePublicDashboardInvitationWithBodyWithResponse request with any body
-	DeletePublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResponse, error)
+	DeletePublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResp, error)
 
-	DeletePublicDashboardInvitationWithResponse(ctx context.Context, token string, body DeletePublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResponse, error)
+	DeletePublicDashboardInvitationWithResponse(ctx context.Context, token string, body DeletePublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResp, error)
 
 	// GetPublicDashboardInvitationsWithResponse request
-	GetPublicDashboardInvitationsWithResponse(ctx context.Context, token string, params *GetPublicDashboardInvitationsParams, reqEditors ...RequestEditorFn) (*GetPublicDashboardInvitationsResponse, error)
+	GetPublicDashboardInvitationsWithResponse(ctx context.Context, token string, params *GetPublicDashboardInvitationsParams, reqEditors ...RequestEditorFn) (*GetPublicDashboardInvitationsResp, error)
 
 	// SendPublicDashboardInvitationWithBodyWithResponse request with any body
-	SendPublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResponse, error)
+	SendPublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResp, error)
 
-	SendPublicDashboardInvitationWithResponse(ctx context.Context, token string, body SendPublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResponse, error)
+	SendPublicDashboardInvitationWithResponse(ctx context.Context, token string, body SendPublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResp, error)
 
 	// DeleteDashboardWithResponse request
-	DeleteDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*DeleteDashboardResponse, error)
+	DeleteDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*DeleteDashboardResp, error)
 
 	// GetDashboardWithResponse request
-	GetDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*GetDashboardResponse, error)
+	GetDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*GetDashboardResp, error)
 
 	// UpdateDashboardWithBodyWithResponse request with any body
-	UpdateDashboardWithBodyWithResponse(ctx context.Context, dashboardId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardResponse, error)
+	UpdateDashboardWithBodyWithResponse(ctx context.Context, dashboardId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardResp, error)
 
-	UpdateDashboardWithResponse(ctx context.Context, dashboardId string, body UpdateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardResponse, error)
+	UpdateDashboardWithResponse(ctx context.Context, dashboardId string, body UpdateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardResp, error)
 
 	// SubmitDistributionPointsWithBodyWithResponse request with any body
-	SubmitDistributionPointsWithBodyWithResponse(ctx context.Context, params *SubmitDistributionPointsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitDistributionPointsResponse, error)
+	SubmitDistributionPointsWithBodyWithResponse(ctx context.Context, params *SubmitDistributionPointsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitDistributionPointsResp, error)
 
 	// ListDowntimesWithResponse request
-	ListDowntimesWithResponse(ctx context.Context, params *ListDowntimesParams, reqEditors ...RequestEditorFn) (*ListDowntimesResponse, error)
+	ListDowntimesWithResponse(ctx context.Context, params *ListDowntimesParams, reqEditors ...RequestEditorFn) (*ListDowntimesResp, error)
 
 	// CreateDowntimeWithBodyWithResponse request with any body
-	CreateDowntimeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDowntimeResponse, error)
+	CreateDowntimeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDowntimeResp, error)
 
-	CreateDowntimeWithResponse(ctx context.Context, body CreateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDowntimeResponse, error)
+	CreateDowntimeWithResponse(ctx context.Context, body CreateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDowntimeResp, error)
 
 	// CancelDowntimesByScopeWithBodyWithResponse request with any body
-	CancelDowntimesByScopeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResponse, error)
+	CancelDowntimesByScopeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResp, error)
 
-	CancelDowntimesByScopeWithResponse(ctx context.Context, body CancelDowntimesByScopeJSONRequestBody, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResponse, error)
+	CancelDowntimesByScopeWithResponse(ctx context.Context, body CancelDowntimesByScopeJSONRequestBody, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResp, error)
 
 	// CancelDowntimeWithResponse request
-	CancelDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*CancelDowntimeResponse, error)
+	CancelDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*CancelDowntimeResp, error)
 
 	// GetDowntimeWithResponse request
-	GetDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*GetDowntimeResponse, error)
+	GetDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*GetDowntimeResp, error)
 
 	// UpdateDowntimeWithBodyWithResponse request with any body
-	UpdateDowntimeWithBodyWithResponse(ctx context.Context, downtimeId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDowntimeResponse, error)
+	UpdateDowntimeWithBodyWithResponse(ctx context.Context, downtimeId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDowntimeResp, error)
 
-	UpdateDowntimeWithResponse(ctx context.Context, downtimeId int64, body UpdateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDowntimeResponse, error)
+	UpdateDowntimeWithResponse(ctx context.Context, downtimeId int64, body UpdateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDowntimeResp, error)
 
 	// ListEventsWithResponse request
-	ListEventsWithResponse(ctx context.Context, params *ListEventsParams, reqEditors ...RequestEditorFn) (*ListEventsResponse, error)
+	ListEventsWithResponse(ctx context.Context, params *ListEventsParams, reqEditors ...RequestEditorFn) (*ListEventsResp, error)
 
 	// CreateEventWithBodyWithResponse request with any body
-	CreateEventWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateEventResponse, error)
+	CreateEventWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateEventResp, error)
 
-	CreateEventWithResponse(ctx context.Context, body CreateEventJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateEventResponse, error)
+	CreateEventWithResponse(ctx context.Context, body CreateEventJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateEventResp, error)
 
 	// GetEventWithResponse request
-	GetEventWithResponse(ctx context.Context, eventId int64, reqEditors ...RequestEditorFn) (*GetEventResponse, error)
+	GetEventWithResponse(ctx context.Context, eventId int64, reqEditors ...RequestEditorFn) (*GetEventResp, error)
 
 	// GetGraphSnapshotWithResponse request
-	GetGraphSnapshotWithResponse(ctx context.Context, params *GetGraphSnapshotParams, reqEditors ...RequestEditorFn) (*GetGraphSnapshotResponse, error)
+	GetGraphSnapshotWithResponse(ctx context.Context, params *GetGraphSnapshotParams, reqEditors ...RequestEditorFn) (*GetGraphSnapshotResp, error)
 
 	// MuteHostWithBodyWithResponse request with any body
-	MuteHostWithBodyWithResponse(ctx context.Context, hostName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MuteHostResponse, error)
+	MuteHostWithBodyWithResponse(ctx context.Context, hostName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MuteHostResp, error)
 
-	MuteHostWithResponse(ctx context.Context, hostName string, body MuteHostJSONRequestBody, reqEditors ...RequestEditorFn) (*MuteHostResponse, error)
+	MuteHostWithResponse(ctx context.Context, hostName string, body MuteHostJSONRequestBody, reqEditors ...RequestEditorFn) (*MuteHostResp, error)
 
 	// UnmuteHostWithResponse request
-	UnmuteHostWithResponse(ctx context.Context, hostName string, reqEditors ...RequestEditorFn) (*UnmuteHostResponse, error)
+	UnmuteHostWithResponse(ctx context.Context, hostName string, reqEditors ...RequestEditorFn) (*UnmuteHostResp, error)
 
 	// ListHostsWithResponse request
-	ListHostsWithResponse(ctx context.Context, params *ListHostsParams, reqEditors ...RequestEditorFn) (*ListHostsResponse, error)
+	ListHostsWithResponse(ctx context.Context, params *ListHostsParams, reqEditors ...RequestEditorFn) (*ListHostsResp, error)
 
 	// GetHostTotalsWithResponse request
-	GetHostTotalsWithResponse(ctx context.Context, params *GetHostTotalsParams, reqEditors ...RequestEditorFn) (*GetHostTotalsResponse, error)
+	GetHostTotalsWithResponse(ctx context.Context, params *GetHostTotalsParams, reqEditors ...RequestEditorFn) (*GetHostTotalsResp, error)
 
 	// DeleteAWSAccountWithBodyWithResponse request with any body
-	DeleteAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResponse, error)
+	DeleteAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResp, error)
 
-	DeleteAWSAccountWithResponse(ctx context.Context, body DeleteAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResponse, error)
+	DeleteAWSAccountWithResponse(ctx context.Context, body DeleteAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResp, error)
 
 	// ListAWSAccountsWithResponse request
-	ListAWSAccountsWithResponse(ctx context.Context, params *ListAWSAccountsParams, reqEditors ...RequestEditorFn) (*ListAWSAccountsResponse, error)
+	ListAWSAccountsWithResponse(ctx context.Context, params *ListAWSAccountsParams, reqEditors ...RequestEditorFn) (*ListAWSAccountsResp, error)
 
 	// CreateAWSAccountWithBodyWithResponse request with any body
-	CreateAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSAccountResponse, error)
+	CreateAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSAccountResp, error)
 
-	CreateAWSAccountWithResponse(ctx context.Context, body CreateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSAccountResponse, error)
+	CreateAWSAccountWithResponse(ctx context.Context, body CreateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSAccountResp, error)
 
 	// UpdateAWSAccountWithBodyWithResponse request with any body
-	UpdateAWSAccountWithBodyWithResponse(ctx context.Context, params *UpdateAWSAccountParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResponse, error)
+	UpdateAWSAccountWithBodyWithResponse(ctx context.Context, params *UpdateAWSAccountParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResp, error)
 
-	UpdateAWSAccountWithResponse(ctx context.Context, params *UpdateAWSAccountParams, body UpdateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResponse, error)
+	UpdateAWSAccountWithResponse(ctx context.Context, params *UpdateAWSAccountParams, body UpdateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResp, error)
 
 	// ListAvailableAWSNamespacesWithResponse request
-	ListAvailableAWSNamespacesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAvailableAWSNamespacesResponse, error)
+	ListAvailableAWSNamespacesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAvailableAWSNamespacesResp, error)
 
 	// DeleteAWSEventBridgeSourceWithBodyWithResponse request with any body
-	DeleteAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResponse, error)
+	DeleteAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResp, error)
 
-	DeleteAWSEventBridgeSourceWithResponse(ctx context.Context, body DeleteAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResponse, error)
+	DeleteAWSEventBridgeSourceWithResponse(ctx context.Context, body DeleteAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResp, error)
 
 	// ListAWSEventBridgeSourcesWithResponse request
-	ListAWSEventBridgeSourcesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSEventBridgeSourcesResponse, error)
+	ListAWSEventBridgeSourcesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSEventBridgeSourcesResp, error)
 
 	// CreateAWSEventBridgeSourceWithBodyWithResponse request with any body
-	CreateAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResponse, error)
+	CreateAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResp, error)
 
-	CreateAWSEventBridgeSourceWithResponse(ctx context.Context, body CreateAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResponse, error)
+	CreateAWSEventBridgeSourceWithResponse(ctx context.Context, body CreateAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResp, error)
 
 	// DeleteAWSTagFilterWithBodyWithResponse request with any body
-	DeleteAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResponse, error)
+	DeleteAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResp, error)
 
-	DeleteAWSTagFilterWithResponse(ctx context.Context, body DeleteAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResponse, error)
+	DeleteAWSTagFilterWithResponse(ctx context.Context, body DeleteAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResp, error)
 
 	// ListAWSTagFiltersWithResponse request
-	ListAWSTagFiltersWithResponse(ctx context.Context, params *ListAWSTagFiltersParams, reqEditors ...RequestEditorFn) (*ListAWSTagFiltersResponse, error)
+	ListAWSTagFiltersWithResponse(ctx context.Context, params *ListAWSTagFiltersParams, reqEditors ...RequestEditorFn) (*ListAWSTagFiltersResp, error)
 
 	// CreateAWSTagFilterWithBodyWithResponse request with any body
-	CreateAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResponse, error)
+	CreateAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResp, error)
 
-	CreateAWSTagFilterWithResponse(ctx context.Context, body CreateAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResponse, error)
+	CreateAWSTagFilterWithResponse(ctx context.Context, body CreateAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResp, error)
 
 	// CreateNewAWSExternalIDWithBodyWithResponse request with any body
-	CreateNewAWSExternalIDWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResponse, error)
+	CreateNewAWSExternalIDWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResp, error)
 
-	CreateNewAWSExternalIDWithResponse(ctx context.Context, body CreateNewAWSExternalIDJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResponse, error)
+	CreateNewAWSExternalIDWithResponse(ctx context.Context, body CreateNewAWSExternalIDJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResp, error)
 
 	// DeleteAWSLambdaARNWithBodyWithResponse request with any body
-	DeleteAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResponse, error)
+	DeleteAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResp, error)
 
-	DeleteAWSLambdaARNWithResponse(ctx context.Context, body DeleteAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResponse, error)
+	DeleteAWSLambdaARNWithResponse(ctx context.Context, body DeleteAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResp, error)
 
 	// ListAWSLogsIntegrationsWithResponse request
-	ListAWSLogsIntegrationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsIntegrationsResponse, error)
+	ListAWSLogsIntegrationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsIntegrationsResp, error)
 
 	// CreateAWSLambdaARNWithBodyWithResponse request with any body
-	CreateAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResponse, error)
+	CreateAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResp, error)
 
-	CreateAWSLambdaARNWithResponse(ctx context.Context, body CreateAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResponse, error)
+	CreateAWSLambdaARNWithResponse(ctx context.Context, body CreateAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResp, error)
 
 	// CheckAWSLogsLambdaAsyncWithBodyWithResponse request with any body
-	CheckAWSLogsLambdaAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResponse, error)
+	CheckAWSLogsLambdaAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResp, error)
 
-	CheckAWSLogsLambdaAsyncWithResponse(ctx context.Context, body CheckAWSLogsLambdaAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResponse, error)
+	CheckAWSLogsLambdaAsyncWithResponse(ctx context.Context, body CheckAWSLogsLambdaAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResp, error)
 
 	// ListAWSLogsServicesWithResponse request
-	ListAWSLogsServicesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsServicesResponse, error)
+	ListAWSLogsServicesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsServicesResp, error)
 
 	// EnableAWSLogServicesWithBodyWithResponse request with any body
-	EnableAWSLogServicesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResponse, error)
+	EnableAWSLogServicesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResp, error)
 
-	EnableAWSLogServicesWithResponse(ctx context.Context, body EnableAWSLogServicesJSONRequestBody, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResponse, error)
+	EnableAWSLogServicesWithResponse(ctx context.Context, body EnableAWSLogServicesJSONRequestBody, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResp, error)
 
 	// CheckAWSLogsServicesAsyncWithBodyWithResponse request with any body
-	CheckAWSLogsServicesAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResponse, error)
+	CheckAWSLogsServicesAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResp, error)
 
-	CheckAWSLogsServicesAsyncWithResponse(ctx context.Context, body CheckAWSLogsServicesAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResponse, error)
+	CheckAWSLogsServicesAsyncWithResponse(ctx context.Context, body CheckAWSLogsServicesAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResp, error)
 
 	// DeleteAzureIntegrationWithBodyWithResponse request with any body
-	DeleteAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResponse, error)
+	DeleteAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResp, error)
 
-	DeleteAzureIntegrationWithResponse(ctx context.Context, body DeleteAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResponse, error)
+	DeleteAzureIntegrationWithResponse(ctx context.Context, body DeleteAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResp, error)
 
 	// ListAzureIntegrationWithResponse request
-	ListAzureIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAzureIntegrationResponse, error)
+	ListAzureIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAzureIntegrationResp, error)
 
 	// CreateAzureIntegrationWithBodyWithResponse request with any body
-	CreateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResponse, error)
+	CreateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResp, error)
 
-	CreateAzureIntegrationWithResponse(ctx context.Context, body CreateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResponse, error)
+	CreateAzureIntegrationWithResponse(ctx context.Context, body CreateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResp, error)
 
 	// UpdateAzureIntegrationWithBodyWithResponse request with any body
-	UpdateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResponse, error)
+	UpdateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResp, error)
 
-	UpdateAzureIntegrationWithResponse(ctx context.Context, body UpdateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResponse, error)
+	UpdateAzureIntegrationWithResponse(ctx context.Context, body UpdateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResp, error)
 
 	// UpdateAzureHostFiltersWithBodyWithResponse request with any body
-	UpdateAzureHostFiltersWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResponse, error)
+	UpdateAzureHostFiltersWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResp, error)
 
-	UpdateAzureHostFiltersWithResponse(ctx context.Context, body UpdateAzureHostFiltersJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResponse, error)
+	UpdateAzureHostFiltersWithResponse(ctx context.Context, body UpdateAzureHostFiltersJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResp, error)
 
 	// DeleteGCPIntegrationWithBodyWithResponse request with any body
-	DeleteGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResponse, error)
+	DeleteGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResp, error)
 
-	DeleteGCPIntegrationWithResponse(ctx context.Context, body DeleteGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResponse, error)
+	DeleteGCPIntegrationWithResponse(ctx context.Context, body DeleteGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResp, error)
 
 	// ListGCPIntegrationWithResponse request
-	ListGCPIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGCPIntegrationResponse, error)
+	ListGCPIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGCPIntegrationResp, error)
 
 	// CreateGCPIntegrationWithBodyWithResponse request with any body
-	CreateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResponse, error)
+	CreateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResp, error)
 
-	CreateGCPIntegrationWithResponse(ctx context.Context, body CreateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResponse, error)
+	CreateGCPIntegrationWithResponse(ctx context.Context, body CreateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResp, error)
 
 	// UpdateGCPIntegrationWithBodyWithResponse request with any body
-	UpdateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResponse, error)
+	UpdateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResp, error)
 
-	UpdateGCPIntegrationWithResponse(ctx context.Context, body UpdateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResponse, error)
+	UpdateGCPIntegrationWithResponse(ctx context.Context, body UpdateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResp, error)
 
 	// CreatePagerDutyIntegrationServiceWithBodyWithResponse request with any body
-	CreatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResponse, error)
+	CreatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResp, error)
 
-	CreatePagerDutyIntegrationServiceWithResponse(ctx context.Context, body CreatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResponse, error)
+	CreatePagerDutyIntegrationServiceWithResponse(ctx context.Context, body CreatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResp, error)
 
 	// DeletePagerDutyIntegrationServiceWithResponse request
-	DeletePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*DeletePagerDutyIntegrationServiceResponse, error)
+	DeletePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*DeletePagerDutyIntegrationServiceResp, error)
 
 	// GetPagerDutyIntegrationServiceWithResponse request
-	GetPagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*GetPagerDutyIntegrationServiceResponse, error)
+	GetPagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*GetPagerDutyIntegrationServiceResp, error)
 
 	// UpdatePagerDutyIntegrationServiceWithBodyWithResponse request with any body
-	UpdatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, serviceName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResponse, error)
+	UpdatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, serviceName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResp, error)
 
-	UpdatePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, body UpdatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResponse, error)
+	UpdatePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, body UpdatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResp, error)
 
 	// GetSlackIntegrationChannelsWithResponse request
-	GetSlackIntegrationChannelsWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelsResponse, error)
+	GetSlackIntegrationChannelsWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelsResp, error)
 
 	// CreateSlackIntegrationChannelWithBodyWithResponse request with any body
-	CreateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResponse, error)
+	CreateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResp, error)
 
-	CreateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, body CreateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResponse, error)
+	CreateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, body CreateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResp, error)
 
 	// RemoveSlackIntegrationChannelWithResponse request
-	RemoveSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*RemoveSlackIntegrationChannelResponse, error)
+	RemoveSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*RemoveSlackIntegrationChannelResp, error)
 
 	// GetSlackIntegrationChannelWithResponse request
-	GetSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelResponse, error)
+	GetSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelResp, error)
 
 	// UpdateSlackIntegrationChannelWithBodyWithResponse request with any body
-	UpdateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResponse, error)
+	UpdateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResp, error)
 
-	UpdateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, body UpdateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResponse, error)
+	UpdateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, body UpdateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResp, error)
 
 	// CreateWebhooksIntegrationCustomVariableWithBodyWithResponse request with any body
-	CreateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResponse, error)
+	CreateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResp, error)
 
-	CreateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, body CreateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResponse, error)
+	CreateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, body CreateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResp, error)
 
 	// DeleteWebhooksIntegrationCustomVariableWithResponse request
-	DeleteWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationCustomVariableResponse, error)
+	DeleteWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationCustomVariableResp, error)
 
 	// GetWebhooksIntegrationCustomVariableWithResponse request
-	GetWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationCustomVariableResponse, error)
+	GetWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationCustomVariableResp, error)
 
 	// UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse request with any body
-	UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, customVariableName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResponse, error)
+	UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, customVariableName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResp, error)
 
-	UpdateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, body UpdateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResponse, error)
+	UpdateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, body UpdateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResp, error)
 
 	// CreateWebhooksIntegrationWithBodyWithResponse request with any body
-	CreateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResponse, error)
+	CreateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResp, error)
 
-	CreateWebhooksIntegrationWithResponse(ctx context.Context, body CreateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResponse, error)
+	CreateWebhooksIntegrationWithResponse(ctx context.Context, body CreateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResp, error)
 
 	// DeleteWebhooksIntegrationWithResponse request
-	DeleteWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationResponse, error)
+	DeleteWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationResp, error)
 
 	// GetWebhooksIntegrationWithResponse request
-	GetWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationResponse, error)
+	GetWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationResp, error)
 
 	// UpdateWebhooksIntegrationWithBodyWithResponse request with any body
-	UpdateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, webhookName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResponse, error)
+	UpdateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, webhookName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResp, error)
 
-	UpdateWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, body UpdateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResponse, error)
+	UpdateWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, body UpdateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResp, error)
 
 	// ListLogsWithBodyWithResponse request with any body
-	ListLogsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ListLogsResponse, error)
+	ListLogsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ListLogsResp, error)
 
-	ListLogsWithResponse(ctx context.Context, body ListLogsJSONRequestBody, reqEditors ...RequestEditorFn) (*ListLogsResponse, error)
+	ListLogsWithResponse(ctx context.Context, body ListLogsJSONRequestBody, reqEditors ...RequestEditorFn) (*ListLogsResp, error)
 
 	// GetLogsIndexOrderWithResponse request
-	GetLogsIndexOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsIndexOrderResponse, error)
+	GetLogsIndexOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsIndexOrderResp, error)
 
 	// UpdateLogsIndexOrderWithBodyWithResponse request with any body
-	UpdateLogsIndexOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResponse, error)
+	UpdateLogsIndexOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResp, error)
 
-	UpdateLogsIndexOrderWithResponse(ctx context.Context, body UpdateLogsIndexOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResponse, error)
+	UpdateLogsIndexOrderWithResponse(ctx context.Context, body UpdateLogsIndexOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResp, error)
 
 	// ListLogIndexesWithResponse request
-	ListLogIndexesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogIndexesResponse, error)
+	ListLogIndexesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogIndexesResp, error)
 
 	// CreateLogsIndexWithBodyWithResponse request with any body
-	CreateLogsIndexWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsIndexResponse, error)
+	CreateLogsIndexWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsIndexResp, error)
 
-	CreateLogsIndexWithResponse(ctx context.Context, body CreateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsIndexResponse, error)
+	CreateLogsIndexWithResponse(ctx context.Context, body CreateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsIndexResp, error)
 
 	// DeleteLogsIndexWithResponse request
-	DeleteLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*DeleteLogsIndexResponse, error)
+	DeleteLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*DeleteLogsIndexResp, error)
 
 	// GetLogsIndexWithResponse request
-	GetLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*GetLogsIndexResponse, error)
+	GetLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*GetLogsIndexResp, error)
 
 	// UpdateLogsIndexWithBodyWithResponse request with any body
-	UpdateLogsIndexWithBodyWithResponse(ctx context.Context, name string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResponse, error)
+	UpdateLogsIndexWithBodyWithResponse(ctx context.Context, name string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResp, error)
 
-	UpdateLogsIndexWithResponse(ctx context.Context, name string, body UpdateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResponse, error)
+	UpdateLogsIndexWithResponse(ctx context.Context, name string, body UpdateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResp, error)
 
 	// GetLogsPipelineOrderWithResponse request
-	GetLogsPipelineOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsPipelineOrderResponse, error)
+	GetLogsPipelineOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsPipelineOrderResp, error)
 
 	// UpdateLogsPipelineOrderWithBodyWithResponse request with any body
-	UpdateLogsPipelineOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResponse, error)
+	UpdateLogsPipelineOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResp, error)
 
-	UpdateLogsPipelineOrderWithResponse(ctx context.Context, body UpdateLogsPipelineOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResponse, error)
+	UpdateLogsPipelineOrderWithResponse(ctx context.Context, body UpdateLogsPipelineOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResp, error)
 
 	// ListLogsPipelinesWithResponse request
-	ListLogsPipelinesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogsPipelinesResponse, error)
+	ListLogsPipelinesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogsPipelinesResp, error)
 
 	// CreateLogsPipelineWithBodyWithResponse request with any body
-	CreateLogsPipelineWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResponse, error)
+	CreateLogsPipelineWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResp, error)
 
-	CreateLogsPipelineWithResponse(ctx context.Context, body CreateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResponse, error)
+	CreateLogsPipelineWithResponse(ctx context.Context, body CreateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResp, error)
 
 	// DeleteLogsPipelineWithResponse request
-	DeleteLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*DeleteLogsPipelineResponse, error)
+	DeleteLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*DeleteLogsPipelineResp, error)
 
 	// GetLogsPipelineWithResponse request
-	GetLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*GetLogsPipelineResponse, error)
+	GetLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*GetLogsPipelineResp, error)
 
 	// UpdateLogsPipelineWithBodyWithResponse request with any body
-	UpdateLogsPipelineWithBodyWithResponse(ctx context.Context, pipelineId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResponse, error)
+	UpdateLogsPipelineWithBodyWithResponse(ctx context.Context, pipelineId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResp, error)
 
-	UpdateLogsPipelineWithResponse(ctx context.Context, pipelineId string, body UpdateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResponse, error)
+	UpdateLogsPipelineWithResponse(ctx context.Context, pipelineId string, body UpdateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResp, error)
 
 	// ListActiveMetricsWithResponse request
-	ListActiveMetricsWithResponse(ctx context.Context, params *ListActiveMetricsParams, reqEditors ...RequestEditorFn) (*ListActiveMetricsResponse, error)
+	ListActiveMetricsWithResponse(ctx context.Context, params *ListActiveMetricsParams, reqEditors ...RequestEditorFn) (*ListActiveMetricsResp, error)
 
 	// GetMetricMetadataWithResponse request
-	GetMetricMetadataWithResponse(ctx context.Context, metricName string, reqEditors ...RequestEditorFn) (*GetMetricMetadataResponse, error)
+	GetMetricMetadataWithResponse(ctx context.Context, metricName string, reqEditors ...RequestEditorFn) (*GetMetricMetadataResp, error)
 
 	// UpdateMetricMetadataWithBodyWithResponse request with any body
-	UpdateMetricMetadataWithBodyWithResponse(ctx context.Context, metricName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResponse, error)
+	UpdateMetricMetadataWithBodyWithResponse(ctx context.Context, metricName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResp, error)
 
-	UpdateMetricMetadataWithResponse(ctx context.Context, metricName string, body UpdateMetricMetadataJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResponse, error)
+	UpdateMetricMetadataWithResponse(ctx context.Context, metricName string, body UpdateMetricMetadataJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResp, error)
 
 	// ListMonitorsWithResponse request
-	ListMonitorsWithResponse(ctx context.Context, params *ListMonitorsParams, reqEditors ...RequestEditorFn) (*ListMonitorsResponse, error)
+	ListMonitorsWithResponse(ctx context.Context, params *ListMonitorsParams, reqEditors ...RequestEditorFn) (*ListMonitorsResp, error)
 
 	// CreateMonitorWithBodyWithResponse request with any body
-	CreateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateMonitorResponse, error)
+	CreateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateMonitorResp, error)
 
-	CreateMonitorWithResponse(ctx context.Context, body CreateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateMonitorResponse, error)
+	CreateMonitorWithResponse(ctx context.Context, body CreateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateMonitorResp, error)
 
 	// CheckCanDeleteMonitorWithResponse request
-	CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorHTTPResponse, error)
+	CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorResp, error)
 
 	// SearchMonitorGroupsWithResponse request
-	SearchMonitorGroupsWithResponse(ctx context.Context, params *SearchMonitorGroupsParams, reqEditors ...RequestEditorFn) (*SearchMonitorGroupsResponse, error)
+	SearchMonitorGroupsWithResponse(ctx context.Context, params *SearchMonitorGroupsParams, reqEditors ...RequestEditorFn) (*SearchMonitorGroupsResp, error)
 
 	// SearchMonitorsWithResponse request
-	SearchMonitorsWithResponse(ctx context.Context, params *SearchMonitorsParams, reqEditors ...RequestEditorFn) (*SearchMonitorsResponse, error)
+	SearchMonitorsWithResponse(ctx context.Context, params *SearchMonitorsParams, reqEditors ...RequestEditorFn) (*SearchMonitorsResp, error)
 
 	// ValidateMonitorWithBodyWithResponse request with any body
-	ValidateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateMonitorResponse, error)
+	ValidateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateMonitorResp, error)
 
-	ValidateMonitorWithResponse(ctx context.Context, body ValidateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateMonitorResponse, error)
+	ValidateMonitorWithResponse(ctx context.Context, body ValidateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateMonitorResp, error)
 
 	// DeleteMonitorWithResponse request
-	DeleteMonitorWithResponse(ctx context.Context, monitorId int64, params *DeleteMonitorParams, reqEditors ...RequestEditorFn) (*DeleteMonitorResponse, error)
+	DeleteMonitorWithResponse(ctx context.Context, monitorId int64, params *DeleteMonitorParams, reqEditors ...RequestEditorFn) (*DeleteMonitorResp, error)
 
 	// GetMonitorWithResponse request
-	GetMonitorWithResponse(ctx context.Context, monitorId int64, params *GetMonitorParams, reqEditors ...RequestEditorFn) (*GetMonitorResponse, error)
+	GetMonitorWithResponse(ctx context.Context, monitorId int64, params *GetMonitorParams, reqEditors ...RequestEditorFn) (*GetMonitorResp, error)
 
 	// UpdateMonitorWithBodyWithResponse request with any body
-	UpdateMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMonitorResponse, error)
+	UpdateMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMonitorResp, error)
 
-	UpdateMonitorWithResponse(ctx context.Context, monitorId int64, body UpdateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMonitorResponse, error)
+	UpdateMonitorWithResponse(ctx context.Context, monitorId int64, body UpdateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMonitorResp, error)
 
 	// ListMonitorDowntimesWithResponse request
-	ListMonitorDowntimesWithResponse(ctx context.Context, monitorId int64, reqEditors ...RequestEditorFn) (*ListMonitorDowntimesResponse, error)
+	ListMonitorDowntimesWithResponse(ctx context.Context, monitorId int64, reqEditors ...RequestEditorFn) (*ListMonitorDowntimesResp, error)
 
 	// ValidateExistingMonitorWithBodyWithResponse request with any body
-	ValidateExistingMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResponse, error)
+	ValidateExistingMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResp, error)
 
-	ValidateExistingMonitorWithResponse(ctx context.Context, monitorId int64, body ValidateExistingMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResponse, error)
+	ValidateExistingMonitorWithResponse(ctx context.Context, monitorId int64, body ValidateExistingMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResp, error)
 
 	// GetMonthlyCustomReportsWithResponse request
-	GetMonthlyCustomReportsWithResponse(ctx context.Context, params *GetMonthlyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetMonthlyCustomReportsResponse, error)
+	GetMonthlyCustomReportsWithResponse(ctx context.Context, params *GetMonthlyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetMonthlyCustomReportsResp, error)
 
 	// GetSpecifiedMonthlyCustomReportsWithResponse request
-	GetSpecifiedMonthlyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedMonthlyCustomReportsResponse, error)
+	GetSpecifiedMonthlyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedMonthlyCustomReportsResp, error)
 
 	// ListNotebooksWithResponse request
-	ListNotebooksWithResponse(ctx context.Context, params *ListNotebooksParams, reqEditors ...RequestEditorFn) (*ListNotebooksResponse, error)
+	ListNotebooksWithResponse(ctx context.Context, params *ListNotebooksParams, reqEditors ...RequestEditorFn) (*ListNotebooksResp, error)
 
 	// CreateNotebookWithBodyWithResponse request with any body
-	CreateNotebookWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNotebookResponse, error)
+	CreateNotebookWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNotebookResp, error)
 
-	CreateNotebookWithResponse(ctx context.Context, body CreateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNotebookResponse, error)
+	CreateNotebookWithResponse(ctx context.Context, body CreateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNotebookResp, error)
 
 	// DeleteNotebookWithResponse request
-	DeleteNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*DeleteNotebookResponse, error)
+	DeleteNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*DeleteNotebookResp, error)
 
 	// GetNotebookWithResponse request
-	GetNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*GetNotebookResponse, error)
+	GetNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*GetNotebookResp, error)
 
 	// UpdateNotebookWithBodyWithResponse request with any body
-	UpdateNotebookWithBodyWithResponse(ctx context.Context, notebookId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateNotebookResponse, error)
+	UpdateNotebookWithBodyWithResponse(ctx context.Context, notebookId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateNotebookResp, error)
 
-	UpdateNotebookWithResponse(ctx context.Context, notebookId int64, body UpdateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateNotebookResponse, error)
+	UpdateNotebookWithResponse(ctx context.Context, notebookId int64, body UpdateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateNotebookResp, error)
 
 	// ListOrgsWithResponse request
-	ListOrgsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListOrgsResponse, error)
+	ListOrgsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListOrgsResp, error)
 
 	// CreateChildOrgWithBodyWithResponse request with any body
-	CreateChildOrgWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateChildOrgResponse, error)
+	CreateChildOrgWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateChildOrgResp, error)
 
-	CreateChildOrgWithResponse(ctx context.Context, body CreateChildOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateChildOrgResponse, error)
+	CreateChildOrgWithResponse(ctx context.Context, body CreateChildOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateChildOrgResp, error)
 
 	// GetOrgWithResponse request
-	GetOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetOrgResponse, error)
+	GetOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetOrgResp, error)
 
 	// UpdateOrgWithBodyWithResponse request with any body
-	UpdateOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateOrgResponse, error)
+	UpdateOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateOrgResp, error)
 
-	UpdateOrgWithResponse(ctx context.Context, publicId string, body UpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateOrgResponse, error)
+	UpdateOrgWithResponse(ctx context.Context, publicId string, body UpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateOrgResp, error)
 
 	// DowngradeOrgWithResponse request
-	DowngradeOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*DowngradeOrgResponse, error)
+	DowngradeOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*DowngradeOrgResp, error)
 
 	// UploadIdPForOrgWithBodyWithResponse request with any body
-	UploadIdPForOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UploadIdPForOrgResponse, error)
+	UploadIdPForOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UploadIdPForOrgResp, error)
 
 	// QueryMetricsWithResponse request
-	QueryMetricsWithResponse(ctx context.Context, params *QueryMetricsParams, reqEditors ...RequestEditorFn) (*QueryMetricsResponse, error)
+	QueryMetricsWithResponse(ctx context.Context, params *QueryMetricsParams, reqEditors ...RequestEditorFn) (*QueryMetricsResp, error)
 
 	// ListMetricsWithResponse request
-	ListMetricsWithResponse(ctx context.Context, params *ListMetricsParams, reqEditors ...RequestEditorFn) (*ListMetricsResponse, error)
+	ListMetricsWithResponse(ctx context.Context, params *ListMetricsParams, reqEditors ...RequestEditorFn) (*ListMetricsResp, error)
 
 	// AddSecurityMonitoringSignalToIncidentWithBodyWithResponse request with any body
-	AddSecurityMonitoringSignalToIncidentWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResponse, error)
+	AddSecurityMonitoringSignalToIncidentWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResp, error)
 
-	AddSecurityMonitoringSignalToIncidentWithResponse(ctx context.Context, signalId SignalID, body AddSecurityMonitoringSignalToIncidentJSONRequestBody, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResponse, error)
+	AddSecurityMonitoringSignalToIncidentWithResponse(ctx context.Context, signalId SignalID, body AddSecurityMonitoringSignalToIncidentJSONRequestBody, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResp, error)
 
 	// EditSecurityMonitoringSignalAssigneeWithBodyWithResponse request with any body
-	EditSecurityMonitoringSignalAssigneeWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResponse, error)
+	EditSecurityMonitoringSignalAssigneeWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResp, error)
 
-	EditSecurityMonitoringSignalAssigneeWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalAssigneeJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResponse, error)
+	EditSecurityMonitoringSignalAssigneeWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalAssigneeJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResp, error)
 
 	// EditSecurityMonitoringSignalStateWithBodyWithResponse request with any body
-	EditSecurityMonitoringSignalStateWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResponse, error)
+	EditSecurityMonitoringSignalStateWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResp, error)
 
-	EditSecurityMonitoringSignalStateWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalStateJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResponse, error)
+	EditSecurityMonitoringSignalStateWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalStateJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResp, error)
 
 	// SubmitMetricsWithBodyWithResponse request with any body
-	SubmitMetricsWithBodyWithResponse(ctx context.Context, params *SubmitMetricsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitMetricsResponse, error)
+	SubmitMetricsWithBodyWithResponse(ctx context.Context, params *SubmitMetricsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitMetricsResp, error)
 
 	// ListSLOsWithResponse request
-	ListSLOsWithResponse(ctx context.Context, params *ListSLOsParams, reqEditors ...RequestEditorFn) (*ListSLOsResponse, error)
+	ListSLOsWithResponse(ctx context.Context, params *ListSLOsParams, reqEditors ...RequestEditorFn) (*ListSLOsResp, error)
 
 	// CreateSLOWithBodyWithResponse request with any body
-	CreateSLOWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOResponse, error)
+	CreateSLOWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOResp, error)
 
-	CreateSLOWithResponse(ctx context.Context, body CreateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOResponse, error)
+	CreateSLOWithResponse(ctx context.Context, body CreateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOResp, error)
 
 	// DeleteSLOTimeframeInBulkWithBodyWithResponse request with any body
-	DeleteSLOTimeframeInBulkWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResponse, error)
+	DeleteSLOTimeframeInBulkWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResp, error)
 
-	DeleteSLOTimeframeInBulkWithResponse(ctx context.Context, body DeleteSLOTimeframeInBulkJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResponse, error)
+	DeleteSLOTimeframeInBulkWithResponse(ctx context.Context, body DeleteSLOTimeframeInBulkJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResp, error)
 
 	// CheckCanDeleteSLOWithResponse request
-	CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOHTTPResponse, error)
+	CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOResp, error)
 
 	// ListSLOCorrectionWithResponse request
-	ListSLOCorrectionWithResponse(ctx context.Context, params *ListSLOCorrectionParams, reqEditors ...RequestEditorFn) (*ListSLOCorrectionResponse, error)
+	ListSLOCorrectionWithResponse(ctx context.Context, params *ListSLOCorrectionParams, reqEditors ...RequestEditorFn) (*ListSLOCorrectionResp, error)
 
 	// CreateSLOCorrectionWithBodyWithResponse request with any body
-	CreateSLOCorrectionWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResponse, error)
+	CreateSLOCorrectionWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResp, error)
 
-	CreateSLOCorrectionWithResponse(ctx context.Context, body CreateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResponse, error)
+	CreateSLOCorrectionWithResponse(ctx context.Context, body CreateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResp, error)
 
 	// DeleteSLOCorrectionWithResponse request
-	DeleteSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*DeleteSLOCorrectionResponse, error)
+	DeleteSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*DeleteSLOCorrectionResp, error)
 
 	// GetSLOCorrectionWithResponse request
-	GetSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionResponse, error)
+	GetSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionResp, error)
 
 	// UpdateSLOCorrectionWithBodyWithResponse request with any body
-	UpdateSLOCorrectionWithBodyWithResponse(ctx context.Context, sloCorrectionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResponse, error)
+	UpdateSLOCorrectionWithBodyWithResponse(ctx context.Context, sloCorrectionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResp, error)
 
-	UpdateSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, body UpdateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResponse, error)
+	UpdateSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, body UpdateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResp, error)
 
 	// SearchSLOWithResponse request
-	SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOHTTPResponse, error)
+	SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOResp, error)
 
 	// DeleteSLOWithResponse request
-	DeleteSLOWithResponse(ctx context.Context, sloId string, params *DeleteSLOParams, reqEditors ...RequestEditorFn) (*DeleteSLOResponse, error)
+	DeleteSLOWithResponse(ctx context.Context, sloId string, params *DeleteSLOParams, reqEditors ...RequestEditorFn) (*DeleteSLOResp, error)
 
 	// GetSLOWithResponse request
-	GetSLOWithResponse(ctx context.Context, sloId string, params *GetSLOParams, reqEditors ...RequestEditorFn) (*GetSLOResponse, error)
+	GetSLOWithResponse(ctx context.Context, sloId string, params *GetSLOParams, reqEditors ...RequestEditorFn) (*GetSLOResp, error)
 
 	// UpdateSLOWithBodyWithResponse request with any body
-	UpdateSLOWithBodyWithResponse(ctx context.Context, sloId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOResponse, error)
+	UpdateSLOWithBodyWithResponse(ctx context.Context, sloId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOResp, error)
 
-	UpdateSLOWithResponse(ctx context.Context, sloId string, body UpdateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOResponse, error)
+	UpdateSLOWithResponse(ctx context.Context, sloId string, body UpdateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOResp, error)
 
 	// GetSLOCorrectionsWithResponse request
-	GetSLOCorrectionsWithResponse(ctx context.Context, sloId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionsResponse, error)
+	GetSLOCorrectionsWithResponse(ctx context.Context, sloId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionsResp, error)
 
 	// GetSLOHistoryWithResponse request
-	GetSLOHistoryWithResponse(ctx context.Context, sloId string, params *GetSLOHistoryParams, reqEditors ...RequestEditorFn) (*GetSLOHistoryResponse, error)
+	GetSLOHistoryWithResponse(ctx context.Context, sloId string, params *GetSLOHistoryParams, reqEditors ...RequestEditorFn) (*GetSLOHistoryResp, error)
 
 	// GetSyntheticsCIBatchWithResponse request
-	GetSyntheticsCIBatchWithResponse(ctx context.Context, batchId string, reqEditors ...RequestEditorFn) (*GetSyntheticsCIBatchResponse, error)
+	GetSyntheticsCIBatchWithResponse(ctx context.Context, batchId string, reqEditors ...RequestEditorFn) (*GetSyntheticsCIBatchResp, error)
 
 	// ListLocationsWithResponse request
-	ListLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLocationsResponse, error)
+	ListLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLocationsResp, error)
 
 	// CreatePrivateLocationWithBodyWithResponse request with any body
-	CreatePrivateLocationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResponse, error)
+	CreatePrivateLocationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResp, error)
 
-	CreatePrivateLocationWithResponse(ctx context.Context, body CreatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResponse, error)
+	CreatePrivateLocationWithResponse(ctx context.Context, body CreatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResp, error)
 
 	// DeletePrivateLocationWithResponse request
-	DeletePrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*DeletePrivateLocationResponse, error)
+	DeletePrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*DeletePrivateLocationResp, error)
 
 	// GetPrivateLocationWithResponse request
-	GetPrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*GetPrivateLocationResponse, error)
+	GetPrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*GetPrivateLocationResp, error)
 
 	// UpdatePrivateLocationWithBodyWithResponse request with any body
-	UpdatePrivateLocationWithBodyWithResponse(ctx context.Context, locationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResponse, error)
+	UpdatePrivateLocationWithBodyWithResponse(ctx context.Context, locationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResp, error)
 
-	UpdatePrivateLocationWithResponse(ctx context.Context, locationId string, body UpdatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResponse, error)
+	UpdatePrivateLocationWithResponse(ctx context.Context, locationId string, body UpdatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResp, error)
 
 	// GetSyntheticsDefaultLocationsWithResponse request
-	GetSyntheticsDefaultLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetSyntheticsDefaultLocationsResponse, error)
+	GetSyntheticsDefaultLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetSyntheticsDefaultLocationsResp, error)
 
 	// ListTestsWithResponse request
-	ListTestsWithResponse(ctx context.Context, params *ListTestsParams, reqEditors ...RequestEditorFn) (*ListTestsResponse, error)
+	ListTestsWithResponse(ctx context.Context, params *ListTestsParams, reqEditors ...RequestEditorFn) (*ListTestsResp, error)
 
 	// CreateSyntheticsAPITestWithBodyWithResponse request with any body
-	CreateSyntheticsAPITestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResponse, error)
+	CreateSyntheticsAPITestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResp, error)
 
-	CreateSyntheticsAPITestWithResponse(ctx context.Context, body CreateSyntheticsAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResponse, error)
+	CreateSyntheticsAPITestWithResponse(ctx context.Context, body CreateSyntheticsAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResp, error)
 
 	// GetAPITestWithResponse request
-	GetAPITestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetAPITestResponse, error)
+	GetAPITestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetAPITestResp, error)
 
 	// UpdateAPITestWithBodyWithResponse request with any body
-	UpdateAPITestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPITestResponse, error)
+	UpdateAPITestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPITestResp, error)
 
-	UpdateAPITestWithResponse(ctx context.Context, publicId string, body UpdateAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPITestResponse, error)
+	UpdateAPITestWithResponse(ctx context.Context, publicId string, body UpdateAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPITestResp, error)
 
 	// CreateSyntheticsBrowserTestWithBodyWithResponse request with any body
-	CreateSyntheticsBrowserTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResponse, error)
+	CreateSyntheticsBrowserTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResp, error)
 
-	CreateSyntheticsBrowserTestWithResponse(ctx context.Context, body CreateSyntheticsBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResponse, error)
+	CreateSyntheticsBrowserTestWithResponse(ctx context.Context, body CreateSyntheticsBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResp, error)
 
 	// GetBrowserTestWithResponse request
-	GetBrowserTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResponse, error)
+	GetBrowserTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResp, error)
 
 	// UpdateBrowserTestWithBodyWithResponse request with any body
-	UpdateBrowserTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResponse, error)
+	UpdateBrowserTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResp, error)
 
-	UpdateBrowserTestWithResponse(ctx context.Context, publicId string, body UpdateBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResponse, error)
+	UpdateBrowserTestWithResponse(ctx context.Context, publicId string, body UpdateBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResp, error)
 
 	// GetBrowserTestLatestResultsWithResponse request
-	GetBrowserTestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetBrowserTestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetBrowserTestLatestResultsResponse, error)
+	GetBrowserTestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetBrowserTestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetBrowserTestLatestResultsResp, error)
 
 	// GetBrowserTestResultWithResponse request
-	GetBrowserTestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResultResponse, error)
+	GetBrowserTestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResultResp, error)
 
 	// DeleteTestsWithBodyWithResponse request with any body
-	DeleteTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteTestsResponse, error)
+	DeleteTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteTestsResp, error)
 
-	DeleteTestsWithResponse(ctx context.Context, body DeleteTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteTestsResponse, error)
+	DeleteTestsWithResponse(ctx context.Context, body DeleteTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteTestsResp, error)
 
 	// CreateSyntheticsMobileTestWithBodyWithResponse request with any body
-	CreateSyntheticsMobileTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResponse, error)
+	CreateSyntheticsMobileTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResp, error)
 
-	CreateSyntheticsMobileTestWithResponse(ctx context.Context, body CreateSyntheticsMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResponse, error)
+	CreateSyntheticsMobileTestWithResponse(ctx context.Context, body CreateSyntheticsMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResp, error)
 
 	// GetMobileTestWithResponse request
-	GetMobileTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetMobileTestResponse, error)
+	GetMobileTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetMobileTestResp, error)
 
 	// UpdateMobileTestWithBodyWithResponse request with any body
-	UpdateMobileTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMobileTestResponse, error)
+	UpdateMobileTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMobileTestResp, error)
 
-	UpdateMobileTestWithResponse(ctx context.Context, publicId string, body UpdateMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMobileTestResponse, error)
+	UpdateMobileTestWithResponse(ctx context.Context, publicId string, body UpdateMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMobileTestResp, error)
 
 	// SearchTestsWithResponse request
-	SearchTestsWithResponse(ctx context.Context, params *SearchTestsParams, reqEditors ...RequestEditorFn) (*SearchTestsResponse, error)
+	SearchTestsWithResponse(ctx context.Context, params *SearchTestsParams, reqEditors ...RequestEditorFn) (*SearchTestsResp, error)
 
 	// TriggerTestsWithBodyWithResponse request with any body
-	TriggerTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerTestsResponse, error)
+	TriggerTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerTestsResp, error)
 
-	TriggerTestsWithResponse(ctx context.Context, body TriggerTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerTestsResponse, error)
+	TriggerTestsWithResponse(ctx context.Context, body TriggerTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerTestsResp, error)
 
 	// TriggerCITestsWithBodyWithResponse request with any body
-	TriggerCITestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerCITestsResponse, error)
+	TriggerCITestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerCITestsResp, error)
 
-	TriggerCITestsWithResponse(ctx context.Context, body TriggerCITestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerCITestsResponse, error)
+	TriggerCITestsWithResponse(ctx context.Context, body TriggerCITestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerCITestsResp, error)
 
 	// FetchUptimesWithBodyWithResponse request with any body
-	FetchUptimesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FetchUptimesResponse, error)
+	FetchUptimesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FetchUptimesResp, error)
 
-	FetchUptimesWithResponse(ctx context.Context, body FetchUptimesJSONRequestBody, reqEditors ...RequestEditorFn) (*FetchUptimesResponse, error)
+	FetchUptimesWithResponse(ctx context.Context, body FetchUptimesJSONRequestBody, reqEditors ...RequestEditorFn) (*FetchUptimesResp, error)
 
 	// GetTestWithResponse request
-	GetTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetTestResponse, error)
+	GetTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetTestResp, error)
 
 	// PatchTestWithBodyWithResponse request with any body
-	PatchTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PatchTestResponse, error)
+	PatchTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PatchTestResp, error)
 
-	PatchTestWithResponse(ctx context.Context, publicId string, body PatchTestJSONRequestBody, reqEditors ...RequestEditorFn) (*PatchTestResponse, error)
+	PatchTestWithResponse(ctx context.Context, publicId string, body PatchTestJSONRequestBody, reqEditors ...RequestEditorFn) (*PatchTestResp, error)
 
 	// GetAPITestLatestResultsWithResponse request
-	GetAPITestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetAPITestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetAPITestLatestResultsResponse, error)
+	GetAPITestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetAPITestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetAPITestLatestResultsResp, error)
 
 	// GetAPITestResultWithResponse request
-	GetAPITestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetAPITestResultResponse, error)
+	GetAPITestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetAPITestResultResp, error)
 
 	// UpdateTestPauseStatusWithBodyWithResponse request with any body
-	UpdateTestPauseStatusWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResponse, error)
+	UpdateTestPauseStatusWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResp, error)
 
-	UpdateTestPauseStatusWithResponse(ctx context.Context, publicId string, body UpdateTestPauseStatusJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResponse, error)
+	UpdateTestPauseStatusWithResponse(ctx context.Context, publicId string, body UpdateTestPauseStatusJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResp, error)
 
 	// ListGlobalVariablesWithResponse request
-	ListGlobalVariablesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGlobalVariablesResponse, error)
+	ListGlobalVariablesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGlobalVariablesResp, error)
 
 	// CreateGlobalVariableWithBodyWithResponse request with any body
-	CreateGlobalVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResponse, error)
+	CreateGlobalVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResp, error)
 
-	CreateGlobalVariableWithResponse(ctx context.Context, body CreateGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResponse, error)
+	CreateGlobalVariableWithResponse(ctx context.Context, body CreateGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResp, error)
 
 	// DeleteGlobalVariableWithResponse request
-	DeleteGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*DeleteGlobalVariableResponse, error)
+	DeleteGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*DeleteGlobalVariableResp, error)
 
 	// GetGlobalVariableWithResponse request
-	GetGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*GetGlobalVariableResponse, error)
+	GetGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*GetGlobalVariableResp, error)
 
 	// EditGlobalVariableWithBodyWithResponse request with any body
-	EditGlobalVariableWithBodyWithResponse(ctx context.Context, variableId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditGlobalVariableResponse, error)
+	EditGlobalVariableWithBodyWithResponse(ctx context.Context, variableId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditGlobalVariableResp, error)
 
-	EditGlobalVariableWithResponse(ctx context.Context, variableId string, body EditGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*EditGlobalVariableResponse, error)
+	EditGlobalVariableWithResponse(ctx context.Context, variableId string, body EditGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*EditGlobalVariableResp, error)
 
 	// ListHostTagsWithResponse request
-	ListHostTagsWithResponse(ctx context.Context, params *ListHostTagsParams, reqEditors ...RequestEditorFn) (*ListHostTagsResponse, error)
+	ListHostTagsWithResponse(ctx context.Context, params *ListHostTagsParams, reqEditors ...RequestEditorFn) (*ListHostTagsResp, error)
 
 	// DeleteHostTagsWithResponse request
-	DeleteHostTagsWithResponse(ctx context.Context, hostName string, params *DeleteHostTagsParams, reqEditors ...RequestEditorFn) (*DeleteHostTagsResponse, error)
+	DeleteHostTagsWithResponse(ctx context.Context, hostName string, params *DeleteHostTagsParams, reqEditors ...RequestEditorFn) (*DeleteHostTagsResp, error)
 
 	// GetHostTagsWithResponse request
-	GetHostTagsWithResponse(ctx context.Context, hostName string, params *GetHostTagsParams, reqEditors ...RequestEditorFn) (*GetHostTagsResponse, error)
+	GetHostTagsWithResponse(ctx context.Context, hostName string, params *GetHostTagsParams, reqEditors ...RequestEditorFn) (*GetHostTagsResp, error)
 
 	// CreateHostTagsWithBodyWithResponse request with any body
-	CreateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateHostTagsResponse, error)
+	CreateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateHostTagsResp, error)
 
-	CreateHostTagsWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, body CreateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateHostTagsResponse, error)
+	CreateHostTagsWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, body CreateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateHostTagsResp, error)
 
 	// UpdateHostTagsWithBodyWithResponse request with any body
-	UpdateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateHostTagsResponse, error)
+	UpdateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateHostTagsResp, error)
 
-	UpdateHostTagsWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, body UpdateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateHostTagsResponse, error)
+	UpdateHostTagsWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, body UpdateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateHostTagsResp, error)
 
 	// GetUsageAnalyzedLogsWithResponse request
-	GetUsageAnalyzedLogsWithResponse(ctx context.Context, params *GetUsageAnalyzedLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAnalyzedLogsResponse, error)
+	GetUsageAnalyzedLogsWithResponse(ctx context.Context, params *GetUsageAnalyzedLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAnalyzedLogsResp, error)
 
 	// GetUsageAuditLogsWithResponse request
-	GetUsageAuditLogsWithResponse(ctx context.Context, params *GetUsageAuditLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAuditLogsResponse, error)
+	GetUsageAuditLogsWithResponse(ctx context.Context, params *GetUsageAuditLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAuditLogsResp, error)
 
 	// GetUsageLambdaWithResponse request
-	GetUsageLambdaWithResponse(ctx context.Context, params *GetUsageLambdaParams, reqEditors ...RequestEditorFn) (*GetUsageLambdaResponse, error)
+	GetUsageLambdaWithResponse(ctx context.Context, params *GetUsageLambdaParams, reqEditors ...RequestEditorFn) (*GetUsageLambdaResp, error)
 
 	// GetUsageBillableSummaryWithResponse request
-	GetUsageBillableSummaryWithResponse(ctx context.Context, params *GetUsageBillableSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageBillableSummaryResponse, error)
+	GetUsageBillableSummaryWithResponse(ctx context.Context, params *GetUsageBillableSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageBillableSummaryResp, error)
 
 	// GetUsageCIAppWithResponse request
-	GetUsageCIAppWithResponse(ctx context.Context, params *GetUsageCIAppParams, reqEditors ...RequestEditorFn) (*GetUsageCIAppResponse, error)
+	GetUsageCIAppWithResponse(ctx context.Context, params *GetUsageCIAppParams, reqEditors ...RequestEditorFn) (*GetUsageCIAppResp, error)
 
 	// GetUsageCloudSecurityPostureManagementWithResponse request
-	GetUsageCloudSecurityPostureManagementWithResponse(ctx context.Context, params *GetUsageCloudSecurityPostureManagementParams, reqEditors ...RequestEditorFn) (*GetUsageCloudSecurityPostureManagementResponse, error)
+	GetUsageCloudSecurityPostureManagementWithResponse(ctx context.Context, params *GetUsageCloudSecurityPostureManagementParams, reqEditors ...RequestEditorFn) (*GetUsageCloudSecurityPostureManagementResp, error)
 
 	// GetUsageCWSWithResponse request
-	GetUsageCWSWithResponse(ctx context.Context, params *GetUsageCWSParams, reqEditors ...RequestEditorFn) (*GetUsageCWSResponse, error)
+	GetUsageCWSWithResponse(ctx context.Context, params *GetUsageCWSParams, reqEditors ...RequestEditorFn) (*GetUsageCWSResp, error)
 
 	// GetUsageDBMWithResponse request
-	GetUsageDBMWithResponse(ctx context.Context, params *GetUsageDBMParams, reqEditors ...RequestEditorFn) (*GetUsageDBMResponse, error)
+	GetUsageDBMWithResponse(ctx context.Context, params *GetUsageDBMParams, reqEditors ...RequestEditorFn) (*GetUsageDBMResp, error)
 
 	// GetUsageFargateWithResponse request
-	GetUsageFargateWithResponse(ctx context.Context, params *GetUsageFargateParams, reqEditors ...RequestEditorFn) (*GetUsageFargateResponse, error)
+	GetUsageFargateWithResponse(ctx context.Context, params *GetUsageFargateParams, reqEditors ...RequestEditorFn) (*GetUsageFargateResp, error)
 
 	// GetUsageHostsWithResponse request
-	GetUsageHostsWithResponse(ctx context.Context, params *GetUsageHostsParams, reqEditors ...RequestEditorFn) (*GetUsageHostsResponse, error)
+	GetUsageHostsWithResponse(ctx context.Context, params *GetUsageHostsParams, reqEditors ...RequestEditorFn) (*GetUsageHostsResp, error)
 
 	// GetHourlyUsageAttributionWithResponse request
-	GetHourlyUsageAttributionWithResponse(ctx context.Context, params *GetHourlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetHourlyUsageAttributionResponse, error)
+	GetHourlyUsageAttributionWithResponse(ctx context.Context, params *GetHourlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetHourlyUsageAttributionResp, error)
 
 	// GetIncidentManagementWithResponse request
-	GetIncidentManagementWithResponse(ctx context.Context, params *GetIncidentManagementParams, reqEditors ...RequestEditorFn) (*GetIncidentManagementResponse, error)
+	GetIncidentManagementWithResponse(ctx context.Context, params *GetIncidentManagementParams, reqEditors ...RequestEditorFn) (*GetIncidentManagementResp, error)
 
 	// GetUsageIndexedSpansWithResponse request
-	GetUsageIndexedSpansWithResponse(ctx context.Context, params *GetUsageIndexedSpansParams, reqEditors ...RequestEditorFn) (*GetUsageIndexedSpansResponse, error)
+	GetUsageIndexedSpansWithResponse(ctx context.Context, params *GetUsageIndexedSpansParams, reqEditors ...RequestEditorFn) (*GetUsageIndexedSpansResp, error)
 
 	// GetIngestedSpansWithResponse request
-	GetIngestedSpansWithResponse(ctx context.Context, params *GetIngestedSpansParams, reqEditors ...RequestEditorFn) (*GetIngestedSpansResponse, error)
+	GetIngestedSpansWithResponse(ctx context.Context, params *GetIngestedSpansParams, reqEditors ...RequestEditorFn) (*GetIngestedSpansResp, error)
 
 	// GetUsageInternetOfThingsWithResponse request
-	GetUsageInternetOfThingsWithResponse(ctx context.Context, params *GetUsageInternetOfThingsParams, reqEditors ...RequestEditorFn) (*GetUsageInternetOfThingsResponse, error)
+	GetUsageInternetOfThingsWithResponse(ctx context.Context, params *GetUsageInternetOfThingsParams, reqEditors ...RequestEditorFn) (*GetUsageInternetOfThingsResp, error)
 
 	// GetUsageLogsWithResponse request
-	GetUsageLogsWithResponse(ctx context.Context, params *GetUsageLogsParams, reqEditors ...RequestEditorFn) (*GetUsageLogsResponse, error)
+	GetUsageLogsWithResponse(ctx context.Context, params *GetUsageLogsParams, reqEditors ...RequestEditorFn) (*GetUsageLogsResp, error)
 
 	// GetUsageLogsByRetentionWithResponse request
-	GetUsageLogsByRetentionWithResponse(ctx context.Context, params *GetUsageLogsByRetentionParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByRetentionResponse, error)
+	GetUsageLogsByRetentionWithResponse(ctx context.Context, params *GetUsageLogsByRetentionParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByRetentionResp, error)
 
 	// GetUsageLogsByIndexWithResponse request
-	GetUsageLogsByIndexWithResponse(ctx context.Context, params *GetUsageLogsByIndexParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByIndexResponse, error)
+	GetUsageLogsByIndexWithResponse(ctx context.Context, params *GetUsageLogsByIndexParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByIndexResp, error)
 
 	// GetMonthlyUsageAttributionWithResponse request
-	GetMonthlyUsageAttributionWithResponse(ctx context.Context, params *GetMonthlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetMonthlyUsageAttributionResponse, error)
+	GetMonthlyUsageAttributionWithResponse(ctx context.Context, params *GetMonthlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetMonthlyUsageAttributionResp, error)
 
 	// GetUsageNetworkFlowsWithResponse request
-	GetUsageNetworkFlowsWithResponse(ctx context.Context, params *GetUsageNetworkFlowsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkFlowsResponse, error)
+	GetUsageNetworkFlowsWithResponse(ctx context.Context, params *GetUsageNetworkFlowsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkFlowsResp, error)
 
 	// GetUsageNetworkHostsWithResponse request
-	GetUsageNetworkHostsWithResponse(ctx context.Context, params *GetUsageNetworkHostsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkHostsResponse, error)
+	GetUsageNetworkHostsWithResponse(ctx context.Context, params *GetUsageNetworkHostsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkHostsResp, error)
 
 	// GetUsageOnlineArchiveWithResponse request
-	GetUsageOnlineArchiveWithResponse(ctx context.Context, params *GetUsageOnlineArchiveParams, reqEditors ...RequestEditorFn) (*GetUsageOnlineArchiveResponse, error)
+	GetUsageOnlineArchiveWithResponse(ctx context.Context, params *GetUsageOnlineArchiveParams, reqEditors ...RequestEditorFn) (*GetUsageOnlineArchiveResp, error)
 
 	// GetUsageProfilingWithResponse request
-	GetUsageProfilingWithResponse(ctx context.Context, params *GetUsageProfilingParams, reqEditors ...RequestEditorFn) (*GetUsageProfilingResponse, error)
+	GetUsageProfilingWithResponse(ctx context.Context, params *GetUsageProfilingParams, reqEditors ...RequestEditorFn) (*GetUsageProfilingResp, error)
 
 	// GetUsageRumUnitsWithResponse request
-	GetUsageRumUnitsWithResponse(ctx context.Context, params *GetUsageRumUnitsParams, reqEditors ...RequestEditorFn) (*GetUsageRumUnitsResponse, error)
+	GetUsageRumUnitsWithResponse(ctx context.Context, params *GetUsageRumUnitsParams, reqEditors ...RequestEditorFn) (*GetUsageRumUnitsResp, error)
 
 	// GetUsageRumSessionsWithResponse request
-	GetUsageRumSessionsWithResponse(ctx context.Context, params *GetUsageRumSessionsParams, reqEditors ...RequestEditorFn) (*GetUsageRumSessionsResponse, error)
+	GetUsageRumSessionsWithResponse(ctx context.Context, params *GetUsageRumSessionsParams, reqEditors ...RequestEditorFn) (*GetUsageRumSessionsResp, error)
 
 	// GetUsageSDSWithResponse request
-	GetUsageSDSWithResponse(ctx context.Context, params *GetUsageSDSParams, reqEditors ...RequestEditorFn) (*GetUsageSDSResponse, error)
+	GetUsageSDSWithResponse(ctx context.Context, params *GetUsageSDSParams, reqEditors ...RequestEditorFn) (*GetUsageSDSResp, error)
 
 	// GetUsageSNMPWithResponse request
-	GetUsageSNMPWithResponse(ctx context.Context, params *GetUsageSNMPParams, reqEditors ...RequestEditorFn) (*GetUsageSNMPResponse, error)
+	GetUsageSNMPWithResponse(ctx context.Context, params *GetUsageSNMPParams, reqEditors ...RequestEditorFn) (*GetUsageSNMPResp, error)
 
 	// GetUsageSummaryWithResponse request
-	GetUsageSummaryWithResponse(ctx context.Context, params *GetUsageSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageSummaryResponse, error)
+	GetUsageSummaryWithResponse(ctx context.Context, params *GetUsageSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageSummaryResp, error)
 
 	// GetUsageSyntheticsWithResponse request
-	GetUsageSyntheticsWithResponse(ctx context.Context, params *GetUsageSyntheticsParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsResponse, error)
+	GetUsageSyntheticsWithResponse(ctx context.Context, params *GetUsageSyntheticsParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsResp, error)
 
 	// GetUsageSyntheticsAPIWithResponse request
-	GetUsageSyntheticsAPIWithResponse(ctx context.Context, params *GetUsageSyntheticsAPIParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsAPIResponse, error)
+	GetUsageSyntheticsAPIWithResponse(ctx context.Context, params *GetUsageSyntheticsAPIParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsAPIResp, error)
 
 	// GetUsageSyntheticsBrowserWithResponse request
-	GetUsageSyntheticsBrowserWithResponse(ctx context.Context, params *GetUsageSyntheticsBrowserParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsBrowserResponse, error)
+	GetUsageSyntheticsBrowserWithResponse(ctx context.Context, params *GetUsageSyntheticsBrowserParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsBrowserResp, error)
 
 	// GetUsageTimeseriesWithResponse request
-	GetUsageTimeseriesWithResponse(ctx context.Context, params *GetUsageTimeseriesParams, reqEditors ...RequestEditorFn) (*GetUsageTimeseriesResponse, error)
+	GetUsageTimeseriesWithResponse(ctx context.Context, params *GetUsageTimeseriesParams, reqEditors ...RequestEditorFn) (*GetUsageTimeseriesResp, error)
 
 	// GetUsageTopAvgMetricsWithResponse request
-	GetUsageTopAvgMetricsWithResponse(ctx context.Context, params *GetUsageTopAvgMetricsParams, reqEditors ...RequestEditorFn) (*GetUsageTopAvgMetricsResponse, error)
+	GetUsageTopAvgMetricsWithResponse(ctx context.Context, params *GetUsageTopAvgMetricsParams, reqEditors ...RequestEditorFn) (*GetUsageTopAvgMetricsResp, error)
 
 	// ListUsersWithResponse request
-	ListUsersWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListUsersResponse, error)
+	ListUsersWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListUsersResp, error)
 
 	// CreateUserWithBodyWithResponse request with any body
-	CreateUserWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateUserResponse, error)
+	CreateUserWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateUserResp, error)
 
-	CreateUserWithResponse(ctx context.Context, body CreateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateUserResponse, error)
+	CreateUserWithResponse(ctx context.Context, body CreateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateUserResp, error)
 
 	// DisableUserWithResponse request
-	DisableUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*DisableUserResponse, error)
+	DisableUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*DisableUserResp, error)
 
 	// GetUserWithResponse request
-	GetUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*GetUserResponse, error)
+	GetUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*GetUserResp, error)
 
 	// UpdateUserWithBodyWithResponse request with any body
-	UpdateUserWithBodyWithResponse(ctx context.Context, userHandle string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateUserResponse, error)
+	UpdateUserWithBodyWithResponse(ctx context.Context, userHandle string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateUserResp, error)
 
-	UpdateUserWithResponse(ctx context.Context, userHandle string, body UpdateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateUserResponse, error)
+	UpdateUserWithResponse(ctx context.Context, userHandle string, body UpdateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateUserResp, error)
 
 	// ValidateWithResponse request
-	ValidateWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ValidateResponse, error)
+	ValidateWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ValidateResp, error)
 
 	// SubmitLogWithBodyWithResponse request with any body
-	SubmitLogWithBodyWithResponse(ctx context.Context, params *SubmitLogParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitLogResponse, error)
+	SubmitLogWithBodyWithResponse(ctx context.Context, params *SubmitLogParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitLogResp, error)
 
-	SubmitLogWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResponse, error)
+	SubmitLogWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResp, error)
 
-	SubmitLogWithTextBodyWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogTextRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResponse, error)
+	SubmitLogWithTextBodyWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogTextRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResp, error)
 }
 
-type GetIPRangesResponse struct {
+type GetIPRangesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *IPRanges
@@ -40002,7 +40002,7 @@ type GetIPRangesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetIPRangesResponse) Status() string {
+func (r GetIPRangesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40010,14 +40010,14 @@ func (r GetIPRangesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetIPRangesResponse) StatusCode() int {
+func (r GetIPRangesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAPIKeysResponse struct {
+type ListAPIKeysResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApiKeyListResponse
@@ -40026,7 +40026,7 @@ type ListAPIKeysResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAPIKeysResponse) Status() string {
+func (r ListAPIKeysResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40034,14 +40034,14 @@ func (r ListAPIKeysResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAPIKeysResponse) StatusCode() int {
+func (r ListAPIKeysResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateAPIKeyResponse struct {
+type CreateAPIKeyResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApiKeyResponse
@@ -40051,7 +40051,7 @@ type CreateAPIKeyResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateAPIKeyResponse) Status() string {
+func (r CreateAPIKeyResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40059,65 +40059,14 @@ func (r CreateAPIKeyResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateAPIKeyResponse) StatusCode() int {
+func (r CreateAPIKeyResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteAPIKeyResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *ApiKeyResponse
-	JSON400      *APIErrorResponse
-	JSON403      *APIErrorResponse
-	JSON404      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r DeleteAPIKeyResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r DeleteAPIKeyResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type GetAPIKeyResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *ApiKeyResponse
-	JSON403      *APIErrorResponse
-	JSON404      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r GetAPIKeyResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetAPIKeyResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type UpdateAPIKeyResponse struct {
+type DeleteAPIKeyResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApiKeyResponse
@@ -40128,7 +40077,7 @@ type UpdateAPIKeyResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateAPIKeyResponse) Status() string {
+func (r DeleteAPIKeyResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40136,14 +40085,65 @@ func (r UpdateAPIKeyResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateAPIKeyResponse) StatusCode() int {
+func (r DeleteAPIKeyResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListApplicationKeysResponse struct {
+type GetAPIKeyResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *ApiKeyResponse
+	JSON403      *APIErrorResponse
+	JSON404      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r GetAPIKeyResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r GetAPIKeyResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type UpdateAPIKeyResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *ApiKeyResponse
+	JSON400      *APIErrorResponse
+	JSON403      *APIErrorResponse
+	JSON404      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r UpdateAPIKeyResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r UpdateAPIKeyResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type ListApplicationKeysResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApplicationKeyListResponse
@@ -40152,7 +40152,7 @@ type ListApplicationKeysResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListApplicationKeysResponse) Status() string {
+func (r ListApplicationKeysResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40160,14 +40160,14 @@ func (r ListApplicationKeysResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListApplicationKeysResponse) StatusCode() int {
+func (r ListApplicationKeysResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateApplicationKeyResponse struct {
+type CreateApplicationKeyResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApplicationKeyResponse
@@ -40178,7 +40178,7 @@ type CreateApplicationKeyResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateApplicationKeyResponse) Status() string {
+func (r CreateApplicationKeyResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40186,14 +40186,14 @@ func (r CreateApplicationKeyResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateApplicationKeyResponse) StatusCode() int {
+func (r CreateApplicationKeyResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteApplicationKeyResponse struct {
+type DeleteApplicationKeyResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApplicationKeyResponse
@@ -40203,7 +40203,7 @@ type DeleteApplicationKeyResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteApplicationKeyResponse) Status() string {
+func (r DeleteApplicationKeyResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40211,14 +40211,14 @@ func (r DeleteApplicationKeyResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteApplicationKeyResponse) StatusCode() int {
+func (r DeleteApplicationKeyResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetApplicationKeyResponse struct {
+type GetApplicationKeyResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApplicationKeyResponse
@@ -40228,7 +40228,7 @@ type GetApplicationKeyResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetApplicationKeyResponse) Status() string {
+func (r GetApplicationKeyResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40236,14 +40236,14 @@ func (r GetApplicationKeyResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetApplicationKeyResponse) StatusCode() int {
+func (r GetApplicationKeyResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateApplicationKeyResponse struct {
+type UpdateApplicationKeyResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *ApplicationKeyResponse
@@ -40255,7 +40255,7 @@ type UpdateApplicationKeyResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateApplicationKeyResponse) Status() string {
+func (r UpdateApplicationKeyResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40263,21 +40263,21 @@ func (r UpdateApplicationKeyResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateApplicationKeyResponse) StatusCode() int {
+func (r UpdateApplicationKeyResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SubmitServiceCheckResponse struct {
+type SubmitServiceCheckResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON429      *TooManyRequestsResponse
 }
 
 // Status returns HTTPResponse.Status
-func (r SubmitServiceCheckResponse) Status() string {
+func (r SubmitServiceCheckResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40285,14 +40285,14 @@ func (r SubmitServiceCheckResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SubmitServiceCheckResponse) StatusCode() int {
+func (r SubmitServiceCheckResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetDailyCustomReportsResponse struct {
+type GetDailyCustomReportsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageCustomReportsResponse
@@ -40301,7 +40301,7 @@ type GetDailyCustomReportsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetDailyCustomReportsResponse) Status() string {
+func (r GetDailyCustomReportsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40309,14 +40309,14 @@ func (r GetDailyCustomReportsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetDailyCustomReportsResponse) StatusCode() int {
+func (r GetDailyCustomReportsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSpecifiedDailyCustomReportsResponse struct {
+type GetSpecifiedDailyCustomReportsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSpecifiedCustomReportsResponse
@@ -40326,7 +40326,7 @@ type GetSpecifiedDailyCustomReportsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSpecifiedDailyCustomReportsResponse) Status() string {
+func (r GetSpecifiedDailyCustomReportsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40334,14 +40334,14 @@ func (r GetSpecifiedDailyCustomReportsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSpecifiedDailyCustomReportsResponse) StatusCode() int {
+func (r GetSpecifiedDailyCustomReportsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteDashboardsResponse struct {
+type DeleteDashboardsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *APIErrorResponse
@@ -40351,7 +40351,7 @@ type DeleteDashboardsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteDashboardsResponse) Status() string {
+func (r DeleteDashboardsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40359,14 +40359,14 @@ func (r DeleteDashboardsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteDashboardsResponse) StatusCode() int {
+func (r DeleteDashboardsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListDashboardsResponse struct {
+type ListDashboardsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardSummary
@@ -40375,7 +40375,7 @@ type ListDashboardsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListDashboardsResponse) Status() string {
+func (r ListDashboardsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40383,14 +40383,14 @@ func (r ListDashboardsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListDashboardsResponse) StatusCode() int {
+func (r ListDashboardsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type RestoreDashboardsResponse struct {
+type RestoreDashboardsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *APIErrorResponse
@@ -40400,7 +40400,7 @@ type RestoreDashboardsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r RestoreDashboardsResponse) Status() string {
+func (r RestoreDashboardsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40408,14 +40408,14 @@ func (r RestoreDashboardsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r RestoreDashboardsResponse) StatusCode() int {
+func (r RestoreDashboardsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateDashboardResponse struct {
+type CreateDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Dashboard
@@ -40425,7 +40425,7 @@ type CreateDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateDashboardResponse) Status() string {
+func (r CreateDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40433,14 +40433,14 @@ func (r CreateDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateDashboardResponse) StatusCode() int {
+func (r CreateDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListDashboardListsResponse struct {
+type ListDashboardListsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardListListResponse
@@ -40449,7 +40449,7 @@ type ListDashboardListsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListDashboardListsResponse) Status() string {
+func (r ListDashboardListsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40457,14 +40457,14 @@ func (r ListDashboardListsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListDashboardListsResponse) StatusCode() int {
+func (r ListDashboardListsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateDashboardListResponse struct {
+type CreateDashboardListResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardList
@@ -40474,7 +40474,7 @@ type CreateDashboardListResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateDashboardListResponse) Status() string {
+func (r CreateDashboardListResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40482,14 +40482,14 @@ func (r CreateDashboardListResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateDashboardListResponse) StatusCode() int {
+func (r CreateDashboardListResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteDashboardListResponse struct {
+type DeleteDashboardListResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardListDeleteResponse
@@ -40499,7 +40499,7 @@ type DeleteDashboardListResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteDashboardListResponse) Status() string {
+func (r DeleteDashboardListResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40507,14 +40507,14 @@ func (r DeleteDashboardListResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteDashboardListResponse) StatusCode() int {
+func (r DeleteDashboardListResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetDashboardListResponse struct {
+type GetDashboardListResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardList
@@ -40524,7 +40524,7 @@ type GetDashboardListResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetDashboardListResponse) Status() string {
+func (r GetDashboardListResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40532,14 +40532,14 @@ func (r GetDashboardListResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetDashboardListResponse) StatusCode() int {
+func (r GetDashboardListResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateDashboardListResponse struct {
+type UpdateDashboardListResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardList
@@ -40550,7 +40550,7 @@ type UpdateDashboardListResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateDashboardListResponse) Status() string {
+func (r UpdateDashboardListResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40558,14 +40558,14 @@ func (r UpdateDashboardListResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateDashboardListResponse) StatusCode() int {
+func (r UpdateDashboardListResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreatePublicDashboardResponse struct {
+type CreatePublicDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SharedDashboard
@@ -40576,7 +40576,7 @@ type CreatePublicDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreatePublicDashboardResponse) Status() string {
+func (r CreatePublicDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40584,14 +40584,14 @@ func (r CreatePublicDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreatePublicDashboardResponse) StatusCode() int {
+func (r CreatePublicDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeletePublicDashboardResponse struct {
+type DeletePublicDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DeleteSharedDashboardResponse
@@ -40601,7 +40601,7 @@ type DeletePublicDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeletePublicDashboardResponse) Status() string {
+func (r DeletePublicDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40609,14 +40609,14 @@ func (r DeletePublicDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeletePublicDashboardResponse) StatusCode() int {
+func (r DeletePublicDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetPublicDashboardResponse struct {
+type GetPublicDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SharedDashboard
@@ -40626,7 +40626,7 @@ type GetPublicDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetPublicDashboardResponse) Status() string {
+func (r GetPublicDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40634,14 +40634,14 @@ func (r GetPublicDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetPublicDashboardResponse) StatusCode() int {
+func (r GetPublicDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdatePublicDashboardResponse struct {
+type UpdatePublicDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SharedDashboard
@@ -40652,7 +40652,7 @@ type UpdatePublicDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdatePublicDashboardResponse) Status() string {
+func (r UpdatePublicDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40660,14 +40660,14 @@ func (r UpdatePublicDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdatePublicDashboardResponse) StatusCode() int {
+func (r UpdatePublicDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeletePublicDashboardInvitationResponse struct {
+type DeletePublicDashboardInvitationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -40676,7 +40676,7 @@ type DeletePublicDashboardInvitationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeletePublicDashboardInvitationResponse) Status() string {
+func (r DeletePublicDashboardInvitationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40684,14 +40684,14 @@ func (r DeletePublicDashboardInvitationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeletePublicDashboardInvitationResponse) StatusCode() int {
+func (r DeletePublicDashboardInvitationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetPublicDashboardInvitationsResponse struct {
+type GetPublicDashboardInvitationsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SharedDashboardInvites
@@ -40701,7 +40701,7 @@ type GetPublicDashboardInvitationsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetPublicDashboardInvitationsResponse) Status() string {
+func (r GetPublicDashboardInvitationsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40709,14 +40709,14 @@ func (r GetPublicDashboardInvitationsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetPublicDashboardInvitationsResponse) StatusCode() int {
+func (r GetPublicDashboardInvitationsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SendPublicDashboardInvitationResponse struct {
+type SendPublicDashboardInvitationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON201      *SharedDashboardInvites
@@ -40727,7 +40727,7 @@ type SendPublicDashboardInvitationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SendPublicDashboardInvitationResponse) Status() string {
+func (r SendPublicDashboardInvitationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40735,14 +40735,14 @@ func (r SendPublicDashboardInvitationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SendPublicDashboardInvitationResponse) StatusCode() int {
+func (r SendPublicDashboardInvitationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteDashboardResponse struct {
+type DeleteDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DashboardDeleteResponse
@@ -40752,7 +40752,7 @@ type DeleteDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteDashboardResponse) Status() string {
+func (r DeleteDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40760,14 +40760,14 @@ func (r DeleteDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteDashboardResponse) StatusCode() int {
+func (r DeleteDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetDashboardResponse struct {
+type GetDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Dashboard
@@ -40777,7 +40777,7 @@ type GetDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetDashboardResponse) Status() string {
+func (r GetDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40785,14 +40785,14 @@ func (r GetDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetDashboardResponse) StatusCode() int {
+func (r GetDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateDashboardResponse struct {
+type UpdateDashboardResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Dashboard
@@ -40803,7 +40803,7 @@ type UpdateDashboardResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateDashboardResponse) Status() string {
+func (r UpdateDashboardResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40811,21 +40811,21 @@ func (r UpdateDashboardResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateDashboardResponse) StatusCode() int {
+func (r UpdateDashboardResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SubmitDistributionPointsResponse struct {
+type SubmitDistributionPointsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON429      *TooManyRequestsResponse
 }
 
 // Status returns HTTPResponse.Status
-func (r SubmitDistributionPointsResponse) Status() string {
+func (r SubmitDistributionPointsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40833,14 +40833,14 @@ func (r SubmitDistributionPointsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SubmitDistributionPointsResponse) StatusCode() int {
+func (r SubmitDistributionPointsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListDowntimesResponse struct {
+type ListDowntimesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]Downtime
@@ -40849,7 +40849,7 @@ type ListDowntimesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListDowntimesResponse) Status() string {
+func (r ListDowntimesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40857,14 +40857,14 @@ func (r ListDowntimesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListDowntimesResponse) StatusCode() int {
+func (r ListDowntimesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateDowntimeResponse struct {
+type CreateDowntimeResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Downtime
@@ -40874,7 +40874,7 @@ type CreateDowntimeResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateDowntimeResponse) Status() string {
+func (r CreateDowntimeResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40882,14 +40882,14 @@ func (r CreateDowntimeResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateDowntimeResponse) StatusCode() int {
+func (r CreateDowntimeResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CancelDowntimesByScopeResponse struct {
+type CancelDowntimesByScopeResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *CanceledDowntimesIds
@@ -40900,7 +40900,7 @@ type CancelDowntimesByScopeResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CancelDowntimesByScopeResponse) Status() string {
+func (r CancelDowntimesByScopeResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40908,14 +40908,14 @@ func (r CancelDowntimesByScopeResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CancelDowntimesByScopeResponse) StatusCode() int {
+func (r CancelDowntimesByScopeResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CancelDowntimeResponse struct {
+type CancelDowntimeResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -40924,7 +40924,7 @@ type CancelDowntimeResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CancelDowntimeResponse) Status() string {
+func (r CancelDowntimeResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40932,14 +40932,14 @@ func (r CancelDowntimeResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CancelDowntimeResponse) StatusCode() int {
+func (r CancelDowntimeResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetDowntimeResponse struct {
+type GetDowntimeResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Downtime
@@ -40949,7 +40949,7 @@ type GetDowntimeResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetDowntimeResponse) Status() string {
+func (r GetDowntimeResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40957,14 +40957,14 @@ func (r GetDowntimeResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetDowntimeResponse) StatusCode() int {
+func (r GetDowntimeResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateDowntimeResponse struct {
+type UpdateDowntimeResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Downtime
@@ -40975,7 +40975,7 @@ type UpdateDowntimeResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateDowntimeResponse) Status() string {
+func (r UpdateDowntimeResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -40983,14 +40983,14 @@ func (r UpdateDowntimeResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateDowntimeResponse) StatusCode() int {
+func (r UpdateDowntimeResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListEventsResponse struct {
+type ListEventsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *EventListResponse
@@ -41000,7 +41000,7 @@ type ListEventsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListEventsResponse) Status() string {
+func (r ListEventsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41008,14 +41008,14 @@ func (r ListEventsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListEventsResponse) StatusCode() int {
+func (r ListEventsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateEventResponse struct {
+type CreateEventResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON202      *EventCreateResponse
@@ -41024,7 +41024,7 @@ type CreateEventResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateEventResponse) Status() string {
+func (r CreateEventResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41032,14 +41032,14 @@ func (r CreateEventResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateEventResponse) StatusCode() int {
+func (r CreateEventResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetEventResponse struct {
+type GetEventResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *EventResponse
@@ -41049,7 +41049,7 @@ type GetEventResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetEventResponse) Status() string {
+func (r GetEventResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41057,14 +41057,14 @@ func (r GetEventResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetEventResponse) StatusCode() int {
+func (r GetEventResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetGraphSnapshotResponse struct {
+type GetGraphSnapshotResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *GraphSnapshot
@@ -41074,7 +41074,7 @@ type GetGraphSnapshotResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetGraphSnapshotResponse) Status() string {
+func (r GetGraphSnapshotResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41082,14 +41082,14 @@ func (r GetGraphSnapshotResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetGraphSnapshotResponse) StatusCode() int {
+func (r GetGraphSnapshotResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type MuteHostResponse struct {
+type MuteHostResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *HostMuteResponse
@@ -41099,7 +41099,7 @@ type MuteHostResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r MuteHostResponse) Status() string {
+func (r MuteHostResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41107,14 +41107,14 @@ func (r MuteHostResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r MuteHostResponse) StatusCode() int {
+func (r MuteHostResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UnmuteHostResponse struct {
+type UnmuteHostResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *HostMuteResponse
@@ -41124,7 +41124,7 @@ type UnmuteHostResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UnmuteHostResponse) Status() string {
+func (r UnmuteHostResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41132,14 +41132,14 @@ func (r UnmuteHostResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UnmuteHostResponse) StatusCode() int {
+func (r UnmuteHostResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListHostsResponse struct {
+type ListHostsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *HostListResponse
@@ -41149,7 +41149,7 @@ type ListHostsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListHostsResponse) Status() string {
+func (r ListHostsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41157,14 +41157,14 @@ func (r ListHostsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListHostsResponse) StatusCode() int {
+func (r ListHostsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetHostTotalsResponse struct {
+type GetHostTotalsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *HostTotals
@@ -41174,7 +41174,7 @@ type GetHostTotalsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetHostTotalsResponse) Status() string {
+func (r GetHostTotalsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41182,14 +41182,14 @@ func (r GetHostTotalsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetHostTotalsResponse) StatusCode() int {
+func (r GetHostTotalsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteAWSAccountResponse struct {
+type DeleteAWSAccountResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41200,7 +41200,7 @@ type DeleteAWSAccountResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteAWSAccountResponse) Status() string {
+func (r DeleteAWSAccountResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41208,14 +41208,14 @@ func (r DeleteAWSAccountResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteAWSAccountResponse) StatusCode() int {
+func (r DeleteAWSAccountResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAWSAccountsResponse struct {
+type ListAWSAccountsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSAccountListResponse
@@ -41225,7 +41225,7 @@ type ListAWSAccountsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAWSAccountsResponse) Status() string {
+func (r ListAWSAccountsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41233,14 +41233,14 @@ func (r ListAWSAccountsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAWSAccountsResponse) StatusCode() int {
+func (r ListAWSAccountsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateAWSAccountResponse struct {
+type CreateAWSAccountResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSAccountCreateResponse
@@ -41251,7 +41251,7 @@ type CreateAWSAccountResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateAWSAccountResponse) Status() string {
+func (r CreateAWSAccountResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41259,14 +41259,14 @@ func (r CreateAWSAccountResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateAWSAccountResponse) StatusCode() int {
+func (r CreateAWSAccountResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateAWSAccountResponse struct {
+type UpdateAWSAccountResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41277,7 +41277,7 @@ type UpdateAWSAccountResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateAWSAccountResponse) Status() string {
+func (r UpdateAWSAccountResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41285,14 +41285,14 @@ func (r UpdateAWSAccountResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateAWSAccountResponse) StatusCode() int {
+func (r UpdateAWSAccountResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAvailableAWSNamespacesResponse struct {
+type ListAvailableAWSNamespacesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]string
@@ -41301,7 +41301,7 @@ type ListAvailableAWSNamespacesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAvailableAWSNamespacesResponse) Status() string {
+func (r ListAvailableAWSNamespacesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41309,14 +41309,14 @@ func (r ListAvailableAWSNamespacesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAvailableAWSNamespacesResponse) StatusCode() int {
+func (r ListAvailableAWSNamespacesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteAWSEventBridgeSourceResponse struct {
+type DeleteAWSEventBridgeSourceResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSEventBridgeDeleteResponse
@@ -41326,7 +41326,7 @@ type DeleteAWSEventBridgeSourceResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteAWSEventBridgeSourceResponse) Status() string {
+func (r DeleteAWSEventBridgeSourceResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41334,14 +41334,14 @@ func (r DeleteAWSEventBridgeSourceResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteAWSEventBridgeSourceResponse) StatusCode() int {
+func (r DeleteAWSEventBridgeSourceResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAWSEventBridgeSourcesResponse struct {
+type ListAWSEventBridgeSourcesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSEventBridgeListResponse
@@ -41351,7 +41351,7 @@ type ListAWSEventBridgeSourcesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAWSEventBridgeSourcesResponse) Status() string {
+func (r ListAWSEventBridgeSourcesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41359,14 +41359,14 @@ func (r ListAWSEventBridgeSourcesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAWSEventBridgeSourcesResponse) StatusCode() int {
+func (r ListAWSEventBridgeSourcesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateAWSEventBridgeSourceResponse struct {
+type CreateAWSEventBridgeSourceResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSEventBridgeCreateResponse
@@ -41376,7 +41376,7 @@ type CreateAWSEventBridgeSourceResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateAWSEventBridgeSourceResponse) Status() string {
+func (r CreateAWSEventBridgeSourceResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41384,14 +41384,14 @@ func (r CreateAWSEventBridgeSourceResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateAWSEventBridgeSourceResponse) StatusCode() int {
+func (r CreateAWSEventBridgeSourceResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteAWSTagFilterResponse struct {
+type DeleteAWSTagFilterResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41401,7 +41401,7 @@ type DeleteAWSTagFilterResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteAWSTagFilterResponse) Status() string {
+func (r DeleteAWSTagFilterResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41409,14 +41409,14 @@ func (r DeleteAWSTagFilterResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteAWSTagFilterResponse) StatusCode() int {
+func (r DeleteAWSTagFilterResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAWSTagFiltersResponse struct {
+type ListAWSTagFiltersResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSTagFilterListResponse
@@ -41426,7 +41426,7 @@ type ListAWSTagFiltersResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAWSTagFiltersResponse) Status() string {
+func (r ListAWSTagFiltersResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41434,14 +41434,14 @@ func (r ListAWSTagFiltersResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAWSTagFiltersResponse) StatusCode() int {
+func (r ListAWSTagFiltersResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateAWSTagFilterResponse struct {
+type CreateAWSTagFilterResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41451,7 +41451,7 @@ type CreateAWSTagFilterResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateAWSTagFilterResponse) Status() string {
+func (r CreateAWSTagFilterResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41459,14 +41459,14 @@ func (r CreateAWSTagFilterResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateAWSTagFilterResponse) StatusCode() int {
+func (r CreateAWSTagFilterResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateNewAWSExternalIDResponse struct {
+type CreateNewAWSExternalIDResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSAccountCreateResponse
@@ -41476,7 +41476,7 @@ type CreateNewAWSExternalIDResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateNewAWSExternalIDResponse) Status() string {
+func (r CreateNewAWSExternalIDResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41484,14 +41484,14 @@ func (r CreateNewAWSExternalIDResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateNewAWSExternalIDResponse) StatusCode() int {
+func (r CreateNewAWSExternalIDResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteAWSLambdaARNResponse struct {
+type DeleteAWSLambdaARNResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41501,7 +41501,7 @@ type DeleteAWSLambdaARNResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteAWSLambdaARNResponse) Status() string {
+func (r DeleteAWSLambdaARNResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41509,14 +41509,14 @@ func (r DeleteAWSLambdaARNResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteAWSLambdaARNResponse) StatusCode() int {
+func (r DeleteAWSLambdaARNResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAWSLogsIntegrationsResponse struct {
+type ListAWSLogsIntegrationsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]AWSLogsListResponse
@@ -41526,7 +41526,7 @@ type ListAWSLogsIntegrationsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAWSLogsIntegrationsResponse) Status() string {
+func (r ListAWSLogsIntegrationsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41534,14 +41534,14 @@ func (r ListAWSLogsIntegrationsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAWSLogsIntegrationsResponse) StatusCode() int {
+func (r ListAWSLogsIntegrationsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateAWSLambdaARNResponse struct {
+type CreateAWSLambdaARNResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41551,7 +41551,7 @@ type CreateAWSLambdaARNResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateAWSLambdaARNResponse) Status() string {
+func (r CreateAWSLambdaARNResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41559,14 +41559,14 @@ func (r CreateAWSLambdaARNResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateAWSLambdaARNResponse) StatusCode() int {
+func (r CreateAWSLambdaARNResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CheckAWSLogsLambdaAsyncResponse struct {
+type CheckAWSLogsLambdaAsyncResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSLogsAsyncResponse
@@ -41576,7 +41576,7 @@ type CheckAWSLogsLambdaAsyncResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CheckAWSLogsLambdaAsyncResponse) Status() string {
+func (r CheckAWSLogsLambdaAsyncResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41584,14 +41584,14 @@ func (r CheckAWSLogsLambdaAsyncResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CheckAWSLogsLambdaAsyncResponse) StatusCode() int {
+func (r CheckAWSLogsLambdaAsyncResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAWSLogsServicesResponse struct {
+type ListAWSLogsServicesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]AWSLogsListServicesResponse
@@ -41600,7 +41600,7 @@ type ListAWSLogsServicesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAWSLogsServicesResponse) Status() string {
+func (r ListAWSLogsServicesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41608,14 +41608,14 @@ func (r ListAWSLogsServicesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAWSLogsServicesResponse) StatusCode() int {
+func (r ListAWSLogsServicesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type EnableAWSLogServicesResponse struct {
+type EnableAWSLogServicesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41625,7 +41625,7 @@ type EnableAWSLogServicesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r EnableAWSLogServicesResponse) Status() string {
+func (r EnableAWSLogServicesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41633,14 +41633,14 @@ func (r EnableAWSLogServicesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r EnableAWSLogServicesResponse) StatusCode() int {
+func (r EnableAWSLogServicesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CheckAWSLogsServicesAsyncResponse struct {
+type CheckAWSLogsServicesAsyncResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AWSLogsAsyncResponse
@@ -41650,7 +41650,7 @@ type CheckAWSLogsServicesAsyncResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CheckAWSLogsServicesAsyncResponse) Status() string {
+func (r CheckAWSLogsServicesAsyncResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41658,14 +41658,14 @@ func (r CheckAWSLogsServicesAsyncResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CheckAWSLogsServicesAsyncResponse) StatusCode() int {
+func (r CheckAWSLogsServicesAsyncResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteAzureIntegrationResponse struct {
+type DeleteAzureIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41675,7 +41675,7 @@ type DeleteAzureIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteAzureIntegrationResponse) Status() string {
+func (r DeleteAzureIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41683,14 +41683,14 @@ func (r DeleteAzureIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteAzureIntegrationResponse) StatusCode() int {
+func (r DeleteAzureIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListAzureIntegrationResponse struct {
+type ListAzureIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AzureAccountListResponse
@@ -41700,7 +41700,7 @@ type ListAzureIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListAzureIntegrationResponse) Status() string {
+func (r ListAzureIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41708,14 +41708,14 @@ func (r ListAzureIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListAzureIntegrationResponse) StatusCode() int {
+func (r ListAzureIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateAzureIntegrationResponse struct {
+type CreateAzureIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41725,7 +41725,7 @@ type CreateAzureIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateAzureIntegrationResponse) Status() string {
+func (r CreateAzureIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41733,14 +41733,14 @@ func (r CreateAzureIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateAzureIntegrationResponse) StatusCode() int {
+func (r CreateAzureIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateAzureIntegrationResponse struct {
+type UpdateAzureIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41750,7 +41750,7 @@ type UpdateAzureIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateAzureIntegrationResponse) Status() string {
+func (r UpdateAzureIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41758,14 +41758,14 @@ func (r UpdateAzureIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateAzureIntegrationResponse) StatusCode() int {
+func (r UpdateAzureIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateAzureHostFiltersResponse struct {
+type UpdateAzureHostFiltersResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41775,7 +41775,7 @@ type UpdateAzureHostFiltersResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateAzureHostFiltersResponse) Status() string {
+func (r UpdateAzureHostFiltersResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41783,14 +41783,14 @@ func (r UpdateAzureHostFiltersResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateAzureHostFiltersResponse) StatusCode() int {
+func (r UpdateAzureHostFiltersResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteGCPIntegrationResponse struct {
+type DeleteGCPIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41800,7 +41800,7 @@ type DeleteGCPIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteGCPIntegrationResponse) Status() string {
+func (r DeleteGCPIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41808,14 +41808,14 @@ func (r DeleteGCPIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteGCPIntegrationResponse) StatusCode() int {
+func (r DeleteGCPIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListGCPIntegrationResponse struct {
+type ListGCPIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *GCPAccountListResponse
@@ -41825,7 +41825,7 @@ type ListGCPIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListGCPIntegrationResponse) Status() string {
+func (r ListGCPIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41833,14 +41833,14 @@ func (r ListGCPIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListGCPIntegrationResponse) StatusCode() int {
+func (r ListGCPIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateGCPIntegrationResponse struct {
+type CreateGCPIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41850,7 +41850,7 @@ type CreateGCPIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateGCPIntegrationResponse) Status() string {
+func (r CreateGCPIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41858,14 +41858,14 @@ func (r CreateGCPIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateGCPIntegrationResponse) StatusCode() int {
+func (r CreateGCPIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateGCPIntegrationResponse struct {
+type UpdateGCPIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -41875,7 +41875,7 @@ type UpdateGCPIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateGCPIntegrationResponse) Status() string {
+func (r UpdateGCPIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41883,14 +41883,14 @@ func (r UpdateGCPIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateGCPIntegrationResponse) StatusCode() int {
+func (r UpdateGCPIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreatePagerDutyIntegrationServiceResponse struct {
+type CreatePagerDutyIntegrationServiceResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON201      *PagerDutyServiceName
@@ -41900,7 +41900,7 @@ type CreatePagerDutyIntegrationServiceResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreatePagerDutyIntegrationServiceResponse) Status() string {
+func (r CreatePagerDutyIntegrationServiceResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41908,14 +41908,14 @@ func (r CreatePagerDutyIntegrationServiceResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreatePagerDutyIntegrationServiceResponse) StatusCode() int {
+func (r CreatePagerDutyIntegrationServiceResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeletePagerDutyIntegrationServiceResponse struct {
+type DeletePagerDutyIntegrationServiceResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -41924,7 +41924,7 @@ type DeletePagerDutyIntegrationServiceResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeletePagerDutyIntegrationServiceResponse) Status() string {
+func (r DeletePagerDutyIntegrationServiceResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41932,14 +41932,14 @@ func (r DeletePagerDutyIntegrationServiceResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeletePagerDutyIntegrationServiceResponse) StatusCode() int {
+func (r DeletePagerDutyIntegrationServiceResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetPagerDutyIntegrationServiceResponse struct {
+type GetPagerDutyIntegrationServiceResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *PagerDutyServiceName
@@ -41949,7 +41949,7 @@ type GetPagerDutyIntegrationServiceResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetPagerDutyIntegrationServiceResponse) Status() string {
+func (r GetPagerDutyIntegrationServiceResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41957,14 +41957,14 @@ func (r GetPagerDutyIntegrationServiceResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetPagerDutyIntegrationServiceResponse) StatusCode() int {
+func (r GetPagerDutyIntegrationServiceResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdatePagerDutyIntegrationServiceResponse struct {
+type UpdatePagerDutyIntegrationServiceResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *APIErrorResponse
@@ -41974,7 +41974,7 @@ type UpdatePagerDutyIntegrationServiceResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdatePagerDutyIntegrationServiceResponse) Status() string {
+func (r UpdatePagerDutyIntegrationServiceResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -41982,14 +41982,14 @@ func (r UpdatePagerDutyIntegrationServiceResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdatePagerDutyIntegrationServiceResponse) StatusCode() int {
+func (r UpdatePagerDutyIntegrationServiceResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSlackIntegrationChannelsResponse struct {
+type GetSlackIntegrationChannelsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SlackIntegrationChannels
@@ -42000,7 +42000,7 @@ type GetSlackIntegrationChannelsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSlackIntegrationChannelsResponse) Status() string {
+func (r GetSlackIntegrationChannelsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42008,14 +42008,14 @@ func (r GetSlackIntegrationChannelsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSlackIntegrationChannelsResponse) StatusCode() int {
+func (r GetSlackIntegrationChannelsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateSlackIntegrationChannelResponse struct {
+type CreateSlackIntegrationChannelResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SlackIntegrationChannel
@@ -42026,7 +42026,7 @@ type CreateSlackIntegrationChannelResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateSlackIntegrationChannelResponse) Status() string {
+func (r CreateSlackIntegrationChannelResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42034,14 +42034,14 @@ func (r CreateSlackIntegrationChannelResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateSlackIntegrationChannelResponse) StatusCode() int {
+func (r CreateSlackIntegrationChannelResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type RemoveSlackIntegrationChannelResponse struct {
+type RemoveSlackIntegrationChannelResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *APIErrorResponse
@@ -42051,7 +42051,7 @@ type RemoveSlackIntegrationChannelResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r RemoveSlackIntegrationChannelResponse) Status() string {
+func (r RemoveSlackIntegrationChannelResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42059,40 +42059,14 @@ func (r RemoveSlackIntegrationChannelResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r RemoveSlackIntegrationChannelResponse) StatusCode() int {
+func (r RemoveSlackIntegrationChannelResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSlackIntegrationChannelResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *SlackIntegrationChannel
-	JSON400      *APIErrorResponse
-	JSON403      *APIErrorResponse
-	JSON404      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r GetSlackIntegrationChannelResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetSlackIntegrationChannelResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type UpdateSlackIntegrationChannelResponse struct {
+type GetSlackIntegrationChannelResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SlackIntegrationChannel
@@ -42103,7 +42077,7 @@ type UpdateSlackIntegrationChannelResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateSlackIntegrationChannelResponse) Status() string {
+func (r GetSlackIntegrationChannelResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42111,14 +42085,40 @@ func (r UpdateSlackIntegrationChannelResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateSlackIntegrationChannelResponse) StatusCode() int {
+func (r GetSlackIntegrationChannelResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateWebhooksIntegrationCustomVariableResponse struct {
+type UpdateSlackIntegrationChannelResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *SlackIntegrationChannel
+	JSON400      *APIErrorResponse
+	JSON403      *APIErrorResponse
+	JSON404      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r UpdateSlackIntegrationChannelResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r UpdateSlackIntegrationChannelResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type CreateWebhooksIntegrationCustomVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON201      *WebhooksIntegrationCustomVariableResponse
@@ -42128,7 +42128,7 @@ type CreateWebhooksIntegrationCustomVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateWebhooksIntegrationCustomVariableResponse) Status() string {
+func (r CreateWebhooksIntegrationCustomVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42136,14 +42136,14 @@ func (r CreateWebhooksIntegrationCustomVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateWebhooksIntegrationCustomVariableResponse) StatusCode() int {
+func (r CreateWebhooksIntegrationCustomVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteWebhooksIntegrationCustomVariableResponse struct {
+type DeleteWebhooksIntegrationCustomVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -42152,7 +42152,7 @@ type DeleteWebhooksIntegrationCustomVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteWebhooksIntegrationCustomVariableResponse) Status() string {
+func (r DeleteWebhooksIntegrationCustomVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42160,40 +42160,14 @@ func (r DeleteWebhooksIntegrationCustomVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteWebhooksIntegrationCustomVariableResponse) StatusCode() int {
+func (r DeleteWebhooksIntegrationCustomVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetWebhooksIntegrationCustomVariableResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *WebhooksIntegrationCustomVariableResponse
-	JSON400      *APIErrorResponse
-	JSON403      *APIErrorResponse
-	JSON404      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r GetWebhooksIntegrationCustomVariableResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetWebhooksIntegrationCustomVariableResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type UpdateWebhooksIntegrationCustomVariableResponse struct {
+type GetWebhooksIntegrationCustomVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *WebhooksIntegrationCustomVariableResponse
@@ -42204,7 +42178,7 @@ type UpdateWebhooksIntegrationCustomVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateWebhooksIntegrationCustomVariableResponse) Status() string {
+func (r GetWebhooksIntegrationCustomVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42212,14 +42186,40 @@ func (r UpdateWebhooksIntegrationCustomVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateWebhooksIntegrationCustomVariableResponse) StatusCode() int {
+func (r GetWebhooksIntegrationCustomVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateWebhooksIntegrationResponse struct {
+type UpdateWebhooksIntegrationCustomVariableResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *WebhooksIntegrationCustomVariableResponse
+	JSON400      *APIErrorResponse
+	JSON403      *APIErrorResponse
+	JSON404      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r UpdateWebhooksIntegrationCustomVariableResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r UpdateWebhooksIntegrationCustomVariableResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type CreateWebhooksIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON201      *WebhooksIntegration
@@ -42229,7 +42229,7 @@ type CreateWebhooksIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateWebhooksIntegrationResponse) Status() string {
+func (r CreateWebhooksIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42237,14 +42237,14 @@ func (r CreateWebhooksIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateWebhooksIntegrationResponse) StatusCode() int {
+func (r CreateWebhooksIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteWebhooksIntegrationResponse struct {
+type DeleteWebhooksIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -42253,7 +42253,7 @@ type DeleteWebhooksIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteWebhooksIntegrationResponse) Status() string {
+func (r DeleteWebhooksIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42261,40 +42261,14 @@ func (r DeleteWebhooksIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteWebhooksIntegrationResponse) StatusCode() int {
+func (r DeleteWebhooksIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetWebhooksIntegrationResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *WebhooksIntegration
-	JSON400      *APIErrorResponse
-	JSON403      *APIErrorResponse
-	JSON404      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r GetWebhooksIntegrationResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetWebhooksIntegrationResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type UpdateWebhooksIntegrationResponse struct {
+type GetWebhooksIntegrationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *WebhooksIntegration
@@ -42305,7 +42279,7 @@ type UpdateWebhooksIntegrationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateWebhooksIntegrationResponse) Status() string {
+func (r GetWebhooksIntegrationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42313,14 +42287,40 @@ func (r UpdateWebhooksIntegrationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateWebhooksIntegrationResponse) StatusCode() int {
+func (r GetWebhooksIntegrationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListLogsResponse struct {
+type UpdateWebhooksIntegrationResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *WebhooksIntegration
+	JSON400      *APIErrorResponse
+	JSON403      *APIErrorResponse
+	JSON404      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r UpdateWebhooksIntegrationResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r UpdateWebhooksIntegrationResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type ListLogsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsListResponse
@@ -42330,7 +42330,7 @@ type ListLogsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListLogsResponse) Status() string {
+func (r ListLogsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42338,14 +42338,14 @@ func (r ListLogsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListLogsResponse) StatusCode() int {
+func (r ListLogsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetLogsIndexOrderResponse struct {
+type GetLogsIndexOrderResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsIndexesOrder
@@ -42354,7 +42354,7 @@ type GetLogsIndexOrderResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetLogsIndexOrderResponse) Status() string {
+func (r GetLogsIndexOrderResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42362,14 +42362,14 @@ func (r GetLogsIndexOrderResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetLogsIndexOrderResponse) StatusCode() int {
+func (r GetLogsIndexOrderResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateLogsIndexOrderResponse struct {
+type UpdateLogsIndexOrderResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsIndexesOrder
@@ -42379,7 +42379,7 @@ type UpdateLogsIndexOrderResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateLogsIndexOrderResponse) Status() string {
+func (r UpdateLogsIndexOrderResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42387,14 +42387,14 @@ func (r UpdateLogsIndexOrderResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateLogsIndexOrderResponse) StatusCode() int {
+func (r UpdateLogsIndexOrderResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListLogIndexesResponse struct {
+type ListLogIndexesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsIndexListResponse
@@ -42403,7 +42403,7 @@ type ListLogIndexesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListLogIndexesResponse) Status() string {
+func (r ListLogIndexesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42411,14 +42411,14 @@ func (r ListLogIndexesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListLogIndexesResponse) StatusCode() int {
+func (r ListLogIndexesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateLogsIndexResponse struct {
+type CreateLogsIndexResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsIndex
@@ -42429,7 +42429,7 @@ type CreateLogsIndexResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateLogsIndexResponse) Status() string {
+func (r CreateLogsIndexResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42437,14 +42437,14 @@ func (r CreateLogsIndexResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateLogsIndexResponse) StatusCode() int {
+func (r CreateLogsIndexResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteLogsIndexResponse struct {
+type DeleteLogsIndexResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -42453,7 +42453,7 @@ type DeleteLogsIndexResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteLogsIndexResponse) Status() string {
+func (r DeleteLogsIndexResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42461,14 +42461,14 @@ func (r DeleteLogsIndexResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteLogsIndexResponse) StatusCode() int {
+func (r DeleteLogsIndexResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetLogsIndexResponse struct {
+type GetLogsIndexResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsIndex
@@ -42478,7 +42478,7 @@ type GetLogsIndexResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetLogsIndexResponse) Status() string {
+func (r GetLogsIndexResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42486,14 +42486,14 @@ func (r GetLogsIndexResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetLogsIndexResponse) StatusCode() int {
+func (r GetLogsIndexResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateLogsIndexResponse struct {
+type UpdateLogsIndexResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsIndex
@@ -42503,7 +42503,7 @@ type UpdateLogsIndexResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateLogsIndexResponse) Status() string {
+func (r UpdateLogsIndexResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42511,14 +42511,14 @@ func (r UpdateLogsIndexResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateLogsIndexResponse) StatusCode() int {
+func (r UpdateLogsIndexResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetLogsPipelineOrderResponse struct {
+type GetLogsPipelineOrderResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsPipelinesOrder
@@ -42527,7 +42527,7 @@ type GetLogsPipelineOrderResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetLogsPipelineOrderResponse) Status() string {
+func (r GetLogsPipelineOrderResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42535,14 +42535,14 @@ func (r GetLogsPipelineOrderResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetLogsPipelineOrderResponse) StatusCode() int {
+func (r GetLogsPipelineOrderResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateLogsPipelineOrderResponse struct {
+type UpdateLogsPipelineOrderResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsPipelinesOrder
@@ -42553,7 +42553,7 @@ type UpdateLogsPipelineOrderResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateLogsPipelineOrderResponse) Status() string {
+func (r UpdateLogsPipelineOrderResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42561,14 +42561,14 @@ func (r UpdateLogsPipelineOrderResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateLogsPipelineOrderResponse) StatusCode() int {
+func (r UpdateLogsPipelineOrderResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListLogsPipelinesResponse struct {
+type ListLogsPipelinesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsPipelineList
@@ -42577,7 +42577,7 @@ type ListLogsPipelinesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListLogsPipelinesResponse) Status() string {
+func (r ListLogsPipelinesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42585,14 +42585,14 @@ func (r ListLogsPipelinesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListLogsPipelinesResponse) StatusCode() int {
+func (r ListLogsPipelinesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateLogsPipelineResponse struct {
+type CreateLogsPipelineResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsPipeline
@@ -42602,7 +42602,7 @@ type CreateLogsPipelineResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateLogsPipelineResponse) Status() string {
+func (r CreateLogsPipelineResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42610,14 +42610,14 @@ func (r CreateLogsPipelineResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateLogsPipelineResponse) StatusCode() int {
+func (r CreateLogsPipelineResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteLogsPipelineResponse struct {
+type DeleteLogsPipelineResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *LogsAPIErrorResponse
@@ -42626,7 +42626,7 @@ type DeleteLogsPipelineResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteLogsPipelineResponse) Status() string {
+func (r DeleteLogsPipelineResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42634,39 +42634,14 @@ func (r DeleteLogsPipelineResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteLogsPipelineResponse) StatusCode() int {
+func (r DeleteLogsPipelineResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetLogsPipelineResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *LogsPipeline
-	JSON400      *LogsAPIErrorResponse
-	JSON403      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r GetLogsPipelineResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetLogsPipelineResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type UpdateLogsPipelineResponse struct {
+type GetLogsPipelineResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *LogsPipeline
@@ -42676,7 +42651,7 @@ type UpdateLogsPipelineResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateLogsPipelineResponse) Status() string {
+func (r GetLogsPipelineResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42684,14 +42659,39 @@ func (r UpdateLogsPipelineResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateLogsPipelineResponse) StatusCode() int {
+func (r GetLogsPipelineResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListActiveMetricsResponse struct {
+type UpdateLogsPipelineResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *LogsPipeline
+	JSON400      *LogsAPIErrorResponse
+	JSON403      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r UpdateLogsPipelineResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r UpdateLogsPipelineResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type ListActiveMetricsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MetricsListResponse
@@ -42701,7 +42701,7 @@ type ListActiveMetricsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListActiveMetricsResponse) Status() string {
+func (r ListActiveMetricsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42709,14 +42709,14 @@ func (r ListActiveMetricsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListActiveMetricsResponse) StatusCode() int {
+func (r ListActiveMetricsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetMetricMetadataResponse struct {
+type GetMetricMetadataResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MetricMetadata
@@ -42726,7 +42726,7 @@ type GetMetricMetadataResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetMetricMetadataResponse) Status() string {
+func (r GetMetricMetadataResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42734,14 +42734,14 @@ func (r GetMetricMetadataResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetMetricMetadataResponse) StatusCode() int {
+func (r GetMetricMetadataResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateMetricMetadataResponse struct {
+type UpdateMetricMetadataResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MetricMetadata
@@ -42752,7 +42752,7 @@ type UpdateMetricMetadataResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateMetricMetadataResponse) Status() string {
+func (r UpdateMetricMetadataResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42760,14 +42760,14 @@ func (r UpdateMetricMetadataResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateMetricMetadataResponse) StatusCode() int {
+func (r UpdateMetricMetadataResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListMonitorsResponse struct {
+type ListMonitorsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]Monitor
@@ -42777,7 +42777,7 @@ type ListMonitorsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListMonitorsResponse) Status() string {
+func (r ListMonitorsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42785,14 +42785,14 @@ func (r ListMonitorsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListMonitorsResponse) StatusCode() int {
+func (r ListMonitorsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateMonitorResponse struct {
+type CreateMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Monitor
@@ -42802,7 +42802,7 @@ type CreateMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateMonitorResponse) Status() string {
+func (r CreateMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42810,14 +42810,14 @@ func (r CreateMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateMonitorResponse) StatusCode() int {
+func (r CreateMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CheckCanDeleteMonitorHTTPResponse struct {
+type CheckCanDeleteMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *CheckCanDeleteMonitorResponse
@@ -42828,7 +42828,7 @@ type CheckCanDeleteMonitorHTTPResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CheckCanDeleteMonitorHTTPResponse) Status() string {
+func (r CheckCanDeleteMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42836,14 +42836,14 @@ func (r CheckCanDeleteMonitorHTTPResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CheckCanDeleteMonitorHTTPResponse) StatusCode() int {
+func (r CheckCanDeleteMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SearchMonitorGroupsResponse struct {
+type SearchMonitorGroupsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MonitorGroupSearchResponse
@@ -42853,7 +42853,7 @@ type SearchMonitorGroupsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SearchMonitorGroupsResponse) Status() string {
+func (r SearchMonitorGroupsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42861,14 +42861,14 @@ func (r SearchMonitorGroupsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SearchMonitorGroupsResponse) StatusCode() int {
+func (r SearchMonitorGroupsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SearchMonitorsResponse struct {
+type SearchMonitorsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MonitorSearchResponse
@@ -42878,7 +42878,7 @@ type SearchMonitorsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SearchMonitorsResponse) Status() string {
+func (r SearchMonitorsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42886,14 +42886,14 @@ func (r SearchMonitorsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SearchMonitorsResponse) StatusCode() int {
+func (r SearchMonitorsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ValidateMonitorResponse struct {
+type ValidateMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -42903,7 +42903,7 @@ type ValidateMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ValidateMonitorResponse) Status() string {
+func (r ValidateMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42911,14 +42911,14 @@ func (r ValidateMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ValidateMonitorResponse) StatusCode() int {
+func (r ValidateMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteMonitorResponse struct {
+type DeleteMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *DeletedMonitor
@@ -42930,7 +42930,7 @@ type DeleteMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteMonitorResponse) Status() string {
+func (r DeleteMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42938,14 +42938,14 @@ func (r DeleteMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteMonitorResponse) StatusCode() int {
+func (r DeleteMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetMonitorResponse struct {
+type GetMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Monitor
@@ -42956,7 +42956,7 @@ type GetMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetMonitorResponse) Status() string {
+func (r GetMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42964,14 +42964,14 @@ func (r GetMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetMonitorResponse) StatusCode() int {
+func (r GetMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateMonitorResponse struct {
+type UpdateMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *Monitor
@@ -42983,7 +42983,7 @@ type UpdateMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateMonitorResponse) Status() string {
+func (r UpdateMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -42991,14 +42991,14 @@ func (r UpdateMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateMonitorResponse) StatusCode() int {
+func (r UpdateMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListMonitorDowntimesResponse struct {
+type ListMonitorDowntimesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]Downtime
@@ -43008,7 +43008,7 @@ type ListMonitorDowntimesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListMonitorDowntimesResponse) Status() string {
+func (r ListMonitorDowntimesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43016,14 +43016,14 @@ func (r ListMonitorDowntimesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListMonitorDowntimesResponse) StatusCode() int {
+func (r ListMonitorDowntimesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ValidateExistingMonitorResponse struct {
+type ValidateExistingMonitorResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -43033,7 +43033,7 @@ type ValidateExistingMonitorResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ValidateExistingMonitorResponse) Status() string {
+func (r ValidateExistingMonitorResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43041,14 +43041,14 @@ func (r ValidateExistingMonitorResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ValidateExistingMonitorResponse) StatusCode() int {
+func (r ValidateExistingMonitorResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetMonthlyCustomReportsResponse struct {
+type GetMonthlyCustomReportsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageCustomReportsResponse
@@ -43057,7 +43057,7 @@ type GetMonthlyCustomReportsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetMonthlyCustomReportsResponse) Status() string {
+func (r GetMonthlyCustomReportsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43065,14 +43065,14 @@ func (r GetMonthlyCustomReportsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetMonthlyCustomReportsResponse) StatusCode() int {
+func (r GetMonthlyCustomReportsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSpecifiedMonthlyCustomReportsResponse struct {
+type GetSpecifiedMonthlyCustomReportsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSpecifiedCustomReportsResponse
@@ -43083,7 +43083,7 @@ type GetSpecifiedMonthlyCustomReportsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSpecifiedMonthlyCustomReportsResponse) Status() string {
+func (r GetSpecifiedMonthlyCustomReportsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43091,14 +43091,14 @@ func (r GetSpecifiedMonthlyCustomReportsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSpecifiedMonthlyCustomReportsResponse) StatusCode() int {
+func (r GetSpecifiedMonthlyCustomReportsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListNotebooksResponse struct {
+type ListNotebooksResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *NotebooksResponse
@@ -43108,7 +43108,7 @@ type ListNotebooksResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListNotebooksResponse) Status() string {
+func (r ListNotebooksResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43116,14 +43116,14 @@ func (r ListNotebooksResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListNotebooksResponse) StatusCode() int {
+func (r ListNotebooksResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateNotebookResponse struct {
+type CreateNotebookResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *NotebookResponse
@@ -43133,7 +43133,7 @@ type CreateNotebookResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateNotebookResponse) Status() string {
+func (r CreateNotebookResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43141,14 +43141,14 @@ func (r CreateNotebookResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateNotebookResponse) StatusCode() int {
+func (r CreateNotebookResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteNotebookResponse struct {
+type DeleteNotebookResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *APIErrorResponse
@@ -43158,7 +43158,7 @@ type DeleteNotebookResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteNotebookResponse) Status() string {
+func (r DeleteNotebookResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43166,14 +43166,14 @@ func (r DeleteNotebookResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteNotebookResponse) StatusCode() int {
+func (r DeleteNotebookResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetNotebookResponse struct {
+type GetNotebookResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *NotebookResponse
@@ -43184,7 +43184,7 @@ type GetNotebookResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetNotebookResponse) Status() string {
+func (r GetNotebookResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43192,14 +43192,14 @@ func (r GetNotebookResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetNotebookResponse) StatusCode() int {
+func (r GetNotebookResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateNotebookResponse struct {
+type UpdateNotebookResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *NotebookResponse
@@ -43211,7 +43211,7 @@ type UpdateNotebookResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateNotebookResponse) Status() string {
+func (r UpdateNotebookResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43219,14 +43219,14 @@ func (r UpdateNotebookResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateNotebookResponse) StatusCode() int {
+func (r UpdateNotebookResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListOrgsResponse struct {
+type ListOrgsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *OrganizationListResponse
@@ -43235,7 +43235,7 @@ type ListOrgsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListOrgsResponse) Status() string {
+func (r ListOrgsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43243,14 +43243,14 @@ func (r ListOrgsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListOrgsResponse) StatusCode() int {
+func (r ListOrgsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateChildOrgResponse struct {
+type CreateChildOrgResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *OrganizationCreateResponse
@@ -43260,7 +43260,7 @@ type CreateChildOrgResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateChildOrgResponse) Status() string {
+func (r CreateChildOrgResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43268,14 +43268,14 @@ func (r CreateChildOrgResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateChildOrgResponse) StatusCode() int {
+func (r CreateChildOrgResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetOrgResponse struct {
+type GetOrgResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *OrganizationResponse
@@ -43285,7 +43285,7 @@ type GetOrgResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetOrgResponse) Status() string {
+func (r GetOrgResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43293,14 +43293,14 @@ func (r GetOrgResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetOrgResponse) StatusCode() int {
+func (r GetOrgResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateOrgResponse struct {
+type UpdateOrgResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *OrganizationResponse
@@ -43310,7 +43310,7 @@ type UpdateOrgResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateOrgResponse) Status() string {
+func (r UpdateOrgResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43318,14 +43318,14 @@ func (r UpdateOrgResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateOrgResponse) StatusCode() int {
+func (r UpdateOrgResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DowngradeOrgResponse struct {
+type DowngradeOrgResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *OrgDowngradedResponse
@@ -43335,7 +43335,7 @@ type DowngradeOrgResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DowngradeOrgResponse) Status() string {
+func (r DowngradeOrgResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43343,14 +43343,14 @@ func (r DowngradeOrgResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DowngradeOrgResponse) StatusCode() int {
+func (r DowngradeOrgResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UploadIdPForOrgResponse struct {
+type UploadIdPForOrgResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *IdpResponse
@@ -43361,7 +43361,7 @@ type UploadIdPForOrgResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UploadIdPForOrgResponse) Status() string {
+func (r UploadIdPForOrgResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43369,14 +43369,14 @@ func (r UploadIdPForOrgResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UploadIdPForOrgResponse) StatusCode() int {
+func (r UploadIdPForOrgResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type QueryMetricsResponse struct {
+type QueryMetricsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MetricsQueryResponse
@@ -43386,7 +43386,7 @@ type QueryMetricsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r QueryMetricsResponse) Status() string {
+func (r QueryMetricsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43394,14 +43394,14 @@ func (r QueryMetricsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r QueryMetricsResponse) StatusCode() int {
+func (r QueryMetricsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListMetricsResponse struct {
+type ListMetricsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *MetricSearchResponse
@@ -43411,7 +43411,7 @@ type ListMetricsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListMetricsResponse) Status() string {
+func (r ListMetricsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43419,14 +43419,14 @@ func (r ListMetricsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListMetricsResponse) StatusCode() int {
+func (r ListMetricsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type AddSecurityMonitoringSignalToIncidentResponse struct {
+type AddSecurityMonitoringSignalToIncidentResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SuccessfulSignalUpdateResponse
@@ -43437,7 +43437,7 @@ type AddSecurityMonitoringSignalToIncidentResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r AddSecurityMonitoringSignalToIncidentResponse) Status() string {
+func (r AddSecurityMonitoringSignalToIncidentResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43445,14 +43445,14 @@ func (r AddSecurityMonitoringSignalToIncidentResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r AddSecurityMonitoringSignalToIncidentResponse) StatusCode() int {
+func (r AddSecurityMonitoringSignalToIncidentResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type EditSecurityMonitoringSignalAssigneeResponse struct {
+type EditSecurityMonitoringSignalAssigneeResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SuccessfulSignalUpdateResponse
@@ -43463,7 +43463,7 @@ type EditSecurityMonitoringSignalAssigneeResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r EditSecurityMonitoringSignalAssigneeResponse) Status() string {
+func (r EditSecurityMonitoringSignalAssigneeResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43471,14 +43471,14 @@ func (r EditSecurityMonitoringSignalAssigneeResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r EditSecurityMonitoringSignalAssigneeResponse) StatusCode() int {
+func (r EditSecurityMonitoringSignalAssigneeResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type EditSecurityMonitoringSignalStateResponse struct {
+type EditSecurityMonitoringSignalStateResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SuccessfulSignalUpdateResponse
@@ -43489,7 +43489,7 @@ type EditSecurityMonitoringSignalStateResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r EditSecurityMonitoringSignalStateResponse) Status() string {
+func (r EditSecurityMonitoringSignalStateResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43497,21 +43497,21 @@ func (r EditSecurityMonitoringSignalStateResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r EditSecurityMonitoringSignalStateResponse) StatusCode() int {
+func (r EditSecurityMonitoringSignalStateResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SubmitMetricsResponse struct {
+type SubmitMetricsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON429      *TooManyRequestsResponse
 }
 
 // Status returns HTTPResponse.Status
-func (r SubmitMetricsResponse) Status() string {
+func (r SubmitMetricsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43519,14 +43519,14 @@ func (r SubmitMetricsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SubmitMetricsResponse) StatusCode() int {
+func (r SubmitMetricsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListSLOsResponse struct {
+type ListSLOsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOListResponse
@@ -43537,7 +43537,7 @@ type ListSLOsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListSLOsResponse) Status() string {
+func (r ListSLOsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43545,14 +43545,14 @@ func (r ListSLOsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListSLOsResponse) StatusCode() int {
+func (r ListSLOsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateSLOResponse struct {
+type CreateSLOResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOListResponse
@@ -43562,7 +43562,7 @@ type CreateSLOResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateSLOResponse) Status() string {
+func (r CreateSLOResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43570,14 +43570,14 @@ func (r CreateSLOResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateSLOResponse) StatusCode() int {
+func (r CreateSLOResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteSLOTimeframeInBulkResponse struct {
+type DeleteSLOTimeframeInBulkResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOBulkDeleteResponse
@@ -43587,7 +43587,7 @@ type DeleteSLOTimeframeInBulkResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteSLOTimeframeInBulkResponse) Status() string {
+func (r DeleteSLOTimeframeInBulkResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43595,14 +43595,14 @@ func (r DeleteSLOTimeframeInBulkResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteSLOTimeframeInBulkResponse) StatusCode() int {
+func (r DeleteSLOTimeframeInBulkResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CheckCanDeleteSLOHTTPResponse struct {
+type CheckCanDeleteSLOResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *CheckCanDeleteSLOResponse
@@ -43613,7 +43613,7 @@ type CheckCanDeleteSLOHTTPResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CheckCanDeleteSLOHTTPResponse) Status() string {
+func (r CheckCanDeleteSLOResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43621,14 +43621,14 @@ func (r CheckCanDeleteSLOHTTPResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CheckCanDeleteSLOHTTPResponse) StatusCode() int {
+func (r CheckCanDeleteSLOResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListSLOCorrectionResponse struct {
+type ListSLOCorrectionResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOCorrectionListResponse
@@ -43637,7 +43637,7 @@ type ListSLOCorrectionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListSLOCorrectionResponse) Status() string {
+func (r ListSLOCorrectionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43645,14 +43645,14 @@ func (r ListSLOCorrectionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListSLOCorrectionResponse) StatusCode() int {
+func (r ListSLOCorrectionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateSLOCorrectionResponse struct {
+type CreateSLOCorrectionResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOCorrectionResponse
@@ -43663,7 +43663,7 @@ type CreateSLOCorrectionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateSLOCorrectionResponse) Status() string {
+func (r CreateSLOCorrectionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43671,14 +43671,14 @@ func (r CreateSLOCorrectionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateSLOCorrectionResponse) StatusCode() int {
+func (r CreateSLOCorrectionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteSLOCorrectionResponse struct {
+type DeleteSLOCorrectionResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -43687,7 +43687,7 @@ type DeleteSLOCorrectionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteSLOCorrectionResponse) Status() string {
+func (r DeleteSLOCorrectionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43695,14 +43695,14 @@ func (r DeleteSLOCorrectionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteSLOCorrectionResponse) StatusCode() int {
+func (r DeleteSLOCorrectionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSLOCorrectionResponse struct {
+type GetSLOCorrectionResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOCorrectionResponse
@@ -43712,7 +43712,7 @@ type GetSLOCorrectionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSLOCorrectionResponse) Status() string {
+func (r GetSLOCorrectionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43720,14 +43720,14 @@ func (r GetSLOCorrectionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSLOCorrectionResponse) StatusCode() int {
+func (r GetSLOCorrectionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateSLOCorrectionResponse struct {
+type UpdateSLOCorrectionResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOCorrectionResponse
@@ -43738,7 +43738,7 @@ type UpdateSLOCorrectionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateSLOCorrectionResponse) Status() string {
+func (r UpdateSLOCorrectionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43746,14 +43746,14 @@ func (r UpdateSLOCorrectionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateSLOCorrectionResponse) StatusCode() int {
+func (r UpdateSLOCorrectionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SearchSLOHTTPResponse struct {
+type SearchSLOResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SearchSLOResponse
@@ -43763,7 +43763,7 @@ type SearchSLOHTTPResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SearchSLOHTTPResponse) Status() string {
+func (r SearchSLOResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43771,14 +43771,14 @@ func (r SearchSLOHTTPResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SearchSLOHTTPResponse) StatusCode() int {
+func (r SearchSLOResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteSLOResponse struct {
+type DeleteSLOResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLODeleteResponse
@@ -43789,7 +43789,7 @@ type DeleteSLOResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteSLOResponse) Status() string {
+func (r DeleteSLOResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43797,14 +43797,14 @@ func (r DeleteSLOResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteSLOResponse) StatusCode() int {
+func (r DeleteSLOResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSLOResponse struct {
+type GetSLOResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOResponse
@@ -43814,7 +43814,7 @@ type GetSLOResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSLOResponse) Status() string {
+func (r GetSLOResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43822,14 +43822,14 @@ func (r GetSLOResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSLOResponse) StatusCode() int {
+func (r GetSLOResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateSLOResponse struct {
+type UpdateSLOResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOListResponse
@@ -43840,7 +43840,7 @@ type UpdateSLOResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateSLOResponse) Status() string {
+func (r UpdateSLOResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43848,14 +43848,14 @@ func (r UpdateSLOResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateSLOResponse) StatusCode() int {
+func (r UpdateSLOResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSLOCorrectionsResponse struct {
+type GetSLOCorrectionsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOCorrectionListResponse
@@ -43866,7 +43866,7 @@ type GetSLOCorrectionsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSLOCorrectionsResponse) Status() string {
+func (r GetSLOCorrectionsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43874,14 +43874,14 @@ func (r GetSLOCorrectionsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSLOCorrectionsResponse) StatusCode() int {
+func (r GetSLOCorrectionsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSLOHistoryResponse struct {
+type GetSLOHistoryResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SLOHistoryResponse
@@ -43892,7 +43892,7 @@ type GetSLOHistoryResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSLOHistoryResponse) Status() string {
+func (r GetSLOHistoryResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43900,14 +43900,14 @@ func (r GetSLOHistoryResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSLOHistoryResponse) StatusCode() int {
+func (r GetSLOHistoryResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSyntheticsCIBatchResponse struct {
+type GetSyntheticsCIBatchResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsBatchDetails
@@ -43916,7 +43916,7 @@ type GetSyntheticsCIBatchResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSyntheticsCIBatchResponse) Status() string {
+func (r GetSyntheticsCIBatchResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43924,14 +43924,14 @@ func (r GetSyntheticsCIBatchResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSyntheticsCIBatchResponse) StatusCode() int {
+func (r GetSyntheticsCIBatchResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListLocationsResponse struct {
+type ListLocationsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsLocations
@@ -43939,7 +43939,7 @@ type ListLocationsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListLocationsResponse) Status() string {
+func (r ListLocationsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43947,14 +43947,14 @@ func (r ListLocationsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListLocationsResponse) StatusCode() int {
+func (r ListLocationsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreatePrivateLocationResponse struct {
+type CreatePrivateLocationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsPrivateLocationCreationResponse
@@ -43964,7 +43964,7 @@ type CreatePrivateLocationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreatePrivateLocationResponse) Status() string {
+func (r CreatePrivateLocationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43972,14 +43972,14 @@ func (r CreatePrivateLocationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreatePrivateLocationResponse) StatusCode() int {
+func (r CreatePrivateLocationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeletePrivateLocationResponse struct {
+type DeletePrivateLocationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON404      *APIErrorResponse
@@ -43987,7 +43987,7 @@ type DeletePrivateLocationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeletePrivateLocationResponse) Status() string {
+func (r DeletePrivateLocationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -43995,38 +43995,14 @@ func (r DeletePrivateLocationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeletePrivateLocationResponse) StatusCode() int {
+func (r DeletePrivateLocationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetPrivateLocationResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	JSON200      *SyntheticsPrivateLocation
-	JSON404      *APIErrorResponse
-	JSON429      *TooManyRequestsResponse
-}
-
-// Status returns HTTPResponse.Status
-func (r GetPrivateLocationResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetPrivateLocationResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-type UpdatePrivateLocationResponse struct {
+type GetPrivateLocationResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsPrivateLocation
@@ -44035,7 +44011,7 @@ type UpdatePrivateLocationResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdatePrivateLocationResponse) Status() string {
+func (r GetPrivateLocationResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44043,14 +44019,38 @@ func (r UpdatePrivateLocationResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdatePrivateLocationResponse) StatusCode() int {
+func (r GetPrivateLocationResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetSyntheticsDefaultLocationsResponse struct {
+type UpdatePrivateLocationResp struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *SyntheticsPrivateLocation
+	JSON404      *APIErrorResponse
+	JSON429      *TooManyRequestsResponse
+}
+
+// Status returns HTTPResponse.Status
+func (r UpdatePrivateLocationResp) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r UpdatePrivateLocationResp) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type GetSyntheticsDefaultLocationsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsDefaultLocations
@@ -44058,7 +44058,7 @@ type GetSyntheticsDefaultLocationsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetSyntheticsDefaultLocationsResponse) Status() string {
+func (r GetSyntheticsDefaultLocationsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44066,14 +44066,14 @@ func (r GetSyntheticsDefaultLocationsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetSyntheticsDefaultLocationsResponse) StatusCode() int {
+func (r GetSyntheticsDefaultLocationsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListTestsResponse struct {
+type ListTestsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsListTestsResponse
@@ -44083,7 +44083,7 @@ type ListTestsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListTestsResponse) Status() string {
+func (r ListTestsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44091,14 +44091,14 @@ func (r ListTestsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListTestsResponse) StatusCode() int {
+func (r ListTestsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateSyntheticsAPITestResponse struct {
+type CreateSyntheticsAPITestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsAPITest
@@ -44109,7 +44109,7 @@ type CreateSyntheticsAPITestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateSyntheticsAPITestResponse) Status() string {
+func (r CreateSyntheticsAPITestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44117,14 +44117,14 @@ func (r CreateSyntheticsAPITestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateSyntheticsAPITestResponse) StatusCode() int {
+func (r CreateSyntheticsAPITestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetAPITestResponse struct {
+type GetAPITestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsAPITest
@@ -44134,7 +44134,7 @@ type GetAPITestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetAPITestResponse) Status() string {
+func (r GetAPITestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44142,14 +44142,14 @@ func (r GetAPITestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetAPITestResponse) StatusCode() int {
+func (r GetAPITestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateAPITestResponse struct {
+type UpdateAPITestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsAPITest
@@ -44160,7 +44160,7 @@ type UpdateAPITestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateAPITestResponse) Status() string {
+func (r UpdateAPITestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44168,14 +44168,14 @@ func (r UpdateAPITestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateAPITestResponse) StatusCode() int {
+func (r UpdateAPITestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateSyntheticsBrowserTestResponse struct {
+type CreateSyntheticsBrowserTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsBrowserTest
@@ -44186,7 +44186,7 @@ type CreateSyntheticsBrowserTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateSyntheticsBrowserTestResponse) Status() string {
+func (r CreateSyntheticsBrowserTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44194,14 +44194,14 @@ func (r CreateSyntheticsBrowserTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateSyntheticsBrowserTestResponse) StatusCode() int {
+func (r CreateSyntheticsBrowserTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetBrowserTestResponse struct {
+type GetBrowserTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsBrowserTest
@@ -44211,7 +44211,7 @@ type GetBrowserTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetBrowserTestResponse) Status() string {
+func (r GetBrowserTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44219,14 +44219,14 @@ func (r GetBrowserTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetBrowserTestResponse) StatusCode() int {
+func (r GetBrowserTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateBrowserTestResponse struct {
+type UpdateBrowserTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsBrowserTest
@@ -44237,7 +44237,7 @@ type UpdateBrowserTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateBrowserTestResponse) Status() string {
+func (r UpdateBrowserTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44245,14 +44245,14 @@ func (r UpdateBrowserTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateBrowserTestResponse) StatusCode() int {
+func (r UpdateBrowserTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetBrowserTestLatestResultsResponse struct {
+type GetBrowserTestLatestResultsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsGetBrowserTestLatestResultsResponse
@@ -44262,7 +44262,7 @@ type GetBrowserTestLatestResultsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetBrowserTestLatestResultsResponse) Status() string {
+func (r GetBrowserTestLatestResultsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44270,14 +44270,14 @@ func (r GetBrowserTestLatestResultsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetBrowserTestLatestResultsResponse) StatusCode() int {
+func (r GetBrowserTestLatestResultsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetBrowserTestResultResponse struct {
+type GetBrowserTestResultResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsBrowserTestResultFull
@@ -44287,7 +44287,7 @@ type GetBrowserTestResultResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetBrowserTestResultResponse) Status() string {
+func (r GetBrowserTestResultResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44295,14 +44295,14 @@ func (r GetBrowserTestResultResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetBrowserTestResultResponse) StatusCode() int {
+func (r GetBrowserTestResultResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteTestsResponse struct {
+type DeleteTestsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsDeleteTestsResponse
@@ -44313,7 +44313,7 @@ type DeleteTestsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteTestsResponse) Status() string {
+func (r DeleteTestsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44321,14 +44321,14 @@ func (r DeleteTestsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteTestsResponse) StatusCode() int {
+func (r DeleteTestsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateSyntheticsMobileTestResponse struct {
+type CreateSyntheticsMobileTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsMobileTest
@@ -44339,7 +44339,7 @@ type CreateSyntheticsMobileTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateSyntheticsMobileTestResponse) Status() string {
+func (r CreateSyntheticsMobileTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44347,14 +44347,14 @@ func (r CreateSyntheticsMobileTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateSyntheticsMobileTestResponse) StatusCode() int {
+func (r CreateSyntheticsMobileTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetMobileTestResponse struct {
+type GetMobileTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsMobileTest
@@ -44364,7 +44364,7 @@ type GetMobileTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetMobileTestResponse) Status() string {
+func (r GetMobileTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44372,14 +44372,14 @@ func (r GetMobileTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetMobileTestResponse) StatusCode() int {
+func (r GetMobileTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateMobileTestResponse struct {
+type UpdateMobileTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsMobileTest
@@ -44390,7 +44390,7 @@ type UpdateMobileTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateMobileTestResponse) Status() string {
+func (r UpdateMobileTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44398,14 +44398,14 @@ func (r UpdateMobileTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateMobileTestResponse) StatusCode() int {
+func (r UpdateMobileTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SearchTestsResponse struct {
+type SearchTestsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsListTestsResponse
@@ -44415,7 +44415,7 @@ type SearchTestsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SearchTestsResponse) Status() string {
+func (r SearchTestsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44423,14 +44423,14 @@ func (r SearchTestsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SearchTestsResponse) StatusCode() int {
+func (r SearchTestsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type TriggerTestsResponse struct {
+type TriggerTestsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsTriggerCITestsResponse
@@ -44439,7 +44439,7 @@ type TriggerTestsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r TriggerTestsResponse) Status() string {
+func (r TriggerTestsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44447,14 +44447,14 @@ func (r TriggerTestsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r TriggerTestsResponse) StatusCode() int {
+func (r TriggerTestsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type TriggerCITestsResponse struct {
+type TriggerCITestsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsTriggerCITestsResponse
@@ -44463,7 +44463,7 @@ type TriggerCITestsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r TriggerCITestsResponse) Status() string {
+func (r TriggerCITestsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44471,14 +44471,14 @@ func (r TriggerCITestsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r TriggerCITestsResponse) StatusCode() int {
+func (r TriggerCITestsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type FetchUptimesResponse struct {
+type FetchUptimesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *[]SyntheticsTestUptime
@@ -44488,7 +44488,7 @@ type FetchUptimesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r FetchUptimesResponse) Status() string {
+func (r FetchUptimesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44496,14 +44496,14 @@ func (r FetchUptimesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r FetchUptimesResponse) StatusCode() int {
+func (r FetchUptimesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetTestResponse struct {
+type GetTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsTestDetails
@@ -44513,7 +44513,7 @@ type GetTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetTestResponse) Status() string {
+func (r GetTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44521,14 +44521,14 @@ func (r GetTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetTestResponse) StatusCode() int {
+func (r GetTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type PatchTestResponse struct {
+type PatchTestResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsTestDetails
@@ -44539,7 +44539,7 @@ type PatchTestResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r PatchTestResponse) Status() string {
+func (r PatchTestResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44547,14 +44547,14 @@ func (r PatchTestResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r PatchTestResponse) StatusCode() int {
+func (r PatchTestResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetAPITestLatestResultsResponse struct {
+type GetAPITestLatestResultsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsGetAPITestLatestResultsResponse
@@ -44564,7 +44564,7 @@ type GetAPITestLatestResultsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetAPITestLatestResultsResponse) Status() string {
+func (r GetAPITestLatestResultsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44572,14 +44572,14 @@ func (r GetAPITestLatestResultsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetAPITestLatestResultsResponse) StatusCode() int {
+func (r GetAPITestLatestResultsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetAPITestResultResponse struct {
+type GetAPITestResultResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsAPITestResultFull
@@ -44589,7 +44589,7 @@ type GetAPITestResultResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetAPITestResultResponse) Status() string {
+func (r GetAPITestResultResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44597,14 +44597,14 @@ func (r GetAPITestResultResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetAPITestResultResponse) StatusCode() int {
+func (r GetAPITestResultResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateTestPauseStatusResponse struct {
+type UpdateTestPauseStatusResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *bool
@@ -44615,7 +44615,7 @@ type UpdateTestPauseStatusResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateTestPauseStatusResponse) Status() string {
+func (r UpdateTestPauseStatusResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44623,14 +44623,14 @@ func (r UpdateTestPauseStatusResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateTestPauseStatusResponse) StatusCode() int {
+func (r UpdateTestPauseStatusResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListGlobalVariablesResponse struct {
+type ListGlobalVariablesResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsListGlobalVariablesResponse
@@ -44639,7 +44639,7 @@ type ListGlobalVariablesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListGlobalVariablesResponse) Status() string {
+func (r ListGlobalVariablesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44647,14 +44647,14 @@ func (r ListGlobalVariablesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListGlobalVariablesResponse) StatusCode() int {
+func (r ListGlobalVariablesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateGlobalVariableResponse struct {
+type CreateGlobalVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsGlobalVariable
@@ -44665,7 +44665,7 @@ type CreateGlobalVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateGlobalVariableResponse) Status() string {
+func (r CreateGlobalVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44673,14 +44673,14 @@ func (r CreateGlobalVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateGlobalVariableResponse) StatusCode() int {
+func (r CreateGlobalVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteGlobalVariableResponse struct {
+type DeleteGlobalVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON400      *APIErrorResponse
@@ -44690,7 +44690,7 @@ type DeleteGlobalVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteGlobalVariableResponse) Status() string {
+func (r DeleteGlobalVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44698,14 +44698,14 @@ func (r DeleteGlobalVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteGlobalVariableResponse) StatusCode() int {
+func (r DeleteGlobalVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetGlobalVariableResponse struct {
+type GetGlobalVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsGlobalVariable
@@ -44715,7 +44715,7 @@ type GetGlobalVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetGlobalVariableResponse) Status() string {
+func (r GetGlobalVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44723,14 +44723,14 @@ func (r GetGlobalVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetGlobalVariableResponse) StatusCode() int {
+func (r GetGlobalVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type EditGlobalVariableResponse struct {
+type EditGlobalVariableResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *SyntheticsGlobalVariable
@@ -44740,7 +44740,7 @@ type EditGlobalVariableResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r EditGlobalVariableResponse) Status() string {
+func (r EditGlobalVariableResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44748,14 +44748,14 @@ func (r EditGlobalVariableResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r EditGlobalVariableResponse) StatusCode() int {
+func (r EditGlobalVariableResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListHostTagsResponse struct {
+type ListHostTagsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *TagToHosts
@@ -44765,7 +44765,7 @@ type ListHostTagsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListHostTagsResponse) Status() string {
+func (r ListHostTagsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44773,14 +44773,14 @@ func (r ListHostTagsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListHostTagsResponse) StatusCode() int {
+func (r ListHostTagsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DeleteHostTagsResponse struct {
+type DeleteHostTagsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON403      *APIErrorResponse
@@ -44789,7 +44789,7 @@ type DeleteHostTagsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DeleteHostTagsResponse) Status() string {
+func (r DeleteHostTagsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44797,14 +44797,14 @@ func (r DeleteHostTagsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DeleteHostTagsResponse) StatusCode() int {
+func (r DeleteHostTagsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetHostTagsResponse struct {
+type GetHostTagsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *HostTags
@@ -44814,7 +44814,7 @@ type GetHostTagsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetHostTagsResponse) Status() string {
+func (r GetHostTagsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44822,14 +44822,14 @@ func (r GetHostTagsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetHostTagsResponse) StatusCode() int {
+func (r GetHostTagsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateHostTagsResponse struct {
+type CreateHostTagsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON201      *HostTags
@@ -44839,7 +44839,7 @@ type CreateHostTagsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateHostTagsResponse) Status() string {
+func (r CreateHostTagsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44847,14 +44847,14 @@ func (r CreateHostTagsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateHostTagsResponse) StatusCode() int {
+func (r CreateHostTagsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateHostTagsResponse struct {
+type UpdateHostTagsResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON201      *HostTags
@@ -44864,7 +44864,7 @@ type UpdateHostTagsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateHostTagsResponse) Status() string {
+func (r UpdateHostTagsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44872,14 +44872,14 @@ func (r UpdateHostTagsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateHostTagsResponse) StatusCode() int {
+func (r UpdateHostTagsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageAnalyzedLogsResponse struct {
+type GetUsageAnalyzedLogsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageAnalyzedLogsResponse
@@ -44889,7 +44889,7 @@ type GetUsageAnalyzedLogsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageAnalyzedLogsResponse) Status() string {
+func (r GetUsageAnalyzedLogsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44897,14 +44897,14 @@ func (r GetUsageAnalyzedLogsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageAnalyzedLogsResponse) StatusCode() int {
+func (r GetUsageAnalyzedLogsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageAuditLogsResponse struct {
+type GetUsageAuditLogsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageAuditLogsResponse
@@ -44914,7 +44914,7 @@ type GetUsageAuditLogsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageAuditLogsResponse) Status() string {
+func (r GetUsageAuditLogsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44922,14 +44922,14 @@ func (r GetUsageAuditLogsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageAuditLogsResponse) StatusCode() int {
+func (r GetUsageAuditLogsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageLambdaResponse struct {
+type GetUsageLambdaResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageLambdaResponse
@@ -44939,7 +44939,7 @@ type GetUsageLambdaResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageLambdaResponse) Status() string {
+func (r GetUsageLambdaResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44947,14 +44947,14 @@ func (r GetUsageLambdaResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageLambdaResponse) StatusCode() int {
+func (r GetUsageLambdaResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageBillableSummaryResponse struct {
+type GetUsageBillableSummaryResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageBillableSummaryResponse
@@ -44964,7 +44964,7 @@ type GetUsageBillableSummaryResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageBillableSummaryResponse) Status() string {
+func (r GetUsageBillableSummaryResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44972,14 +44972,14 @@ func (r GetUsageBillableSummaryResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageBillableSummaryResponse) StatusCode() int {
+func (r GetUsageBillableSummaryResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageCIAppResponse struct {
+type GetUsageCIAppResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageCIVisibilityResponse
@@ -44989,7 +44989,7 @@ type GetUsageCIAppResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageCIAppResponse) Status() string {
+func (r GetUsageCIAppResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -44997,14 +44997,14 @@ func (r GetUsageCIAppResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageCIAppResponse) StatusCode() int {
+func (r GetUsageCIAppResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageCloudSecurityPostureManagementResponse struct {
+type GetUsageCloudSecurityPostureManagementResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageCloudSecurityPostureManagementResponse
@@ -45014,7 +45014,7 @@ type GetUsageCloudSecurityPostureManagementResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageCloudSecurityPostureManagementResponse) Status() string {
+func (r GetUsageCloudSecurityPostureManagementResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45022,14 +45022,14 @@ func (r GetUsageCloudSecurityPostureManagementResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageCloudSecurityPostureManagementResponse) StatusCode() int {
+func (r GetUsageCloudSecurityPostureManagementResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageCWSResponse struct {
+type GetUsageCWSResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageCWSResponse
@@ -45039,7 +45039,7 @@ type GetUsageCWSResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageCWSResponse) Status() string {
+func (r GetUsageCWSResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45047,14 +45047,14 @@ func (r GetUsageCWSResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageCWSResponse) StatusCode() int {
+func (r GetUsageCWSResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageDBMResponse struct {
+type GetUsageDBMResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageDBMResponse
@@ -45064,7 +45064,7 @@ type GetUsageDBMResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageDBMResponse) Status() string {
+func (r GetUsageDBMResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45072,14 +45072,14 @@ func (r GetUsageDBMResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageDBMResponse) StatusCode() int {
+func (r GetUsageDBMResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageFargateResponse struct {
+type GetUsageFargateResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageFargateResponse
@@ -45089,7 +45089,7 @@ type GetUsageFargateResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageFargateResponse) Status() string {
+func (r GetUsageFargateResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45097,14 +45097,14 @@ func (r GetUsageFargateResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageFargateResponse) StatusCode() int {
+func (r GetUsageFargateResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageHostsResponse struct {
+type GetUsageHostsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageHostsResponse
@@ -45114,7 +45114,7 @@ type GetUsageHostsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageHostsResponse) Status() string {
+func (r GetUsageHostsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45122,14 +45122,14 @@ func (r GetUsageHostsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageHostsResponse) StatusCode() int {
+func (r GetUsageHostsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetHourlyUsageAttributionResponse struct {
+type GetHourlyUsageAttributionResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *HourlyUsageAttributionResponse
@@ -45138,7 +45138,7 @@ type GetHourlyUsageAttributionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetHourlyUsageAttributionResponse) Status() string {
+func (r GetHourlyUsageAttributionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45146,14 +45146,14 @@ func (r GetHourlyUsageAttributionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetHourlyUsageAttributionResponse) StatusCode() int {
+func (r GetHourlyUsageAttributionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetIncidentManagementResponse struct {
+type GetIncidentManagementResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageIncidentManagementResponse
@@ -45163,7 +45163,7 @@ type GetIncidentManagementResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetIncidentManagementResponse) Status() string {
+func (r GetIncidentManagementResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45171,14 +45171,14 @@ func (r GetIncidentManagementResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetIncidentManagementResponse) StatusCode() int {
+func (r GetIncidentManagementResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageIndexedSpansResponse struct {
+type GetUsageIndexedSpansResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageIndexedSpansResponse
@@ -45188,7 +45188,7 @@ type GetUsageIndexedSpansResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageIndexedSpansResponse) Status() string {
+func (r GetUsageIndexedSpansResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45196,14 +45196,14 @@ func (r GetUsageIndexedSpansResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageIndexedSpansResponse) StatusCode() int {
+func (r GetUsageIndexedSpansResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetIngestedSpansResponse struct {
+type GetIngestedSpansResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageIngestedSpansResponse
@@ -45213,7 +45213,7 @@ type GetIngestedSpansResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetIngestedSpansResponse) Status() string {
+func (r GetIngestedSpansResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45221,14 +45221,14 @@ func (r GetIngestedSpansResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetIngestedSpansResponse) StatusCode() int {
+func (r GetIngestedSpansResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageInternetOfThingsResponse struct {
+type GetUsageInternetOfThingsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageIoTResponse
@@ -45238,7 +45238,7 @@ type GetUsageInternetOfThingsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageInternetOfThingsResponse) Status() string {
+func (r GetUsageInternetOfThingsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45246,14 +45246,14 @@ func (r GetUsageInternetOfThingsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageInternetOfThingsResponse) StatusCode() int {
+func (r GetUsageInternetOfThingsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageLogsResponse struct {
+type GetUsageLogsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageLogsResponse
@@ -45263,7 +45263,7 @@ type GetUsageLogsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageLogsResponse) Status() string {
+func (r GetUsageLogsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45271,14 +45271,14 @@ func (r GetUsageLogsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageLogsResponse) StatusCode() int {
+func (r GetUsageLogsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageLogsByRetentionResponse struct {
+type GetUsageLogsByRetentionResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageLogsByRetentionResponse
@@ -45288,7 +45288,7 @@ type GetUsageLogsByRetentionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageLogsByRetentionResponse) Status() string {
+func (r GetUsageLogsByRetentionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45296,14 +45296,14 @@ func (r GetUsageLogsByRetentionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageLogsByRetentionResponse) StatusCode() int {
+func (r GetUsageLogsByRetentionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageLogsByIndexResponse struct {
+type GetUsageLogsByIndexResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageLogsByIndexResponse
@@ -45313,7 +45313,7 @@ type GetUsageLogsByIndexResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageLogsByIndexResponse) Status() string {
+func (r GetUsageLogsByIndexResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45321,14 +45321,14 @@ func (r GetUsageLogsByIndexResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageLogsByIndexResponse) StatusCode() int {
+func (r GetUsageLogsByIndexResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetMonthlyUsageAttributionResponse struct {
+type GetMonthlyUsageAttributionResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *MonthlyUsageAttributionResponse
@@ -45337,7 +45337,7 @@ type GetMonthlyUsageAttributionResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetMonthlyUsageAttributionResponse) Status() string {
+func (r GetMonthlyUsageAttributionResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45345,14 +45345,14 @@ func (r GetMonthlyUsageAttributionResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetMonthlyUsageAttributionResponse) StatusCode() int {
+func (r GetMonthlyUsageAttributionResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageNetworkFlowsResponse struct {
+type GetUsageNetworkFlowsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageNetworkFlowsResponse
@@ -45362,7 +45362,7 @@ type GetUsageNetworkFlowsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageNetworkFlowsResponse) Status() string {
+func (r GetUsageNetworkFlowsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45370,14 +45370,14 @@ func (r GetUsageNetworkFlowsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageNetworkFlowsResponse) StatusCode() int {
+func (r GetUsageNetworkFlowsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageNetworkHostsResponse struct {
+type GetUsageNetworkHostsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageNetworkHostsResponse
@@ -45387,7 +45387,7 @@ type GetUsageNetworkHostsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageNetworkHostsResponse) Status() string {
+func (r GetUsageNetworkHostsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45395,14 +45395,14 @@ func (r GetUsageNetworkHostsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageNetworkHostsResponse) StatusCode() int {
+func (r GetUsageNetworkHostsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageOnlineArchiveResponse struct {
+type GetUsageOnlineArchiveResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageOnlineArchiveResponse
@@ -45412,7 +45412,7 @@ type GetUsageOnlineArchiveResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageOnlineArchiveResponse) Status() string {
+func (r GetUsageOnlineArchiveResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45420,14 +45420,14 @@ func (r GetUsageOnlineArchiveResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageOnlineArchiveResponse) StatusCode() int {
+func (r GetUsageOnlineArchiveResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageProfilingResponse struct {
+type GetUsageProfilingResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageProfilingResponse
@@ -45437,7 +45437,7 @@ type GetUsageProfilingResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageProfilingResponse) Status() string {
+func (r GetUsageProfilingResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45445,14 +45445,14 @@ func (r GetUsageProfilingResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageProfilingResponse) StatusCode() int {
+func (r GetUsageProfilingResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageRumUnitsResponse struct {
+type GetUsageRumUnitsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageRumUnitsResponse
@@ -45462,7 +45462,7 @@ type GetUsageRumUnitsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageRumUnitsResponse) Status() string {
+func (r GetUsageRumUnitsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45470,14 +45470,14 @@ func (r GetUsageRumUnitsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageRumUnitsResponse) StatusCode() int {
+func (r GetUsageRumUnitsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageRumSessionsResponse struct {
+type GetUsageRumSessionsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageRumSessionsResponse
@@ -45487,7 +45487,7 @@ type GetUsageRumSessionsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageRumSessionsResponse) Status() string {
+func (r GetUsageRumSessionsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45495,14 +45495,14 @@ func (r GetUsageRumSessionsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageRumSessionsResponse) StatusCode() int {
+func (r GetUsageRumSessionsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageSDSResponse struct {
+type GetUsageSDSResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSDSResponse
@@ -45512,7 +45512,7 @@ type GetUsageSDSResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageSDSResponse) Status() string {
+func (r GetUsageSDSResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45520,14 +45520,14 @@ func (r GetUsageSDSResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageSDSResponse) StatusCode() int {
+func (r GetUsageSDSResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageSNMPResponse struct {
+type GetUsageSNMPResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSNMPResponse
@@ -45537,7 +45537,7 @@ type GetUsageSNMPResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageSNMPResponse) Status() string {
+func (r GetUsageSNMPResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45545,14 +45545,14 @@ func (r GetUsageSNMPResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageSNMPResponse) StatusCode() int {
+func (r GetUsageSNMPResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageSummaryResponse struct {
+type GetUsageSummaryResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSummaryResponse
@@ -45562,7 +45562,7 @@ type GetUsageSummaryResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageSummaryResponse) Status() string {
+func (r GetUsageSummaryResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45570,14 +45570,14 @@ func (r GetUsageSummaryResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageSummaryResponse) StatusCode() int {
+func (r GetUsageSummaryResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageSyntheticsResponse struct {
+type GetUsageSyntheticsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSyntheticsResponse
@@ -45587,7 +45587,7 @@ type GetUsageSyntheticsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageSyntheticsResponse) Status() string {
+func (r GetUsageSyntheticsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45595,14 +45595,14 @@ func (r GetUsageSyntheticsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageSyntheticsResponse) StatusCode() int {
+func (r GetUsageSyntheticsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageSyntheticsAPIResponse struct {
+type GetUsageSyntheticsAPIResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSyntheticsAPIResponse
@@ -45612,7 +45612,7 @@ type GetUsageSyntheticsAPIResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageSyntheticsAPIResponse) Status() string {
+func (r GetUsageSyntheticsAPIResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45620,14 +45620,14 @@ func (r GetUsageSyntheticsAPIResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageSyntheticsAPIResponse) StatusCode() int {
+func (r GetUsageSyntheticsAPIResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageSyntheticsBrowserResponse struct {
+type GetUsageSyntheticsBrowserResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageSyntheticsBrowserResponse
@@ -45637,7 +45637,7 @@ type GetUsageSyntheticsBrowserResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageSyntheticsBrowserResponse) Status() string {
+func (r GetUsageSyntheticsBrowserResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45645,14 +45645,14 @@ func (r GetUsageSyntheticsBrowserResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageSyntheticsBrowserResponse) StatusCode() int {
+func (r GetUsageSyntheticsBrowserResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageTimeseriesResponse struct {
+type GetUsageTimeseriesResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageTimeseriesResponse
@@ -45662,7 +45662,7 @@ type GetUsageTimeseriesResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageTimeseriesResponse) Status() string {
+func (r GetUsageTimeseriesResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45670,14 +45670,14 @@ func (r GetUsageTimeseriesResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageTimeseriesResponse) StatusCode() int {
+func (r GetUsageTimeseriesResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUsageTopAvgMetricsResponse struct {
+type GetUsageTopAvgMetricsResp struct {
 	Body                                    []byte
 	HTTPResponse                            *http.Response
 	ApplicationjsonDatetimeFormatRfc3339200 *UsageTopAvgMetricsResponse
@@ -45687,7 +45687,7 @@ type GetUsageTopAvgMetricsResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUsageTopAvgMetricsResponse) Status() string {
+func (r GetUsageTopAvgMetricsResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45695,14 +45695,14 @@ func (r GetUsageTopAvgMetricsResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUsageTopAvgMetricsResponse) StatusCode() int {
+func (r GetUsageTopAvgMetricsResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ListUsersResponse struct {
+type ListUsersResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *UserListResponse
@@ -45711,7 +45711,7 @@ type ListUsersResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ListUsersResponse) Status() string {
+func (r ListUsersResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45719,14 +45719,14 @@ func (r ListUsersResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ListUsersResponse) StatusCode() int {
+func (r ListUsersResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type CreateUserResponse struct {
+type CreateUserResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *UserResponse
@@ -45737,7 +45737,7 @@ type CreateUserResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r CreateUserResponse) Status() string {
+func (r CreateUserResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45745,14 +45745,14 @@ func (r CreateUserResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r CreateUserResponse) StatusCode() int {
+func (r CreateUserResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type DisableUserResponse struct {
+type DisableUserResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *UserDisableResponse
@@ -45763,7 +45763,7 @@ type DisableUserResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r DisableUserResponse) Status() string {
+func (r DisableUserResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45771,14 +45771,14 @@ func (r DisableUserResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r DisableUserResponse) StatusCode() int {
+func (r DisableUserResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type GetUserResponse struct {
+type GetUserResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *UserResponse
@@ -45788,7 +45788,7 @@ type GetUserResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r GetUserResponse) Status() string {
+func (r GetUserResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45796,14 +45796,14 @@ func (r GetUserResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r GetUserResponse) StatusCode() int {
+func (r GetUserResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type UpdateUserResponse struct {
+type UpdateUserResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *UserResponse
@@ -45814,7 +45814,7 @@ type UpdateUserResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r UpdateUserResponse) Status() string {
+func (r UpdateUserResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45822,14 +45822,14 @@ func (r UpdateUserResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r UpdateUserResponse) StatusCode() int {
+func (r UpdateUserResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type ValidateResponse struct {
+type ValidateResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *AuthenticationValidationResponse
@@ -45838,7 +45838,7 @@ type ValidateResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r ValidateResponse) Status() string {
+func (r ValidateResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45846,14 +45846,14 @@ func (r ValidateResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r ValidateResponse) StatusCode() int {
+func (r ValidateResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-type SubmitLogResponse struct {
+type SubmitLogResp struct {
 	Body         []byte
 	HTTPResponse *http.Response
 	JSON200      *map[string]interface{}
@@ -45862,7 +45862,7 @@ type SubmitLogResponse struct {
 }
 
 // Status returns HTTPResponse.Status
-func (r SubmitLogResponse) Status() string {
+func (r SubmitLogResp) Status() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Status
 	}
@@ -45870,2889 +45870,2889 @@ func (r SubmitLogResponse) Status() string {
 }
 
 // StatusCode returns HTTPResponse.StatusCode
-func (r SubmitLogResponse) StatusCode() int {
+func (r SubmitLogResp) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
 	return 0
 }
 
-// GetIPRangesWithResponse request returning *GetIPRangesResponse
-func (c *ClientWithResponses) GetIPRangesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetIPRangesResponse, error) {
+// GetIPRangesWithResponse request returning *GetIPRangesResp
+func (c *ClientWithResponses) GetIPRangesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetIPRangesResp, error) {
 	rsp, err := c.GetIPRanges(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetIPRangesResponse(rsp)
+	return ParseGetIPRangesResp(rsp)
 }
 
-// ListAPIKeysWithResponse request returning *ListAPIKeysResponse
-func (c *ClientWithResponses) ListAPIKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAPIKeysResponse, error) {
+// ListAPIKeysWithResponse request returning *ListAPIKeysResp
+func (c *ClientWithResponses) ListAPIKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAPIKeysResp, error) {
 	rsp, err := c.ListAPIKeys(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAPIKeysResponse(rsp)
+	return ParseListAPIKeysResp(rsp)
 }
 
-// CreateAPIKeyWithBodyWithResponse request with arbitrary body returning *CreateAPIKeyResponse
-func (c *ClientWithResponses) CreateAPIKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAPIKeyResponse, error) {
+// CreateAPIKeyWithBodyWithResponse request with arbitrary body returning *CreateAPIKeyResp
+func (c *ClientWithResponses) CreateAPIKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAPIKeyResp, error) {
 	rsp, err := c.CreateAPIKeyWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAPIKeyResponse(rsp)
+	return ParseCreateAPIKeyResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateAPIKeyWithResponse(ctx context.Context, body CreateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAPIKeyResponse, error) {
+func (c *ClientWithResponses) CreateAPIKeyWithResponse(ctx context.Context, body CreateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAPIKeyResp, error) {
 	rsp, err := c.CreateAPIKey(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAPIKeyResponse(rsp)
+	return ParseCreateAPIKeyResp(rsp)
 }
 
-// DeleteAPIKeyWithResponse request returning *DeleteAPIKeyResponse
-func (c *ClientWithResponses) DeleteAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteAPIKeyResponse, error) {
+// DeleteAPIKeyWithResponse request returning *DeleteAPIKeyResp
+func (c *ClientWithResponses) DeleteAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteAPIKeyResp, error) {
 	rsp, err := c.DeleteAPIKey(ctx, key, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAPIKeyResponse(rsp)
+	return ParseDeleteAPIKeyResp(rsp)
 }
 
-// GetAPIKeyWithResponse request returning *GetAPIKeyResponse
-func (c *ClientWithResponses) GetAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetAPIKeyResponse, error) {
+// GetAPIKeyWithResponse request returning *GetAPIKeyResp
+func (c *ClientWithResponses) GetAPIKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetAPIKeyResp, error) {
 	rsp, err := c.GetAPIKey(ctx, key, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetAPIKeyResponse(rsp)
+	return ParseGetAPIKeyResp(rsp)
 }
 
-// UpdateAPIKeyWithBodyWithResponse request with arbitrary body returning *UpdateAPIKeyResponse
-func (c *ClientWithResponses) UpdateAPIKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResponse, error) {
+// UpdateAPIKeyWithBodyWithResponse request with arbitrary body returning *UpdateAPIKeyResp
+func (c *ClientWithResponses) UpdateAPIKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResp, error) {
 	rsp, err := c.UpdateAPIKeyWithBody(ctx, key, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAPIKeyResponse(rsp)
+	return ParseUpdateAPIKeyResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateAPIKeyWithResponse(ctx context.Context, key string, body UpdateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResponse, error) {
+func (c *ClientWithResponses) UpdateAPIKeyWithResponse(ctx context.Context, key string, body UpdateAPIKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPIKeyResp, error) {
 	rsp, err := c.UpdateAPIKey(ctx, key, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAPIKeyResponse(rsp)
+	return ParseUpdateAPIKeyResp(rsp)
 }
 
-// ListApplicationKeysWithResponse request returning *ListApplicationKeysResponse
-func (c *ClientWithResponses) ListApplicationKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListApplicationKeysResponse, error) {
+// ListApplicationKeysWithResponse request returning *ListApplicationKeysResp
+func (c *ClientWithResponses) ListApplicationKeysWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListApplicationKeysResp, error) {
 	rsp, err := c.ListApplicationKeys(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListApplicationKeysResponse(rsp)
+	return ParseListApplicationKeysResp(rsp)
 }
 
-// CreateApplicationKeyWithBodyWithResponse request with arbitrary body returning *CreateApplicationKeyResponse
-func (c *ClientWithResponses) CreateApplicationKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResponse, error) {
+// CreateApplicationKeyWithBodyWithResponse request with arbitrary body returning *CreateApplicationKeyResp
+func (c *ClientWithResponses) CreateApplicationKeyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResp, error) {
 	rsp, err := c.CreateApplicationKeyWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateApplicationKeyResponse(rsp)
+	return ParseCreateApplicationKeyResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateApplicationKeyWithResponse(ctx context.Context, body CreateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResponse, error) {
+func (c *ClientWithResponses) CreateApplicationKeyWithResponse(ctx context.Context, body CreateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateApplicationKeyResp, error) {
 	rsp, err := c.CreateApplicationKey(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateApplicationKeyResponse(rsp)
+	return ParseCreateApplicationKeyResp(rsp)
 }
 
-// DeleteApplicationKeyWithResponse request returning *DeleteApplicationKeyResponse
-func (c *ClientWithResponses) DeleteApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteApplicationKeyResponse, error) {
+// DeleteApplicationKeyWithResponse request returning *DeleteApplicationKeyResp
+func (c *ClientWithResponses) DeleteApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*DeleteApplicationKeyResp, error) {
 	rsp, err := c.DeleteApplicationKey(ctx, key, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteApplicationKeyResponse(rsp)
+	return ParseDeleteApplicationKeyResp(rsp)
 }
 
-// GetApplicationKeyWithResponse request returning *GetApplicationKeyResponse
-func (c *ClientWithResponses) GetApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetApplicationKeyResponse, error) {
+// GetApplicationKeyWithResponse request returning *GetApplicationKeyResp
+func (c *ClientWithResponses) GetApplicationKeyWithResponse(ctx context.Context, key string, reqEditors ...RequestEditorFn) (*GetApplicationKeyResp, error) {
 	rsp, err := c.GetApplicationKey(ctx, key, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetApplicationKeyResponse(rsp)
+	return ParseGetApplicationKeyResp(rsp)
 }
 
-// UpdateApplicationKeyWithBodyWithResponse request with arbitrary body returning *UpdateApplicationKeyResponse
-func (c *ClientWithResponses) UpdateApplicationKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResponse, error) {
+// UpdateApplicationKeyWithBodyWithResponse request with arbitrary body returning *UpdateApplicationKeyResp
+func (c *ClientWithResponses) UpdateApplicationKeyWithBodyWithResponse(ctx context.Context, key string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResp, error) {
 	rsp, err := c.UpdateApplicationKeyWithBody(ctx, key, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateApplicationKeyResponse(rsp)
+	return ParseUpdateApplicationKeyResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateApplicationKeyWithResponse(ctx context.Context, key string, body UpdateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResponse, error) {
+func (c *ClientWithResponses) UpdateApplicationKeyWithResponse(ctx context.Context, key string, body UpdateApplicationKeyJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateApplicationKeyResp, error) {
 	rsp, err := c.UpdateApplicationKey(ctx, key, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateApplicationKeyResponse(rsp)
+	return ParseUpdateApplicationKeyResp(rsp)
 }
 
-// SubmitServiceCheckWithBodyWithResponse request with arbitrary body returning *SubmitServiceCheckResponse
-func (c *ClientWithResponses) SubmitServiceCheckWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResponse, error) {
+// SubmitServiceCheckWithBodyWithResponse request with arbitrary body returning *SubmitServiceCheckResp
+func (c *ClientWithResponses) SubmitServiceCheckWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResp, error) {
 	rsp, err := c.SubmitServiceCheckWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitServiceCheckResponse(rsp)
+	return ParseSubmitServiceCheckResp(rsp)
 }
 
-func (c *ClientWithResponses) SubmitServiceCheckWithResponse(ctx context.Context, body SubmitServiceCheckJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResponse, error) {
+func (c *ClientWithResponses) SubmitServiceCheckWithResponse(ctx context.Context, body SubmitServiceCheckJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitServiceCheckResp, error) {
 	rsp, err := c.SubmitServiceCheck(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitServiceCheckResponse(rsp)
+	return ParseSubmitServiceCheckResp(rsp)
 }
 
-// GetDailyCustomReportsWithResponse request returning *GetDailyCustomReportsResponse
-func (c *ClientWithResponses) GetDailyCustomReportsWithResponse(ctx context.Context, params *GetDailyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetDailyCustomReportsResponse, error) {
+// GetDailyCustomReportsWithResponse request returning *GetDailyCustomReportsResp
+func (c *ClientWithResponses) GetDailyCustomReportsWithResponse(ctx context.Context, params *GetDailyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetDailyCustomReportsResp, error) {
 	rsp, err := c.GetDailyCustomReports(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetDailyCustomReportsResponse(rsp)
+	return ParseGetDailyCustomReportsResp(rsp)
 }
 
-// GetSpecifiedDailyCustomReportsWithResponse request returning *GetSpecifiedDailyCustomReportsResponse
-func (c *ClientWithResponses) GetSpecifiedDailyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedDailyCustomReportsResponse, error) {
+// GetSpecifiedDailyCustomReportsWithResponse request returning *GetSpecifiedDailyCustomReportsResp
+func (c *ClientWithResponses) GetSpecifiedDailyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedDailyCustomReportsResp, error) {
 	rsp, err := c.GetSpecifiedDailyCustomReports(ctx, reportId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSpecifiedDailyCustomReportsResponse(rsp)
+	return ParseGetSpecifiedDailyCustomReportsResp(rsp)
 }
 
-// DeleteDashboardsWithBodyWithResponse request with arbitrary body returning *DeleteDashboardsResponse
-func (c *ClientWithResponses) DeleteDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteDashboardsResponse, error) {
+// DeleteDashboardsWithBodyWithResponse request with arbitrary body returning *DeleteDashboardsResp
+func (c *ClientWithResponses) DeleteDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteDashboardsResp, error) {
 	rsp, err := c.DeleteDashboardsWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteDashboardsResponse(rsp)
+	return ParseDeleteDashboardsResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteDashboardsWithResponse(ctx context.Context, body DeleteDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteDashboardsResponse, error) {
+func (c *ClientWithResponses) DeleteDashboardsWithResponse(ctx context.Context, body DeleteDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteDashboardsResp, error) {
 	rsp, err := c.DeleteDashboards(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteDashboardsResponse(rsp)
+	return ParseDeleteDashboardsResp(rsp)
 }
 
-// ListDashboardsWithResponse request returning *ListDashboardsResponse
-func (c *ClientWithResponses) ListDashboardsWithResponse(ctx context.Context, params *ListDashboardsParams, reqEditors ...RequestEditorFn) (*ListDashboardsResponse, error) {
+// ListDashboardsWithResponse request returning *ListDashboardsResp
+func (c *ClientWithResponses) ListDashboardsWithResponse(ctx context.Context, params *ListDashboardsParams, reqEditors ...RequestEditorFn) (*ListDashboardsResp, error) {
 	rsp, err := c.ListDashboards(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListDashboardsResponse(rsp)
+	return ParseListDashboardsResp(rsp)
 }
 
-// RestoreDashboardsWithBodyWithResponse request with arbitrary body returning *RestoreDashboardsResponse
-func (c *ClientWithResponses) RestoreDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RestoreDashboardsResponse, error) {
+// RestoreDashboardsWithBodyWithResponse request with arbitrary body returning *RestoreDashboardsResp
+func (c *ClientWithResponses) RestoreDashboardsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*RestoreDashboardsResp, error) {
 	rsp, err := c.RestoreDashboardsWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseRestoreDashboardsResponse(rsp)
+	return ParseRestoreDashboardsResp(rsp)
 }
 
-func (c *ClientWithResponses) RestoreDashboardsWithResponse(ctx context.Context, body RestoreDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*RestoreDashboardsResponse, error) {
+func (c *ClientWithResponses) RestoreDashboardsWithResponse(ctx context.Context, body RestoreDashboardsJSONRequestBody, reqEditors ...RequestEditorFn) (*RestoreDashboardsResp, error) {
 	rsp, err := c.RestoreDashboards(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseRestoreDashboardsResponse(rsp)
+	return ParseRestoreDashboardsResp(rsp)
 }
 
-// CreateDashboardWithBodyWithResponse request with arbitrary body returning *CreateDashboardResponse
-func (c *ClientWithResponses) CreateDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardResponse, error) {
+// CreateDashboardWithBodyWithResponse request with arbitrary body returning *CreateDashboardResp
+func (c *ClientWithResponses) CreateDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardResp, error) {
 	rsp, err := c.CreateDashboardWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateDashboardResponse(rsp)
+	return ParseCreateDashboardResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateDashboardWithResponse(ctx context.Context, body CreateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardResponse, error) {
+func (c *ClientWithResponses) CreateDashboardWithResponse(ctx context.Context, body CreateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardResp, error) {
 	rsp, err := c.CreateDashboard(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateDashboardResponse(rsp)
+	return ParseCreateDashboardResp(rsp)
 }
 
-// ListDashboardListsWithResponse request returning *ListDashboardListsResponse
-func (c *ClientWithResponses) ListDashboardListsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListDashboardListsResponse, error) {
+// ListDashboardListsWithResponse request returning *ListDashboardListsResp
+func (c *ClientWithResponses) ListDashboardListsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListDashboardListsResp, error) {
 	rsp, err := c.ListDashboardLists(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListDashboardListsResponse(rsp)
+	return ParseListDashboardListsResp(rsp)
 }
 
-// CreateDashboardListWithBodyWithResponse request with arbitrary body returning *CreateDashboardListResponse
-func (c *ClientWithResponses) CreateDashboardListWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardListResponse, error) {
+// CreateDashboardListWithBodyWithResponse request with arbitrary body returning *CreateDashboardListResp
+func (c *ClientWithResponses) CreateDashboardListWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDashboardListResp, error) {
 	rsp, err := c.CreateDashboardListWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateDashboardListResponse(rsp)
+	return ParseCreateDashboardListResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateDashboardListWithResponse(ctx context.Context, body CreateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardListResponse, error) {
+func (c *ClientWithResponses) CreateDashboardListWithResponse(ctx context.Context, body CreateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDashboardListResp, error) {
 	rsp, err := c.CreateDashboardList(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateDashboardListResponse(rsp)
+	return ParseCreateDashboardListResp(rsp)
 }
 
-// DeleteDashboardListWithResponse request returning *DeleteDashboardListResponse
-func (c *ClientWithResponses) DeleteDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*DeleteDashboardListResponse, error) {
+// DeleteDashboardListWithResponse request returning *DeleteDashboardListResp
+func (c *ClientWithResponses) DeleteDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*DeleteDashboardListResp, error) {
 	rsp, err := c.DeleteDashboardList(ctx, listId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteDashboardListResponse(rsp)
+	return ParseDeleteDashboardListResp(rsp)
 }
 
-// GetDashboardListWithResponse request returning *GetDashboardListResponse
-func (c *ClientWithResponses) GetDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*GetDashboardListResponse, error) {
+// GetDashboardListWithResponse request returning *GetDashboardListResp
+func (c *ClientWithResponses) GetDashboardListWithResponse(ctx context.Context, listId int64, reqEditors ...RequestEditorFn) (*GetDashboardListResp, error) {
 	rsp, err := c.GetDashboardList(ctx, listId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetDashboardListResponse(rsp)
+	return ParseGetDashboardListResp(rsp)
 }
 
-// UpdateDashboardListWithBodyWithResponse request with arbitrary body returning *UpdateDashboardListResponse
-func (c *ClientWithResponses) UpdateDashboardListWithBodyWithResponse(ctx context.Context, listId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardListResponse, error) {
+// UpdateDashboardListWithBodyWithResponse request with arbitrary body returning *UpdateDashboardListResp
+func (c *ClientWithResponses) UpdateDashboardListWithBodyWithResponse(ctx context.Context, listId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardListResp, error) {
 	rsp, err := c.UpdateDashboardListWithBody(ctx, listId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateDashboardListResponse(rsp)
+	return ParseUpdateDashboardListResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateDashboardListWithResponse(ctx context.Context, listId int64, body UpdateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardListResponse, error) {
+func (c *ClientWithResponses) UpdateDashboardListWithResponse(ctx context.Context, listId int64, body UpdateDashboardListJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardListResp, error) {
 	rsp, err := c.UpdateDashboardList(ctx, listId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateDashboardListResponse(rsp)
+	return ParseUpdateDashboardListResp(rsp)
 }
 
-// CreatePublicDashboardWithBodyWithResponse request with arbitrary body returning *CreatePublicDashboardResponse
-func (c *ClientWithResponses) CreatePublicDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResponse, error) {
+// CreatePublicDashboardWithBodyWithResponse request with arbitrary body returning *CreatePublicDashboardResp
+func (c *ClientWithResponses) CreatePublicDashboardWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResp, error) {
 	rsp, err := c.CreatePublicDashboardWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreatePublicDashboardResponse(rsp)
+	return ParseCreatePublicDashboardResp(rsp)
 }
 
-func (c *ClientWithResponses) CreatePublicDashboardWithResponse(ctx context.Context, body CreatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResponse, error) {
+func (c *ClientWithResponses) CreatePublicDashboardWithResponse(ctx context.Context, body CreatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePublicDashboardResp, error) {
 	rsp, err := c.CreatePublicDashboard(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreatePublicDashboardResponse(rsp)
+	return ParseCreatePublicDashboardResp(rsp)
 }
 
-// DeletePublicDashboardWithResponse request returning *DeletePublicDashboardResponse
-func (c *ClientWithResponses) DeletePublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*DeletePublicDashboardResponse, error) {
+// DeletePublicDashboardWithResponse request returning *DeletePublicDashboardResp
+func (c *ClientWithResponses) DeletePublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*DeletePublicDashboardResp, error) {
 	rsp, err := c.DeletePublicDashboard(ctx, token, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeletePublicDashboardResponse(rsp)
+	return ParseDeletePublicDashboardResp(rsp)
 }
 
-// GetPublicDashboardWithResponse request returning *GetPublicDashboardResponse
-func (c *ClientWithResponses) GetPublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*GetPublicDashboardResponse, error) {
+// GetPublicDashboardWithResponse request returning *GetPublicDashboardResp
+func (c *ClientWithResponses) GetPublicDashboardWithResponse(ctx context.Context, token string, reqEditors ...RequestEditorFn) (*GetPublicDashboardResp, error) {
 	rsp, err := c.GetPublicDashboard(ctx, token, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetPublicDashboardResponse(rsp)
+	return ParseGetPublicDashboardResp(rsp)
 }
 
-// UpdatePublicDashboardWithBodyWithResponse request with arbitrary body returning *UpdatePublicDashboardResponse
-func (c *ClientWithResponses) UpdatePublicDashboardWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResponse, error) {
+// UpdatePublicDashboardWithBodyWithResponse request with arbitrary body returning *UpdatePublicDashboardResp
+func (c *ClientWithResponses) UpdatePublicDashboardWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResp, error) {
 	rsp, err := c.UpdatePublicDashboardWithBody(ctx, token, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdatePublicDashboardResponse(rsp)
+	return ParseUpdatePublicDashboardResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdatePublicDashboardWithResponse(ctx context.Context, token string, body UpdatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResponse, error) {
+func (c *ClientWithResponses) UpdatePublicDashboardWithResponse(ctx context.Context, token string, body UpdatePublicDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePublicDashboardResp, error) {
 	rsp, err := c.UpdatePublicDashboard(ctx, token, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdatePublicDashboardResponse(rsp)
+	return ParseUpdatePublicDashboardResp(rsp)
 }
 
-// DeletePublicDashboardInvitationWithBodyWithResponse request with arbitrary body returning *DeletePublicDashboardInvitationResponse
-func (c *ClientWithResponses) DeletePublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResponse, error) {
+// DeletePublicDashboardInvitationWithBodyWithResponse request with arbitrary body returning *DeletePublicDashboardInvitationResp
+func (c *ClientWithResponses) DeletePublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResp, error) {
 	rsp, err := c.DeletePublicDashboardInvitationWithBody(ctx, token, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeletePublicDashboardInvitationResponse(rsp)
+	return ParseDeletePublicDashboardInvitationResp(rsp)
 }
 
-func (c *ClientWithResponses) DeletePublicDashboardInvitationWithResponse(ctx context.Context, token string, body DeletePublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResponse, error) {
+func (c *ClientWithResponses) DeletePublicDashboardInvitationWithResponse(ctx context.Context, token string, body DeletePublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeletePublicDashboardInvitationResp, error) {
 	rsp, err := c.DeletePublicDashboardInvitation(ctx, token, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeletePublicDashboardInvitationResponse(rsp)
+	return ParseDeletePublicDashboardInvitationResp(rsp)
 }
 
-// GetPublicDashboardInvitationsWithResponse request returning *GetPublicDashboardInvitationsResponse
-func (c *ClientWithResponses) GetPublicDashboardInvitationsWithResponse(ctx context.Context, token string, params *GetPublicDashboardInvitationsParams, reqEditors ...RequestEditorFn) (*GetPublicDashboardInvitationsResponse, error) {
+// GetPublicDashboardInvitationsWithResponse request returning *GetPublicDashboardInvitationsResp
+func (c *ClientWithResponses) GetPublicDashboardInvitationsWithResponse(ctx context.Context, token string, params *GetPublicDashboardInvitationsParams, reqEditors ...RequestEditorFn) (*GetPublicDashboardInvitationsResp, error) {
 	rsp, err := c.GetPublicDashboardInvitations(ctx, token, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetPublicDashboardInvitationsResponse(rsp)
+	return ParseGetPublicDashboardInvitationsResp(rsp)
 }
 
-// SendPublicDashboardInvitationWithBodyWithResponse request with arbitrary body returning *SendPublicDashboardInvitationResponse
-func (c *ClientWithResponses) SendPublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResponse, error) {
+// SendPublicDashboardInvitationWithBodyWithResponse request with arbitrary body returning *SendPublicDashboardInvitationResp
+func (c *ClientWithResponses) SendPublicDashboardInvitationWithBodyWithResponse(ctx context.Context, token string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResp, error) {
 	rsp, err := c.SendPublicDashboardInvitationWithBody(ctx, token, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSendPublicDashboardInvitationResponse(rsp)
+	return ParseSendPublicDashboardInvitationResp(rsp)
 }
 
-func (c *ClientWithResponses) SendPublicDashboardInvitationWithResponse(ctx context.Context, token string, body SendPublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResponse, error) {
+func (c *ClientWithResponses) SendPublicDashboardInvitationWithResponse(ctx context.Context, token string, body SendPublicDashboardInvitationJSONRequestBody, reqEditors ...RequestEditorFn) (*SendPublicDashboardInvitationResp, error) {
 	rsp, err := c.SendPublicDashboardInvitation(ctx, token, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSendPublicDashboardInvitationResponse(rsp)
+	return ParseSendPublicDashboardInvitationResp(rsp)
 }
 
-// DeleteDashboardWithResponse request returning *DeleteDashboardResponse
-func (c *ClientWithResponses) DeleteDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*DeleteDashboardResponse, error) {
+// DeleteDashboardWithResponse request returning *DeleteDashboardResp
+func (c *ClientWithResponses) DeleteDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*DeleteDashboardResp, error) {
 	rsp, err := c.DeleteDashboard(ctx, dashboardId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteDashboardResponse(rsp)
+	return ParseDeleteDashboardResp(rsp)
 }
 
-// GetDashboardWithResponse request returning *GetDashboardResponse
-func (c *ClientWithResponses) GetDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*GetDashboardResponse, error) {
+// GetDashboardWithResponse request returning *GetDashboardResp
+func (c *ClientWithResponses) GetDashboardWithResponse(ctx context.Context, dashboardId string, reqEditors ...RequestEditorFn) (*GetDashboardResp, error) {
 	rsp, err := c.GetDashboard(ctx, dashboardId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetDashboardResponse(rsp)
+	return ParseGetDashboardResp(rsp)
 }
 
-// UpdateDashboardWithBodyWithResponse request with arbitrary body returning *UpdateDashboardResponse
-func (c *ClientWithResponses) UpdateDashboardWithBodyWithResponse(ctx context.Context, dashboardId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardResponse, error) {
+// UpdateDashboardWithBodyWithResponse request with arbitrary body returning *UpdateDashboardResp
+func (c *ClientWithResponses) UpdateDashboardWithBodyWithResponse(ctx context.Context, dashboardId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDashboardResp, error) {
 	rsp, err := c.UpdateDashboardWithBody(ctx, dashboardId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateDashboardResponse(rsp)
+	return ParseUpdateDashboardResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateDashboardWithResponse(ctx context.Context, dashboardId string, body UpdateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardResponse, error) {
+func (c *ClientWithResponses) UpdateDashboardWithResponse(ctx context.Context, dashboardId string, body UpdateDashboardJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDashboardResp, error) {
 	rsp, err := c.UpdateDashboard(ctx, dashboardId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateDashboardResponse(rsp)
+	return ParseUpdateDashboardResp(rsp)
 }
 
-// SubmitDistributionPointsWithBodyWithResponse request with arbitrary body returning *SubmitDistributionPointsResponse
-func (c *ClientWithResponses) SubmitDistributionPointsWithBodyWithResponse(ctx context.Context, params *SubmitDistributionPointsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitDistributionPointsResponse, error) {
+// SubmitDistributionPointsWithBodyWithResponse request with arbitrary body returning *SubmitDistributionPointsResp
+func (c *ClientWithResponses) SubmitDistributionPointsWithBodyWithResponse(ctx context.Context, params *SubmitDistributionPointsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitDistributionPointsResp, error) {
 	rsp, err := c.SubmitDistributionPointsWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitDistributionPointsResponse(rsp)
+	return ParseSubmitDistributionPointsResp(rsp)
 }
 
-// ListDowntimesWithResponse request returning *ListDowntimesResponse
-func (c *ClientWithResponses) ListDowntimesWithResponse(ctx context.Context, params *ListDowntimesParams, reqEditors ...RequestEditorFn) (*ListDowntimesResponse, error) {
+// ListDowntimesWithResponse request returning *ListDowntimesResp
+func (c *ClientWithResponses) ListDowntimesWithResponse(ctx context.Context, params *ListDowntimesParams, reqEditors ...RequestEditorFn) (*ListDowntimesResp, error) {
 	rsp, err := c.ListDowntimes(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListDowntimesResponse(rsp)
+	return ParseListDowntimesResp(rsp)
 }
 
-// CreateDowntimeWithBodyWithResponse request with arbitrary body returning *CreateDowntimeResponse
-func (c *ClientWithResponses) CreateDowntimeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDowntimeResponse, error) {
+// CreateDowntimeWithBodyWithResponse request with arbitrary body returning *CreateDowntimeResp
+func (c *ClientWithResponses) CreateDowntimeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateDowntimeResp, error) {
 	rsp, err := c.CreateDowntimeWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateDowntimeResponse(rsp)
+	return ParseCreateDowntimeResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateDowntimeWithResponse(ctx context.Context, body CreateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDowntimeResponse, error) {
+func (c *ClientWithResponses) CreateDowntimeWithResponse(ctx context.Context, body CreateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateDowntimeResp, error) {
 	rsp, err := c.CreateDowntime(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateDowntimeResponse(rsp)
+	return ParseCreateDowntimeResp(rsp)
 }
 
-// CancelDowntimesByScopeWithBodyWithResponse request with arbitrary body returning *CancelDowntimesByScopeResponse
-func (c *ClientWithResponses) CancelDowntimesByScopeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResponse, error) {
+// CancelDowntimesByScopeWithBodyWithResponse request with arbitrary body returning *CancelDowntimesByScopeResp
+func (c *ClientWithResponses) CancelDowntimesByScopeWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResp, error) {
 	rsp, err := c.CancelDowntimesByScopeWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCancelDowntimesByScopeResponse(rsp)
+	return ParseCancelDowntimesByScopeResp(rsp)
 }
 
-func (c *ClientWithResponses) CancelDowntimesByScopeWithResponse(ctx context.Context, body CancelDowntimesByScopeJSONRequestBody, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResponse, error) {
+func (c *ClientWithResponses) CancelDowntimesByScopeWithResponse(ctx context.Context, body CancelDowntimesByScopeJSONRequestBody, reqEditors ...RequestEditorFn) (*CancelDowntimesByScopeResp, error) {
 	rsp, err := c.CancelDowntimesByScope(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCancelDowntimesByScopeResponse(rsp)
+	return ParseCancelDowntimesByScopeResp(rsp)
 }
 
-// CancelDowntimeWithResponse request returning *CancelDowntimeResponse
-func (c *ClientWithResponses) CancelDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*CancelDowntimeResponse, error) {
+// CancelDowntimeWithResponse request returning *CancelDowntimeResp
+func (c *ClientWithResponses) CancelDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*CancelDowntimeResp, error) {
 	rsp, err := c.CancelDowntime(ctx, downtimeId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCancelDowntimeResponse(rsp)
+	return ParseCancelDowntimeResp(rsp)
 }
 
-// GetDowntimeWithResponse request returning *GetDowntimeResponse
-func (c *ClientWithResponses) GetDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*GetDowntimeResponse, error) {
+// GetDowntimeWithResponse request returning *GetDowntimeResp
+func (c *ClientWithResponses) GetDowntimeWithResponse(ctx context.Context, downtimeId int64, reqEditors ...RequestEditorFn) (*GetDowntimeResp, error) {
 	rsp, err := c.GetDowntime(ctx, downtimeId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetDowntimeResponse(rsp)
+	return ParseGetDowntimeResp(rsp)
 }
 
-// UpdateDowntimeWithBodyWithResponse request with arbitrary body returning *UpdateDowntimeResponse
-func (c *ClientWithResponses) UpdateDowntimeWithBodyWithResponse(ctx context.Context, downtimeId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDowntimeResponse, error) {
+// UpdateDowntimeWithBodyWithResponse request with arbitrary body returning *UpdateDowntimeResp
+func (c *ClientWithResponses) UpdateDowntimeWithBodyWithResponse(ctx context.Context, downtimeId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateDowntimeResp, error) {
 	rsp, err := c.UpdateDowntimeWithBody(ctx, downtimeId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateDowntimeResponse(rsp)
+	return ParseUpdateDowntimeResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateDowntimeWithResponse(ctx context.Context, downtimeId int64, body UpdateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDowntimeResponse, error) {
+func (c *ClientWithResponses) UpdateDowntimeWithResponse(ctx context.Context, downtimeId int64, body UpdateDowntimeJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateDowntimeResp, error) {
 	rsp, err := c.UpdateDowntime(ctx, downtimeId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateDowntimeResponse(rsp)
+	return ParseUpdateDowntimeResp(rsp)
 }
 
-// ListEventsWithResponse request returning *ListEventsResponse
-func (c *ClientWithResponses) ListEventsWithResponse(ctx context.Context, params *ListEventsParams, reqEditors ...RequestEditorFn) (*ListEventsResponse, error) {
+// ListEventsWithResponse request returning *ListEventsResp
+func (c *ClientWithResponses) ListEventsWithResponse(ctx context.Context, params *ListEventsParams, reqEditors ...RequestEditorFn) (*ListEventsResp, error) {
 	rsp, err := c.ListEvents(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListEventsResponse(rsp)
+	return ParseListEventsResp(rsp)
 }
 
-// CreateEventWithBodyWithResponse request with arbitrary body returning *CreateEventResponse
-func (c *ClientWithResponses) CreateEventWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateEventResponse, error) {
+// CreateEventWithBodyWithResponse request with arbitrary body returning *CreateEventResp
+func (c *ClientWithResponses) CreateEventWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateEventResp, error) {
 	rsp, err := c.CreateEventWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateEventResponse(rsp)
+	return ParseCreateEventResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateEventWithResponse(ctx context.Context, body CreateEventJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateEventResponse, error) {
+func (c *ClientWithResponses) CreateEventWithResponse(ctx context.Context, body CreateEventJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateEventResp, error) {
 	rsp, err := c.CreateEvent(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateEventResponse(rsp)
+	return ParseCreateEventResp(rsp)
 }
 
-// GetEventWithResponse request returning *GetEventResponse
-func (c *ClientWithResponses) GetEventWithResponse(ctx context.Context, eventId int64, reqEditors ...RequestEditorFn) (*GetEventResponse, error) {
+// GetEventWithResponse request returning *GetEventResp
+func (c *ClientWithResponses) GetEventWithResponse(ctx context.Context, eventId int64, reqEditors ...RequestEditorFn) (*GetEventResp, error) {
 	rsp, err := c.GetEvent(ctx, eventId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetEventResponse(rsp)
+	return ParseGetEventResp(rsp)
 }
 
-// GetGraphSnapshotWithResponse request returning *GetGraphSnapshotResponse
-func (c *ClientWithResponses) GetGraphSnapshotWithResponse(ctx context.Context, params *GetGraphSnapshotParams, reqEditors ...RequestEditorFn) (*GetGraphSnapshotResponse, error) {
+// GetGraphSnapshotWithResponse request returning *GetGraphSnapshotResp
+func (c *ClientWithResponses) GetGraphSnapshotWithResponse(ctx context.Context, params *GetGraphSnapshotParams, reqEditors ...RequestEditorFn) (*GetGraphSnapshotResp, error) {
 	rsp, err := c.GetGraphSnapshot(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetGraphSnapshotResponse(rsp)
+	return ParseGetGraphSnapshotResp(rsp)
 }
 
-// MuteHostWithBodyWithResponse request with arbitrary body returning *MuteHostResponse
-func (c *ClientWithResponses) MuteHostWithBodyWithResponse(ctx context.Context, hostName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MuteHostResponse, error) {
+// MuteHostWithBodyWithResponse request with arbitrary body returning *MuteHostResp
+func (c *ClientWithResponses) MuteHostWithBodyWithResponse(ctx context.Context, hostName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*MuteHostResp, error) {
 	rsp, err := c.MuteHostWithBody(ctx, hostName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseMuteHostResponse(rsp)
+	return ParseMuteHostResp(rsp)
 }
 
-func (c *ClientWithResponses) MuteHostWithResponse(ctx context.Context, hostName string, body MuteHostJSONRequestBody, reqEditors ...RequestEditorFn) (*MuteHostResponse, error) {
+func (c *ClientWithResponses) MuteHostWithResponse(ctx context.Context, hostName string, body MuteHostJSONRequestBody, reqEditors ...RequestEditorFn) (*MuteHostResp, error) {
 	rsp, err := c.MuteHost(ctx, hostName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseMuteHostResponse(rsp)
+	return ParseMuteHostResp(rsp)
 }
 
-// UnmuteHostWithResponse request returning *UnmuteHostResponse
-func (c *ClientWithResponses) UnmuteHostWithResponse(ctx context.Context, hostName string, reqEditors ...RequestEditorFn) (*UnmuteHostResponse, error) {
+// UnmuteHostWithResponse request returning *UnmuteHostResp
+func (c *ClientWithResponses) UnmuteHostWithResponse(ctx context.Context, hostName string, reqEditors ...RequestEditorFn) (*UnmuteHostResp, error) {
 	rsp, err := c.UnmuteHost(ctx, hostName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUnmuteHostResponse(rsp)
+	return ParseUnmuteHostResp(rsp)
 }
 
-// ListHostsWithResponse request returning *ListHostsResponse
-func (c *ClientWithResponses) ListHostsWithResponse(ctx context.Context, params *ListHostsParams, reqEditors ...RequestEditorFn) (*ListHostsResponse, error) {
+// ListHostsWithResponse request returning *ListHostsResp
+func (c *ClientWithResponses) ListHostsWithResponse(ctx context.Context, params *ListHostsParams, reqEditors ...RequestEditorFn) (*ListHostsResp, error) {
 	rsp, err := c.ListHosts(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListHostsResponse(rsp)
+	return ParseListHostsResp(rsp)
 }
 
-// GetHostTotalsWithResponse request returning *GetHostTotalsResponse
-func (c *ClientWithResponses) GetHostTotalsWithResponse(ctx context.Context, params *GetHostTotalsParams, reqEditors ...RequestEditorFn) (*GetHostTotalsResponse, error) {
+// GetHostTotalsWithResponse request returning *GetHostTotalsResp
+func (c *ClientWithResponses) GetHostTotalsWithResponse(ctx context.Context, params *GetHostTotalsParams, reqEditors ...RequestEditorFn) (*GetHostTotalsResp, error) {
 	rsp, err := c.GetHostTotals(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetHostTotalsResponse(rsp)
+	return ParseGetHostTotalsResp(rsp)
 }
 
-// DeleteAWSAccountWithBodyWithResponse request with arbitrary body returning *DeleteAWSAccountResponse
-func (c *ClientWithResponses) DeleteAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResponse, error) {
+// DeleteAWSAccountWithBodyWithResponse request with arbitrary body returning *DeleteAWSAccountResp
+func (c *ClientWithResponses) DeleteAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResp, error) {
 	rsp, err := c.DeleteAWSAccountWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSAccountResponse(rsp)
+	return ParseDeleteAWSAccountResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteAWSAccountWithResponse(ctx context.Context, body DeleteAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResponse, error) {
+func (c *ClientWithResponses) DeleteAWSAccountWithResponse(ctx context.Context, body DeleteAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSAccountResp, error) {
 	rsp, err := c.DeleteAWSAccount(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSAccountResponse(rsp)
+	return ParseDeleteAWSAccountResp(rsp)
 }
 
-// ListAWSAccountsWithResponse request returning *ListAWSAccountsResponse
-func (c *ClientWithResponses) ListAWSAccountsWithResponse(ctx context.Context, params *ListAWSAccountsParams, reqEditors ...RequestEditorFn) (*ListAWSAccountsResponse, error) {
+// ListAWSAccountsWithResponse request returning *ListAWSAccountsResp
+func (c *ClientWithResponses) ListAWSAccountsWithResponse(ctx context.Context, params *ListAWSAccountsParams, reqEditors ...RequestEditorFn) (*ListAWSAccountsResp, error) {
 	rsp, err := c.ListAWSAccounts(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAWSAccountsResponse(rsp)
+	return ParseListAWSAccountsResp(rsp)
 }
 
-// CreateAWSAccountWithBodyWithResponse request with arbitrary body returning *CreateAWSAccountResponse
-func (c *ClientWithResponses) CreateAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSAccountResponse, error) {
+// CreateAWSAccountWithBodyWithResponse request with arbitrary body returning *CreateAWSAccountResp
+func (c *ClientWithResponses) CreateAWSAccountWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSAccountResp, error) {
 	rsp, err := c.CreateAWSAccountWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSAccountResponse(rsp)
+	return ParseCreateAWSAccountResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateAWSAccountWithResponse(ctx context.Context, body CreateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSAccountResponse, error) {
+func (c *ClientWithResponses) CreateAWSAccountWithResponse(ctx context.Context, body CreateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSAccountResp, error) {
 	rsp, err := c.CreateAWSAccount(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSAccountResponse(rsp)
+	return ParseCreateAWSAccountResp(rsp)
 }
 
-// UpdateAWSAccountWithBodyWithResponse request with arbitrary body returning *UpdateAWSAccountResponse
-func (c *ClientWithResponses) UpdateAWSAccountWithBodyWithResponse(ctx context.Context, params *UpdateAWSAccountParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResponse, error) {
+// UpdateAWSAccountWithBodyWithResponse request with arbitrary body returning *UpdateAWSAccountResp
+func (c *ClientWithResponses) UpdateAWSAccountWithBodyWithResponse(ctx context.Context, params *UpdateAWSAccountParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResp, error) {
 	rsp, err := c.UpdateAWSAccountWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAWSAccountResponse(rsp)
+	return ParseUpdateAWSAccountResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateAWSAccountWithResponse(ctx context.Context, params *UpdateAWSAccountParams, body UpdateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResponse, error) {
+func (c *ClientWithResponses) UpdateAWSAccountWithResponse(ctx context.Context, params *UpdateAWSAccountParams, body UpdateAWSAccountJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAWSAccountResp, error) {
 	rsp, err := c.UpdateAWSAccount(ctx, params, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAWSAccountResponse(rsp)
+	return ParseUpdateAWSAccountResp(rsp)
 }
 
-// ListAvailableAWSNamespacesWithResponse request returning *ListAvailableAWSNamespacesResponse
-func (c *ClientWithResponses) ListAvailableAWSNamespacesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAvailableAWSNamespacesResponse, error) {
+// ListAvailableAWSNamespacesWithResponse request returning *ListAvailableAWSNamespacesResp
+func (c *ClientWithResponses) ListAvailableAWSNamespacesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAvailableAWSNamespacesResp, error) {
 	rsp, err := c.ListAvailableAWSNamespaces(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAvailableAWSNamespacesResponse(rsp)
+	return ParseListAvailableAWSNamespacesResp(rsp)
 }
 
-// DeleteAWSEventBridgeSourceWithBodyWithResponse request with arbitrary body returning *DeleteAWSEventBridgeSourceResponse
-func (c *ClientWithResponses) DeleteAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResponse, error) {
+// DeleteAWSEventBridgeSourceWithBodyWithResponse request with arbitrary body returning *DeleteAWSEventBridgeSourceResp
+func (c *ClientWithResponses) DeleteAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResp, error) {
 	rsp, err := c.DeleteAWSEventBridgeSourceWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSEventBridgeSourceResponse(rsp)
+	return ParseDeleteAWSEventBridgeSourceResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteAWSEventBridgeSourceWithResponse(ctx context.Context, body DeleteAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResponse, error) {
+func (c *ClientWithResponses) DeleteAWSEventBridgeSourceWithResponse(ctx context.Context, body DeleteAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSEventBridgeSourceResp, error) {
 	rsp, err := c.DeleteAWSEventBridgeSource(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSEventBridgeSourceResponse(rsp)
+	return ParseDeleteAWSEventBridgeSourceResp(rsp)
 }
 
-// ListAWSEventBridgeSourcesWithResponse request returning *ListAWSEventBridgeSourcesResponse
-func (c *ClientWithResponses) ListAWSEventBridgeSourcesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSEventBridgeSourcesResponse, error) {
+// ListAWSEventBridgeSourcesWithResponse request returning *ListAWSEventBridgeSourcesResp
+func (c *ClientWithResponses) ListAWSEventBridgeSourcesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSEventBridgeSourcesResp, error) {
 	rsp, err := c.ListAWSEventBridgeSources(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAWSEventBridgeSourcesResponse(rsp)
+	return ParseListAWSEventBridgeSourcesResp(rsp)
 }
 
-// CreateAWSEventBridgeSourceWithBodyWithResponse request with arbitrary body returning *CreateAWSEventBridgeSourceResponse
-func (c *ClientWithResponses) CreateAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResponse, error) {
+// CreateAWSEventBridgeSourceWithBodyWithResponse request with arbitrary body returning *CreateAWSEventBridgeSourceResp
+func (c *ClientWithResponses) CreateAWSEventBridgeSourceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResp, error) {
 	rsp, err := c.CreateAWSEventBridgeSourceWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSEventBridgeSourceResponse(rsp)
+	return ParseCreateAWSEventBridgeSourceResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateAWSEventBridgeSourceWithResponse(ctx context.Context, body CreateAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResponse, error) {
+func (c *ClientWithResponses) CreateAWSEventBridgeSourceWithResponse(ctx context.Context, body CreateAWSEventBridgeSourceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSEventBridgeSourceResp, error) {
 	rsp, err := c.CreateAWSEventBridgeSource(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSEventBridgeSourceResponse(rsp)
+	return ParseCreateAWSEventBridgeSourceResp(rsp)
 }
 
-// DeleteAWSTagFilterWithBodyWithResponse request with arbitrary body returning *DeleteAWSTagFilterResponse
-func (c *ClientWithResponses) DeleteAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResponse, error) {
+// DeleteAWSTagFilterWithBodyWithResponse request with arbitrary body returning *DeleteAWSTagFilterResp
+func (c *ClientWithResponses) DeleteAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResp, error) {
 	rsp, err := c.DeleteAWSTagFilterWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSTagFilterResponse(rsp)
+	return ParseDeleteAWSTagFilterResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteAWSTagFilterWithResponse(ctx context.Context, body DeleteAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResponse, error) {
+func (c *ClientWithResponses) DeleteAWSTagFilterWithResponse(ctx context.Context, body DeleteAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSTagFilterResp, error) {
 	rsp, err := c.DeleteAWSTagFilter(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSTagFilterResponse(rsp)
+	return ParseDeleteAWSTagFilterResp(rsp)
 }
 
-// ListAWSTagFiltersWithResponse request returning *ListAWSTagFiltersResponse
-func (c *ClientWithResponses) ListAWSTagFiltersWithResponse(ctx context.Context, params *ListAWSTagFiltersParams, reqEditors ...RequestEditorFn) (*ListAWSTagFiltersResponse, error) {
+// ListAWSTagFiltersWithResponse request returning *ListAWSTagFiltersResp
+func (c *ClientWithResponses) ListAWSTagFiltersWithResponse(ctx context.Context, params *ListAWSTagFiltersParams, reqEditors ...RequestEditorFn) (*ListAWSTagFiltersResp, error) {
 	rsp, err := c.ListAWSTagFilters(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAWSTagFiltersResponse(rsp)
+	return ParseListAWSTagFiltersResp(rsp)
 }
 
-// CreateAWSTagFilterWithBodyWithResponse request with arbitrary body returning *CreateAWSTagFilterResponse
-func (c *ClientWithResponses) CreateAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResponse, error) {
+// CreateAWSTagFilterWithBodyWithResponse request with arbitrary body returning *CreateAWSTagFilterResp
+func (c *ClientWithResponses) CreateAWSTagFilterWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResp, error) {
 	rsp, err := c.CreateAWSTagFilterWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSTagFilterResponse(rsp)
+	return ParseCreateAWSTagFilterResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateAWSTagFilterWithResponse(ctx context.Context, body CreateAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResponse, error) {
+func (c *ClientWithResponses) CreateAWSTagFilterWithResponse(ctx context.Context, body CreateAWSTagFilterJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSTagFilterResp, error) {
 	rsp, err := c.CreateAWSTagFilter(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSTagFilterResponse(rsp)
+	return ParseCreateAWSTagFilterResp(rsp)
 }
 
-// CreateNewAWSExternalIDWithBodyWithResponse request with arbitrary body returning *CreateNewAWSExternalIDResponse
-func (c *ClientWithResponses) CreateNewAWSExternalIDWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResponse, error) {
+// CreateNewAWSExternalIDWithBodyWithResponse request with arbitrary body returning *CreateNewAWSExternalIDResp
+func (c *ClientWithResponses) CreateNewAWSExternalIDWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResp, error) {
 	rsp, err := c.CreateNewAWSExternalIDWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateNewAWSExternalIDResponse(rsp)
+	return ParseCreateNewAWSExternalIDResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateNewAWSExternalIDWithResponse(ctx context.Context, body CreateNewAWSExternalIDJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResponse, error) {
+func (c *ClientWithResponses) CreateNewAWSExternalIDWithResponse(ctx context.Context, body CreateNewAWSExternalIDJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNewAWSExternalIDResp, error) {
 	rsp, err := c.CreateNewAWSExternalID(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateNewAWSExternalIDResponse(rsp)
+	return ParseCreateNewAWSExternalIDResp(rsp)
 }
 
-// DeleteAWSLambdaARNWithBodyWithResponse request with arbitrary body returning *DeleteAWSLambdaARNResponse
-func (c *ClientWithResponses) DeleteAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResponse, error) {
+// DeleteAWSLambdaARNWithBodyWithResponse request with arbitrary body returning *DeleteAWSLambdaARNResp
+func (c *ClientWithResponses) DeleteAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResp, error) {
 	rsp, err := c.DeleteAWSLambdaARNWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSLambdaARNResponse(rsp)
+	return ParseDeleteAWSLambdaARNResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteAWSLambdaARNWithResponse(ctx context.Context, body DeleteAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResponse, error) {
+func (c *ClientWithResponses) DeleteAWSLambdaARNWithResponse(ctx context.Context, body DeleteAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAWSLambdaARNResp, error) {
 	rsp, err := c.DeleteAWSLambdaARN(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAWSLambdaARNResponse(rsp)
+	return ParseDeleteAWSLambdaARNResp(rsp)
 }
 
-// ListAWSLogsIntegrationsWithResponse request returning *ListAWSLogsIntegrationsResponse
-func (c *ClientWithResponses) ListAWSLogsIntegrationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsIntegrationsResponse, error) {
+// ListAWSLogsIntegrationsWithResponse request returning *ListAWSLogsIntegrationsResp
+func (c *ClientWithResponses) ListAWSLogsIntegrationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsIntegrationsResp, error) {
 	rsp, err := c.ListAWSLogsIntegrations(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAWSLogsIntegrationsResponse(rsp)
+	return ParseListAWSLogsIntegrationsResp(rsp)
 }
 
-// CreateAWSLambdaARNWithBodyWithResponse request with arbitrary body returning *CreateAWSLambdaARNResponse
-func (c *ClientWithResponses) CreateAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResponse, error) {
+// CreateAWSLambdaARNWithBodyWithResponse request with arbitrary body returning *CreateAWSLambdaARNResp
+func (c *ClientWithResponses) CreateAWSLambdaARNWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResp, error) {
 	rsp, err := c.CreateAWSLambdaARNWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSLambdaARNResponse(rsp)
+	return ParseCreateAWSLambdaARNResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateAWSLambdaARNWithResponse(ctx context.Context, body CreateAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResponse, error) {
+func (c *ClientWithResponses) CreateAWSLambdaARNWithResponse(ctx context.Context, body CreateAWSLambdaARNJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAWSLambdaARNResp, error) {
 	rsp, err := c.CreateAWSLambdaARN(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAWSLambdaARNResponse(rsp)
+	return ParseCreateAWSLambdaARNResp(rsp)
 }
 
-// CheckAWSLogsLambdaAsyncWithBodyWithResponse request with arbitrary body returning *CheckAWSLogsLambdaAsyncResponse
-func (c *ClientWithResponses) CheckAWSLogsLambdaAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResponse, error) {
+// CheckAWSLogsLambdaAsyncWithBodyWithResponse request with arbitrary body returning *CheckAWSLogsLambdaAsyncResp
+func (c *ClientWithResponses) CheckAWSLogsLambdaAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResp, error) {
 	rsp, err := c.CheckAWSLogsLambdaAsyncWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCheckAWSLogsLambdaAsyncResponse(rsp)
+	return ParseCheckAWSLogsLambdaAsyncResp(rsp)
 }
 
-func (c *ClientWithResponses) CheckAWSLogsLambdaAsyncWithResponse(ctx context.Context, body CheckAWSLogsLambdaAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResponse, error) {
+func (c *ClientWithResponses) CheckAWSLogsLambdaAsyncWithResponse(ctx context.Context, body CheckAWSLogsLambdaAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsLambdaAsyncResp, error) {
 	rsp, err := c.CheckAWSLogsLambdaAsync(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCheckAWSLogsLambdaAsyncResponse(rsp)
+	return ParseCheckAWSLogsLambdaAsyncResp(rsp)
 }
 
-// ListAWSLogsServicesWithResponse request returning *ListAWSLogsServicesResponse
-func (c *ClientWithResponses) ListAWSLogsServicesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsServicesResponse, error) {
+// ListAWSLogsServicesWithResponse request returning *ListAWSLogsServicesResp
+func (c *ClientWithResponses) ListAWSLogsServicesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAWSLogsServicesResp, error) {
 	rsp, err := c.ListAWSLogsServices(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAWSLogsServicesResponse(rsp)
+	return ParseListAWSLogsServicesResp(rsp)
 }
 
-// EnableAWSLogServicesWithBodyWithResponse request with arbitrary body returning *EnableAWSLogServicesResponse
-func (c *ClientWithResponses) EnableAWSLogServicesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResponse, error) {
+// EnableAWSLogServicesWithBodyWithResponse request with arbitrary body returning *EnableAWSLogServicesResp
+func (c *ClientWithResponses) EnableAWSLogServicesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResp, error) {
 	rsp, err := c.EnableAWSLogServicesWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEnableAWSLogServicesResponse(rsp)
+	return ParseEnableAWSLogServicesResp(rsp)
 }
 
-func (c *ClientWithResponses) EnableAWSLogServicesWithResponse(ctx context.Context, body EnableAWSLogServicesJSONRequestBody, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResponse, error) {
+func (c *ClientWithResponses) EnableAWSLogServicesWithResponse(ctx context.Context, body EnableAWSLogServicesJSONRequestBody, reqEditors ...RequestEditorFn) (*EnableAWSLogServicesResp, error) {
 	rsp, err := c.EnableAWSLogServices(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEnableAWSLogServicesResponse(rsp)
+	return ParseEnableAWSLogServicesResp(rsp)
 }
 
-// CheckAWSLogsServicesAsyncWithBodyWithResponse request with arbitrary body returning *CheckAWSLogsServicesAsyncResponse
-func (c *ClientWithResponses) CheckAWSLogsServicesAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResponse, error) {
+// CheckAWSLogsServicesAsyncWithBodyWithResponse request with arbitrary body returning *CheckAWSLogsServicesAsyncResp
+func (c *ClientWithResponses) CheckAWSLogsServicesAsyncWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResp, error) {
 	rsp, err := c.CheckAWSLogsServicesAsyncWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCheckAWSLogsServicesAsyncResponse(rsp)
+	return ParseCheckAWSLogsServicesAsyncResp(rsp)
 }
 
-func (c *ClientWithResponses) CheckAWSLogsServicesAsyncWithResponse(ctx context.Context, body CheckAWSLogsServicesAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResponse, error) {
+func (c *ClientWithResponses) CheckAWSLogsServicesAsyncWithResponse(ctx context.Context, body CheckAWSLogsServicesAsyncJSONRequestBody, reqEditors ...RequestEditorFn) (*CheckAWSLogsServicesAsyncResp, error) {
 	rsp, err := c.CheckAWSLogsServicesAsync(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCheckAWSLogsServicesAsyncResponse(rsp)
+	return ParseCheckAWSLogsServicesAsyncResp(rsp)
 }
 
-// DeleteAzureIntegrationWithBodyWithResponse request with arbitrary body returning *DeleteAzureIntegrationResponse
-func (c *ClientWithResponses) DeleteAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResponse, error) {
+// DeleteAzureIntegrationWithBodyWithResponse request with arbitrary body returning *DeleteAzureIntegrationResp
+func (c *ClientWithResponses) DeleteAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResp, error) {
 	rsp, err := c.DeleteAzureIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAzureIntegrationResponse(rsp)
+	return ParseDeleteAzureIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteAzureIntegrationWithResponse(ctx context.Context, body DeleteAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResponse, error) {
+func (c *ClientWithResponses) DeleteAzureIntegrationWithResponse(ctx context.Context, body DeleteAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteAzureIntegrationResp, error) {
 	rsp, err := c.DeleteAzureIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteAzureIntegrationResponse(rsp)
+	return ParseDeleteAzureIntegrationResp(rsp)
 }
 
-// ListAzureIntegrationWithResponse request returning *ListAzureIntegrationResponse
-func (c *ClientWithResponses) ListAzureIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAzureIntegrationResponse, error) {
+// ListAzureIntegrationWithResponse request returning *ListAzureIntegrationResp
+func (c *ClientWithResponses) ListAzureIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListAzureIntegrationResp, error) {
 	rsp, err := c.ListAzureIntegration(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListAzureIntegrationResponse(rsp)
+	return ParseListAzureIntegrationResp(rsp)
 }
 
-// CreateAzureIntegrationWithBodyWithResponse request with arbitrary body returning *CreateAzureIntegrationResponse
-func (c *ClientWithResponses) CreateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResponse, error) {
+// CreateAzureIntegrationWithBodyWithResponse request with arbitrary body returning *CreateAzureIntegrationResp
+func (c *ClientWithResponses) CreateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResp, error) {
 	rsp, err := c.CreateAzureIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAzureIntegrationResponse(rsp)
+	return ParseCreateAzureIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateAzureIntegrationWithResponse(ctx context.Context, body CreateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResponse, error) {
+func (c *ClientWithResponses) CreateAzureIntegrationWithResponse(ctx context.Context, body CreateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateAzureIntegrationResp, error) {
 	rsp, err := c.CreateAzureIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateAzureIntegrationResponse(rsp)
+	return ParseCreateAzureIntegrationResp(rsp)
 }
 
-// UpdateAzureIntegrationWithBodyWithResponse request with arbitrary body returning *UpdateAzureIntegrationResponse
-func (c *ClientWithResponses) UpdateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResponse, error) {
+// UpdateAzureIntegrationWithBodyWithResponse request with arbitrary body returning *UpdateAzureIntegrationResp
+func (c *ClientWithResponses) UpdateAzureIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResp, error) {
 	rsp, err := c.UpdateAzureIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAzureIntegrationResponse(rsp)
+	return ParseUpdateAzureIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateAzureIntegrationWithResponse(ctx context.Context, body UpdateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResponse, error) {
+func (c *ClientWithResponses) UpdateAzureIntegrationWithResponse(ctx context.Context, body UpdateAzureIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureIntegrationResp, error) {
 	rsp, err := c.UpdateAzureIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAzureIntegrationResponse(rsp)
+	return ParseUpdateAzureIntegrationResp(rsp)
 }
 
-// UpdateAzureHostFiltersWithBodyWithResponse request with arbitrary body returning *UpdateAzureHostFiltersResponse
-func (c *ClientWithResponses) UpdateAzureHostFiltersWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResponse, error) {
+// UpdateAzureHostFiltersWithBodyWithResponse request with arbitrary body returning *UpdateAzureHostFiltersResp
+func (c *ClientWithResponses) UpdateAzureHostFiltersWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResp, error) {
 	rsp, err := c.UpdateAzureHostFiltersWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAzureHostFiltersResponse(rsp)
+	return ParseUpdateAzureHostFiltersResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateAzureHostFiltersWithResponse(ctx context.Context, body UpdateAzureHostFiltersJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResponse, error) {
+func (c *ClientWithResponses) UpdateAzureHostFiltersWithResponse(ctx context.Context, body UpdateAzureHostFiltersJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAzureHostFiltersResp, error) {
 	rsp, err := c.UpdateAzureHostFilters(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAzureHostFiltersResponse(rsp)
+	return ParseUpdateAzureHostFiltersResp(rsp)
 }
 
-// DeleteGCPIntegrationWithBodyWithResponse request with arbitrary body returning *DeleteGCPIntegrationResponse
-func (c *ClientWithResponses) DeleteGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResponse, error) {
+// DeleteGCPIntegrationWithBodyWithResponse request with arbitrary body returning *DeleteGCPIntegrationResp
+func (c *ClientWithResponses) DeleteGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResp, error) {
 	rsp, err := c.DeleteGCPIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteGCPIntegrationResponse(rsp)
+	return ParseDeleteGCPIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteGCPIntegrationWithResponse(ctx context.Context, body DeleteGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResponse, error) {
+func (c *ClientWithResponses) DeleteGCPIntegrationWithResponse(ctx context.Context, body DeleteGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteGCPIntegrationResp, error) {
 	rsp, err := c.DeleteGCPIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteGCPIntegrationResponse(rsp)
+	return ParseDeleteGCPIntegrationResp(rsp)
 }
 
-// ListGCPIntegrationWithResponse request returning *ListGCPIntegrationResponse
-func (c *ClientWithResponses) ListGCPIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGCPIntegrationResponse, error) {
+// ListGCPIntegrationWithResponse request returning *ListGCPIntegrationResp
+func (c *ClientWithResponses) ListGCPIntegrationWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGCPIntegrationResp, error) {
 	rsp, err := c.ListGCPIntegration(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListGCPIntegrationResponse(rsp)
+	return ParseListGCPIntegrationResp(rsp)
 }
 
-// CreateGCPIntegrationWithBodyWithResponse request with arbitrary body returning *CreateGCPIntegrationResponse
-func (c *ClientWithResponses) CreateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResponse, error) {
+// CreateGCPIntegrationWithBodyWithResponse request with arbitrary body returning *CreateGCPIntegrationResp
+func (c *ClientWithResponses) CreateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResp, error) {
 	rsp, err := c.CreateGCPIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateGCPIntegrationResponse(rsp)
+	return ParseCreateGCPIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateGCPIntegrationWithResponse(ctx context.Context, body CreateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResponse, error) {
+func (c *ClientWithResponses) CreateGCPIntegrationWithResponse(ctx context.Context, body CreateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGCPIntegrationResp, error) {
 	rsp, err := c.CreateGCPIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateGCPIntegrationResponse(rsp)
+	return ParseCreateGCPIntegrationResp(rsp)
 }
 
-// UpdateGCPIntegrationWithBodyWithResponse request with arbitrary body returning *UpdateGCPIntegrationResponse
-func (c *ClientWithResponses) UpdateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResponse, error) {
+// UpdateGCPIntegrationWithBodyWithResponse request with arbitrary body returning *UpdateGCPIntegrationResp
+func (c *ClientWithResponses) UpdateGCPIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResp, error) {
 	rsp, err := c.UpdateGCPIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateGCPIntegrationResponse(rsp)
+	return ParseUpdateGCPIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateGCPIntegrationWithResponse(ctx context.Context, body UpdateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResponse, error) {
+func (c *ClientWithResponses) UpdateGCPIntegrationWithResponse(ctx context.Context, body UpdateGCPIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateGCPIntegrationResp, error) {
 	rsp, err := c.UpdateGCPIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateGCPIntegrationResponse(rsp)
+	return ParseUpdateGCPIntegrationResp(rsp)
 }
 
-// CreatePagerDutyIntegrationServiceWithBodyWithResponse request with arbitrary body returning *CreatePagerDutyIntegrationServiceResponse
-func (c *ClientWithResponses) CreatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResponse, error) {
+// CreatePagerDutyIntegrationServiceWithBodyWithResponse request with arbitrary body returning *CreatePagerDutyIntegrationServiceResp
+func (c *ClientWithResponses) CreatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResp, error) {
 	rsp, err := c.CreatePagerDutyIntegrationServiceWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreatePagerDutyIntegrationServiceResponse(rsp)
+	return ParseCreatePagerDutyIntegrationServiceResp(rsp)
 }
 
-func (c *ClientWithResponses) CreatePagerDutyIntegrationServiceWithResponse(ctx context.Context, body CreatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResponse, error) {
+func (c *ClientWithResponses) CreatePagerDutyIntegrationServiceWithResponse(ctx context.Context, body CreatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePagerDutyIntegrationServiceResp, error) {
 	rsp, err := c.CreatePagerDutyIntegrationService(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreatePagerDutyIntegrationServiceResponse(rsp)
+	return ParseCreatePagerDutyIntegrationServiceResp(rsp)
 }
 
-// DeletePagerDutyIntegrationServiceWithResponse request returning *DeletePagerDutyIntegrationServiceResponse
-func (c *ClientWithResponses) DeletePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*DeletePagerDutyIntegrationServiceResponse, error) {
+// DeletePagerDutyIntegrationServiceWithResponse request returning *DeletePagerDutyIntegrationServiceResp
+func (c *ClientWithResponses) DeletePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*DeletePagerDutyIntegrationServiceResp, error) {
 	rsp, err := c.DeletePagerDutyIntegrationService(ctx, serviceName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeletePagerDutyIntegrationServiceResponse(rsp)
+	return ParseDeletePagerDutyIntegrationServiceResp(rsp)
 }
 
-// GetPagerDutyIntegrationServiceWithResponse request returning *GetPagerDutyIntegrationServiceResponse
-func (c *ClientWithResponses) GetPagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*GetPagerDutyIntegrationServiceResponse, error) {
+// GetPagerDutyIntegrationServiceWithResponse request returning *GetPagerDutyIntegrationServiceResp
+func (c *ClientWithResponses) GetPagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, reqEditors ...RequestEditorFn) (*GetPagerDutyIntegrationServiceResp, error) {
 	rsp, err := c.GetPagerDutyIntegrationService(ctx, serviceName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetPagerDutyIntegrationServiceResponse(rsp)
+	return ParseGetPagerDutyIntegrationServiceResp(rsp)
 }
 
-// UpdatePagerDutyIntegrationServiceWithBodyWithResponse request with arbitrary body returning *UpdatePagerDutyIntegrationServiceResponse
-func (c *ClientWithResponses) UpdatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, serviceName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResponse, error) {
+// UpdatePagerDutyIntegrationServiceWithBodyWithResponse request with arbitrary body returning *UpdatePagerDutyIntegrationServiceResp
+func (c *ClientWithResponses) UpdatePagerDutyIntegrationServiceWithBodyWithResponse(ctx context.Context, serviceName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResp, error) {
 	rsp, err := c.UpdatePagerDutyIntegrationServiceWithBody(ctx, serviceName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdatePagerDutyIntegrationServiceResponse(rsp)
+	return ParseUpdatePagerDutyIntegrationServiceResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdatePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, body UpdatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResponse, error) {
+func (c *ClientWithResponses) UpdatePagerDutyIntegrationServiceWithResponse(ctx context.Context, serviceName string, body UpdatePagerDutyIntegrationServiceJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePagerDutyIntegrationServiceResp, error) {
 	rsp, err := c.UpdatePagerDutyIntegrationService(ctx, serviceName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdatePagerDutyIntegrationServiceResponse(rsp)
+	return ParseUpdatePagerDutyIntegrationServiceResp(rsp)
 }
 
-// GetSlackIntegrationChannelsWithResponse request returning *GetSlackIntegrationChannelsResponse
-func (c *ClientWithResponses) GetSlackIntegrationChannelsWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelsResponse, error) {
+// GetSlackIntegrationChannelsWithResponse request returning *GetSlackIntegrationChannelsResp
+func (c *ClientWithResponses) GetSlackIntegrationChannelsWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelsResp, error) {
 	rsp, err := c.GetSlackIntegrationChannels(ctx, accountName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSlackIntegrationChannelsResponse(rsp)
+	return ParseGetSlackIntegrationChannelsResp(rsp)
 }
 
-// CreateSlackIntegrationChannelWithBodyWithResponse request with arbitrary body returning *CreateSlackIntegrationChannelResponse
-func (c *ClientWithResponses) CreateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResponse, error) {
+// CreateSlackIntegrationChannelWithBodyWithResponse request with arbitrary body returning *CreateSlackIntegrationChannelResp
+func (c *ClientWithResponses) CreateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResp, error) {
 	rsp, err := c.CreateSlackIntegrationChannelWithBody(ctx, accountName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSlackIntegrationChannelResponse(rsp)
+	return ParseCreateSlackIntegrationChannelResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, body CreateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResponse, error) {
+func (c *ClientWithResponses) CreateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, body CreateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSlackIntegrationChannelResp, error) {
 	rsp, err := c.CreateSlackIntegrationChannel(ctx, accountName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSlackIntegrationChannelResponse(rsp)
+	return ParseCreateSlackIntegrationChannelResp(rsp)
 }
 
-// RemoveSlackIntegrationChannelWithResponse request returning *RemoveSlackIntegrationChannelResponse
-func (c *ClientWithResponses) RemoveSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*RemoveSlackIntegrationChannelResponse, error) {
+// RemoveSlackIntegrationChannelWithResponse request returning *RemoveSlackIntegrationChannelResp
+func (c *ClientWithResponses) RemoveSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*RemoveSlackIntegrationChannelResp, error) {
 	rsp, err := c.RemoveSlackIntegrationChannel(ctx, accountName, channelName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseRemoveSlackIntegrationChannelResponse(rsp)
+	return ParseRemoveSlackIntegrationChannelResp(rsp)
 }
 
-// GetSlackIntegrationChannelWithResponse request returning *GetSlackIntegrationChannelResponse
-func (c *ClientWithResponses) GetSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelResponse, error) {
+// GetSlackIntegrationChannelWithResponse request returning *GetSlackIntegrationChannelResp
+func (c *ClientWithResponses) GetSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, reqEditors ...RequestEditorFn) (*GetSlackIntegrationChannelResp, error) {
 	rsp, err := c.GetSlackIntegrationChannel(ctx, accountName, channelName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSlackIntegrationChannelResponse(rsp)
+	return ParseGetSlackIntegrationChannelResp(rsp)
 }
 
-// UpdateSlackIntegrationChannelWithBodyWithResponse request with arbitrary body returning *UpdateSlackIntegrationChannelResponse
-func (c *ClientWithResponses) UpdateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResponse, error) {
+// UpdateSlackIntegrationChannelWithBodyWithResponse request with arbitrary body returning *UpdateSlackIntegrationChannelResp
+func (c *ClientWithResponses) UpdateSlackIntegrationChannelWithBodyWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResp, error) {
 	rsp, err := c.UpdateSlackIntegrationChannelWithBody(ctx, accountName, channelName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateSlackIntegrationChannelResponse(rsp)
+	return ParseUpdateSlackIntegrationChannelResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, body UpdateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResponse, error) {
+func (c *ClientWithResponses) UpdateSlackIntegrationChannelWithResponse(ctx context.Context, accountName SlackAccountNamePathParameter, channelName SlackChannelNamePathParameter, body UpdateSlackIntegrationChannelJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSlackIntegrationChannelResp, error) {
 	rsp, err := c.UpdateSlackIntegrationChannel(ctx, accountName, channelName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateSlackIntegrationChannelResponse(rsp)
+	return ParseUpdateSlackIntegrationChannelResp(rsp)
 }
 
-// CreateWebhooksIntegrationCustomVariableWithBodyWithResponse request with arbitrary body returning *CreateWebhooksIntegrationCustomVariableResponse
-func (c *ClientWithResponses) CreateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResponse, error) {
+// CreateWebhooksIntegrationCustomVariableWithBodyWithResponse request with arbitrary body returning *CreateWebhooksIntegrationCustomVariableResp
+func (c *ClientWithResponses) CreateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResp, error) {
 	rsp, err := c.CreateWebhooksIntegrationCustomVariableWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateWebhooksIntegrationCustomVariableResponse(rsp)
+	return ParseCreateWebhooksIntegrationCustomVariableResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, body CreateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResponse, error) {
+func (c *ClientWithResponses) CreateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, body CreateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationCustomVariableResp, error) {
 	rsp, err := c.CreateWebhooksIntegrationCustomVariable(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateWebhooksIntegrationCustomVariableResponse(rsp)
+	return ParseCreateWebhooksIntegrationCustomVariableResp(rsp)
 }
 
-// DeleteWebhooksIntegrationCustomVariableWithResponse request returning *DeleteWebhooksIntegrationCustomVariableResponse
-func (c *ClientWithResponses) DeleteWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationCustomVariableResponse, error) {
+// DeleteWebhooksIntegrationCustomVariableWithResponse request returning *DeleteWebhooksIntegrationCustomVariableResp
+func (c *ClientWithResponses) DeleteWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationCustomVariableResp, error) {
 	rsp, err := c.DeleteWebhooksIntegrationCustomVariable(ctx, customVariableName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteWebhooksIntegrationCustomVariableResponse(rsp)
+	return ParseDeleteWebhooksIntegrationCustomVariableResp(rsp)
 }
 
-// GetWebhooksIntegrationCustomVariableWithResponse request returning *GetWebhooksIntegrationCustomVariableResponse
-func (c *ClientWithResponses) GetWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationCustomVariableResponse, error) {
+// GetWebhooksIntegrationCustomVariableWithResponse request returning *GetWebhooksIntegrationCustomVariableResp
+func (c *ClientWithResponses) GetWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationCustomVariableResp, error) {
 	rsp, err := c.GetWebhooksIntegrationCustomVariable(ctx, customVariableName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetWebhooksIntegrationCustomVariableResponse(rsp)
+	return ParseGetWebhooksIntegrationCustomVariableResp(rsp)
 }
 
-// UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse request with arbitrary body returning *UpdateWebhooksIntegrationCustomVariableResponse
-func (c *ClientWithResponses) UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, customVariableName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResponse, error) {
+// UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse request with arbitrary body returning *UpdateWebhooksIntegrationCustomVariableResp
+func (c *ClientWithResponses) UpdateWebhooksIntegrationCustomVariableWithBodyWithResponse(ctx context.Context, customVariableName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResp, error) {
 	rsp, err := c.UpdateWebhooksIntegrationCustomVariableWithBody(ctx, customVariableName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateWebhooksIntegrationCustomVariableResponse(rsp)
+	return ParseUpdateWebhooksIntegrationCustomVariableResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, body UpdateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResponse, error) {
+func (c *ClientWithResponses) UpdateWebhooksIntegrationCustomVariableWithResponse(ctx context.Context, customVariableName string, body UpdateWebhooksIntegrationCustomVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationCustomVariableResp, error) {
 	rsp, err := c.UpdateWebhooksIntegrationCustomVariable(ctx, customVariableName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateWebhooksIntegrationCustomVariableResponse(rsp)
+	return ParseUpdateWebhooksIntegrationCustomVariableResp(rsp)
 }
 
-// CreateWebhooksIntegrationWithBodyWithResponse request with arbitrary body returning *CreateWebhooksIntegrationResponse
-func (c *ClientWithResponses) CreateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResponse, error) {
+// CreateWebhooksIntegrationWithBodyWithResponse request with arbitrary body returning *CreateWebhooksIntegrationResp
+func (c *ClientWithResponses) CreateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResp, error) {
 	rsp, err := c.CreateWebhooksIntegrationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateWebhooksIntegrationResponse(rsp)
+	return ParseCreateWebhooksIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateWebhooksIntegrationWithResponse(ctx context.Context, body CreateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResponse, error) {
+func (c *ClientWithResponses) CreateWebhooksIntegrationWithResponse(ctx context.Context, body CreateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateWebhooksIntegrationResp, error) {
 	rsp, err := c.CreateWebhooksIntegration(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateWebhooksIntegrationResponse(rsp)
+	return ParseCreateWebhooksIntegrationResp(rsp)
 }
 
-// DeleteWebhooksIntegrationWithResponse request returning *DeleteWebhooksIntegrationResponse
-func (c *ClientWithResponses) DeleteWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationResponse, error) {
+// DeleteWebhooksIntegrationWithResponse request returning *DeleteWebhooksIntegrationResp
+func (c *ClientWithResponses) DeleteWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*DeleteWebhooksIntegrationResp, error) {
 	rsp, err := c.DeleteWebhooksIntegration(ctx, webhookName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteWebhooksIntegrationResponse(rsp)
+	return ParseDeleteWebhooksIntegrationResp(rsp)
 }
 
-// GetWebhooksIntegrationWithResponse request returning *GetWebhooksIntegrationResponse
-func (c *ClientWithResponses) GetWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationResponse, error) {
+// GetWebhooksIntegrationWithResponse request returning *GetWebhooksIntegrationResp
+func (c *ClientWithResponses) GetWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, reqEditors ...RequestEditorFn) (*GetWebhooksIntegrationResp, error) {
 	rsp, err := c.GetWebhooksIntegration(ctx, webhookName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetWebhooksIntegrationResponse(rsp)
+	return ParseGetWebhooksIntegrationResp(rsp)
 }
 
-// UpdateWebhooksIntegrationWithBodyWithResponse request with arbitrary body returning *UpdateWebhooksIntegrationResponse
-func (c *ClientWithResponses) UpdateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, webhookName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResponse, error) {
+// UpdateWebhooksIntegrationWithBodyWithResponse request with arbitrary body returning *UpdateWebhooksIntegrationResp
+func (c *ClientWithResponses) UpdateWebhooksIntegrationWithBodyWithResponse(ctx context.Context, webhookName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResp, error) {
 	rsp, err := c.UpdateWebhooksIntegrationWithBody(ctx, webhookName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateWebhooksIntegrationResponse(rsp)
+	return ParseUpdateWebhooksIntegrationResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, body UpdateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResponse, error) {
+func (c *ClientWithResponses) UpdateWebhooksIntegrationWithResponse(ctx context.Context, webhookName string, body UpdateWebhooksIntegrationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateWebhooksIntegrationResp, error) {
 	rsp, err := c.UpdateWebhooksIntegration(ctx, webhookName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateWebhooksIntegrationResponse(rsp)
+	return ParseUpdateWebhooksIntegrationResp(rsp)
 }
 
-// ListLogsWithBodyWithResponse request with arbitrary body returning *ListLogsResponse
-func (c *ClientWithResponses) ListLogsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ListLogsResponse, error) {
+// ListLogsWithBodyWithResponse request with arbitrary body returning *ListLogsResp
+func (c *ClientWithResponses) ListLogsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ListLogsResp, error) {
 	rsp, err := c.ListLogsWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListLogsResponse(rsp)
+	return ParseListLogsResp(rsp)
 }
 
-func (c *ClientWithResponses) ListLogsWithResponse(ctx context.Context, body ListLogsJSONRequestBody, reqEditors ...RequestEditorFn) (*ListLogsResponse, error) {
+func (c *ClientWithResponses) ListLogsWithResponse(ctx context.Context, body ListLogsJSONRequestBody, reqEditors ...RequestEditorFn) (*ListLogsResp, error) {
 	rsp, err := c.ListLogs(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListLogsResponse(rsp)
+	return ParseListLogsResp(rsp)
 }
 
-// GetLogsIndexOrderWithResponse request returning *GetLogsIndexOrderResponse
-func (c *ClientWithResponses) GetLogsIndexOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsIndexOrderResponse, error) {
+// GetLogsIndexOrderWithResponse request returning *GetLogsIndexOrderResp
+func (c *ClientWithResponses) GetLogsIndexOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsIndexOrderResp, error) {
 	rsp, err := c.GetLogsIndexOrder(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetLogsIndexOrderResponse(rsp)
+	return ParseGetLogsIndexOrderResp(rsp)
 }
 
-// UpdateLogsIndexOrderWithBodyWithResponse request with arbitrary body returning *UpdateLogsIndexOrderResponse
-func (c *ClientWithResponses) UpdateLogsIndexOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResponse, error) {
+// UpdateLogsIndexOrderWithBodyWithResponse request with arbitrary body returning *UpdateLogsIndexOrderResp
+func (c *ClientWithResponses) UpdateLogsIndexOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResp, error) {
 	rsp, err := c.UpdateLogsIndexOrderWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsIndexOrderResponse(rsp)
+	return ParseUpdateLogsIndexOrderResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateLogsIndexOrderWithResponse(ctx context.Context, body UpdateLogsIndexOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResponse, error) {
+func (c *ClientWithResponses) UpdateLogsIndexOrderWithResponse(ctx context.Context, body UpdateLogsIndexOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexOrderResp, error) {
 	rsp, err := c.UpdateLogsIndexOrder(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsIndexOrderResponse(rsp)
+	return ParseUpdateLogsIndexOrderResp(rsp)
 }
 
-// ListLogIndexesWithResponse request returning *ListLogIndexesResponse
-func (c *ClientWithResponses) ListLogIndexesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogIndexesResponse, error) {
+// ListLogIndexesWithResponse request returning *ListLogIndexesResp
+func (c *ClientWithResponses) ListLogIndexesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogIndexesResp, error) {
 	rsp, err := c.ListLogIndexes(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListLogIndexesResponse(rsp)
+	return ParseListLogIndexesResp(rsp)
 }
 
-// CreateLogsIndexWithBodyWithResponse request with arbitrary body returning *CreateLogsIndexResponse
-func (c *ClientWithResponses) CreateLogsIndexWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsIndexResponse, error) {
+// CreateLogsIndexWithBodyWithResponse request with arbitrary body returning *CreateLogsIndexResp
+func (c *ClientWithResponses) CreateLogsIndexWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsIndexResp, error) {
 	rsp, err := c.CreateLogsIndexWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateLogsIndexResponse(rsp)
+	return ParseCreateLogsIndexResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateLogsIndexWithResponse(ctx context.Context, body CreateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsIndexResponse, error) {
+func (c *ClientWithResponses) CreateLogsIndexWithResponse(ctx context.Context, body CreateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsIndexResp, error) {
 	rsp, err := c.CreateLogsIndex(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateLogsIndexResponse(rsp)
+	return ParseCreateLogsIndexResp(rsp)
 }
 
-// DeleteLogsIndexWithResponse request returning *DeleteLogsIndexResponse
-func (c *ClientWithResponses) DeleteLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*DeleteLogsIndexResponse, error) {
+// DeleteLogsIndexWithResponse request returning *DeleteLogsIndexResp
+func (c *ClientWithResponses) DeleteLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*DeleteLogsIndexResp, error) {
 	rsp, err := c.DeleteLogsIndex(ctx, name, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteLogsIndexResponse(rsp)
+	return ParseDeleteLogsIndexResp(rsp)
 }
 
-// GetLogsIndexWithResponse request returning *GetLogsIndexResponse
-func (c *ClientWithResponses) GetLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*GetLogsIndexResponse, error) {
+// GetLogsIndexWithResponse request returning *GetLogsIndexResp
+func (c *ClientWithResponses) GetLogsIndexWithResponse(ctx context.Context, name string, reqEditors ...RequestEditorFn) (*GetLogsIndexResp, error) {
 	rsp, err := c.GetLogsIndex(ctx, name, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetLogsIndexResponse(rsp)
+	return ParseGetLogsIndexResp(rsp)
 }
 
-// UpdateLogsIndexWithBodyWithResponse request with arbitrary body returning *UpdateLogsIndexResponse
-func (c *ClientWithResponses) UpdateLogsIndexWithBodyWithResponse(ctx context.Context, name string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResponse, error) {
+// UpdateLogsIndexWithBodyWithResponse request with arbitrary body returning *UpdateLogsIndexResp
+func (c *ClientWithResponses) UpdateLogsIndexWithBodyWithResponse(ctx context.Context, name string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResp, error) {
 	rsp, err := c.UpdateLogsIndexWithBody(ctx, name, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsIndexResponse(rsp)
+	return ParseUpdateLogsIndexResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateLogsIndexWithResponse(ctx context.Context, name string, body UpdateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResponse, error) {
+func (c *ClientWithResponses) UpdateLogsIndexWithResponse(ctx context.Context, name string, body UpdateLogsIndexJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsIndexResp, error) {
 	rsp, err := c.UpdateLogsIndex(ctx, name, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsIndexResponse(rsp)
+	return ParseUpdateLogsIndexResp(rsp)
 }
 
-// GetLogsPipelineOrderWithResponse request returning *GetLogsPipelineOrderResponse
-func (c *ClientWithResponses) GetLogsPipelineOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsPipelineOrderResponse, error) {
+// GetLogsPipelineOrderWithResponse request returning *GetLogsPipelineOrderResp
+func (c *ClientWithResponses) GetLogsPipelineOrderWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetLogsPipelineOrderResp, error) {
 	rsp, err := c.GetLogsPipelineOrder(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetLogsPipelineOrderResponse(rsp)
+	return ParseGetLogsPipelineOrderResp(rsp)
 }
 
-// UpdateLogsPipelineOrderWithBodyWithResponse request with arbitrary body returning *UpdateLogsPipelineOrderResponse
-func (c *ClientWithResponses) UpdateLogsPipelineOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResponse, error) {
+// UpdateLogsPipelineOrderWithBodyWithResponse request with arbitrary body returning *UpdateLogsPipelineOrderResp
+func (c *ClientWithResponses) UpdateLogsPipelineOrderWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResp, error) {
 	rsp, err := c.UpdateLogsPipelineOrderWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsPipelineOrderResponse(rsp)
+	return ParseUpdateLogsPipelineOrderResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateLogsPipelineOrderWithResponse(ctx context.Context, body UpdateLogsPipelineOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResponse, error) {
+func (c *ClientWithResponses) UpdateLogsPipelineOrderWithResponse(ctx context.Context, body UpdateLogsPipelineOrderJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineOrderResp, error) {
 	rsp, err := c.UpdateLogsPipelineOrder(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsPipelineOrderResponse(rsp)
+	return ParseUpdateLogsPipelineOrderResp(rsp)
 }
 
-// ListLogsPipelinesWithResponse request returning *ListLogsPipelinesResponse
-func (c *ClientWithResponses) ListLogsPipelinesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogsPipelinesResponse, error) {
+// ListLogsPipelinesWithResponse request returning *ListLogsPipelinesResp
+func (c *ClientWithResponses) ListLogsPipelinesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLogsPipelinesResp, error) {
 	rsp, err := c.ListLogsPipelines(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListLogsPipelinesResponse(rsp)
+	return ParseListLogsPipelinesResp(rsp)
 }
 
-// CreateLogsPipelineWithBodyWithResponse request with arbitrary body returning *CreateLogsPipelineResponse
-func (c *ClientWithResponses) CreateLogsPipelineWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResponse, error) {
+// CreateLogsPipelineWithBodyWithResponse request with arbitrary body returning *CreateLogsPipelineResp
+func (c *ClientWithResponses) CreateLogsPipelineWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResp, error) {
 	rsp, err := c.CreateLogsPipelineWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateLogsPipelineResponse(rsp)
+	return ParseCreateLogsPipelineResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateLogsPipelineWithResponse(ctx context.Context, body CreateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResponse, error) {
+func (c *ClientWithResponses) CreateLogsPipelineWithResponse(ctx context.Context, body CreateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateLogsPipelineResp, error) {
 	rsp, err := c.CreateLogsPipeline(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateLogsPipelineResponse(rsp)
+	return ParseCreateLogsPipelineResp(rsp)
 }
 
-// DeleteLogsPipelineWithResponse request returning *DeleteLogsPipelineResponse
-func (c *ClientWithResponses) DeleteLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*DeleteLogsPipelineResponse, error) {
+// DeleteLogsPipelineWithResponse request returning *DeleteLogsPipelineResp
+func (c *ClientWithResponses) DeleteLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*DeleteLogsPipelineResp, error) {
 	rsp, err := c.DeleteLogsPipeline(ctx, pipelineId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteLogsPipelineResponse(rsp)
+	return ParseDeleteLogsPipelineResp(rsp)
 }
 
-// GetLogsPipelineWithResponse request returning *GetLogsPipelineResponse
-func (c *ClientWithResponses) GetLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*GetLogsPipelineResponse, error) {
+// GetLogsPipelineWithResponse request returning *GetLogsPipelineResp
+func (c *ClientWithResponses) GetLogsPipelineWithResponse(ctx context.Context, pipelineId string, reqEditors ...RequestEditorFn) (*GetLogsPipelineResp, error) {
 	rsp, err := c.GetLogsPipeline(ctx, pipelineId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetLogsPipelineResponse(rsp)
+	return ParseGetLogsPipelineResp(rsp)
 }
 
-// UpdateLogsPipelineWithBodyWithResponse request with arbitrary body returning *UpdateLogsPipelineResponse
-func (c *ClientWithResponses) UpdateLogsPipelineWithBodyWithResponse(ctx context.Context, pipelineId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResponse, error) {
+// UpdateLogsPipelineWithBodyWithResponse request with arbitrary body returning *UpdateLogsPipelineResp
+func (c *ClientWithResponses) UpdateLogsPipelineWithBodyWithResponse(ctx context.Context, pipelineId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResp, error) {
 	rsp, err := c.UpdateLogsPipelineWithBody(ctx, pipelineId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsPipelineResponse(rsp)
+	return ParseUpdateLogsPipelineResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateLogsPipelineWithResponse(ctx context.Context, pipelineId string, body UpdateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResponse, error) {
+func (c *ClientWithResponses) UpdateLogsPipelineWithResponse(ctx context.Context, pipelineId string, body UpdateLogsPipelineJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateLogsPipelineResp, error) {
 	rsp, err := c.UpdateLogsPipeline(ctx, pipelineId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateLogsPipelineResponse(rsp)
+	return ParseUpdateLogsPipelineResp(rsp)
 }
 
-// ListActiveMetricsWithResponse request returning *ListActiveMetricsResponse
-func (c *ClientWithResponses) ListActiveMetricsWithResponse(ctx context.Context, params *ListActiveMetricsParams, reqEditors ...RequestEditorFn) (*ListActiveMetricsResponse, error) {
+// ListActiveMetricsWithResponse request returning *ListActiveMetricsResp
+func (c *ClientWithResponses) ListActiveMetricsWithResponse(ctx context.Context, params *ListActiveMetricsParams, reqEditors ...RequestEditorFn) (*ListActiveMetricsResp, error) {
 	rsp, err := c.ListActiveMetrics(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListActiveMetricsResponse(rsp)
+	return ParseListActiveMetricsResp(rsp)
 }
 
-// GetMetricMetadataWithResponse request returning *GetMetricMetadataResponse
-func (c *ClientWithResponses) GetMetricMetadataWithResponse(ctx context.Context, metricName string, reqEditors ...RequestEditorFn) (*GetMetricMetadataResponse, error) {
+// GetMetricMetadataWithResponse request returning *GetMetricMetadataResp
+func (c *ClientWithResponses) GetMetricMetadataWithResponse(ctx context.Context, metricName string, reqEditors ...RequestEditorFn) (*GetMetricMetadataResp, error) {
 	rsp, err := c.GetMetricMetadata(ctx, metricName, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetMetricMetadataResponse(rsp)
+	return ParseGetMetricMetadataResp(rsp)
 }
 
-// UpdateMetricMetadataWithBodyWithResponse request with arbitrary body returning *UpdateMetricMetadataResponse
-func (c *ClientWithResponses) UpdateMetricMetadataWithBodyWithResponse(ctx context.Context, metricName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResponse, error) {
+// UpdateMetricMetadataWithBodyWithResponse request with arbitrary body returning *UpdateMetricMetadataResp
+func (c *ClientWithResponses) UpdateMetricMetadataWithBodyWithResponse(ctx context.Context, metricName string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResp, error) {
 	rsp, err := c.UpdateMetricMetadataWithBody(ctx, metricName, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateMetricMetadataResponse(rsp)
+	return ParseUpdateMetricMetadataResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateMetricMetadataWithResponse(ctx context.Context, metricName string, body UpdateMetricMetadataJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResponse, error) {
+func (c *ClientWithResponses) UpdateMetricMetadataWithResponse(ctx context.Context, metricName string, body UpdateMetricMetadataJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMetricMetadataResp, error) {
 	rsp, err := c.UpdateMetricMetadata(ctx, metricName, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateMetricMetadataResponse(rsp)
+	return ParseUpdateMetricMetadataResp(rsp)
 }
 
-// ListMonitorsWithResponse request returning *ListMonitorsResponse
-func (c *ClientWithResponses) ListMonitorsWithResponse(ctx context.Context, params *ListMonitorsParams, reqEditors ...RequestEditorFn) (*ListMonitorsResponse, error) {
+// ListMonitorsWithResponse request returning *ListMonitorsResp
+func (c *ClientWithResponses) ListMonitorsWithResponse(ctx context.Context, params *ListMonitorsParams, reqEditors ...RequestEditorFn) (*ListMonitorsResp, error) {
 	rsp, err := c.ListMonitors(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListMonitorsResponse(rsp)
+	return ParseListMonitorsResp(rsp)
 }
 
-// CreateMonitorWithBodyWithResponse request with arbitrary body returning *CreateMonitorResponse
-func (c *ClientWithResponses) CreateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateMonitorResponse, error) {
+// CreateMonitorWithBodyWithResponse request with arbitrary body returning *CreateMonitorResp
+func (c *ClientWithResponses) CreateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateMonitorResp, error) {
 	rsp, err := c.CreateMonitorWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateMonitorResponse(rsp)
+	return ParseCreateMonitorResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateMonitorWithResponse(ctx context.Context, body CreateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateMonitorResponse, error) {
+func (c *ClientWithResponses) CreateMonitorWithResponse(ctx context.Context, body CreateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateMonitorResp, error) {
 	rsp, err := c.CreateMonitor(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateMonitorResponse(rsp)
+	return ParseCreateMonitorResp(rsp)
 }
 
-// CheckCanDeleteMonitorWithResponse request returning *CheckCanDeleteMonitorResponse
-func (c *ClientWithResponses) CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorHTTPResponse, error) {
+// CheckCanDeleteMonitorWithResponse request returning *CheckCanDeleteMonitorResp
+func (c *ClientWithResponses) CheckCanDeleteMonitorWithResponse(ctx context.Context, params *CheckCanDeleteMonitorParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteMonitorResp, error) {
 	rsp, err := c.CheckCanDeleteMonitor(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCheckCanDeleteMonitorResponse(rsp)
+	return ParseCheckCanDeleteMonitorResp(rsp)
 }
 
-// SearchMonitorGroupsWithResponse request returning *SearchMonitorGroupsResponse
-func (c *ClientWithResponses) SearchMonitorGroupsWithResponse(ctx context.Context, params *SearchMonitorGroupsParams, reqEditors ...RequestEditorFn) (*SearchMonitorGroupsResponse, error) {
+// SearchMonitorGroupsWithResponse request returning *SearchMonitorGroupsResp
+func (c *ClientWithResponses) SearchMonitorGroupsWithResponse(ctx context.Context, params *SearchMonitorGroupsParams, reqEditors ...RequestEditorFn) (*SearchMonitorGroupsResp, error) {
 	rsp, err := c.SearchMonitorGroups(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSearchMonitorGroupsResponse(rsp)
+	return ParseSearchMonitorGroupsResp(rsp)
 }
 
-// SearchMonitorsWithResponse request returning *SearchMonitorsResponse
-func (c *ClientWithResponses) SearchMonitorsWithResponse(ctx context.Context, params *SearchMonitorsParams, reqEditors ...RequestEditorFn) (*SearchMonitorsResponse, error) {
+// SearchMonitorsWithResponse request returning *SearchMonitorsResp
+func (c *ClientWithResponses) SearchMonitorsWithResponse(ctx context.Context, params *SearchMonitorsParams, reqEditors ...RequestEditorFn) (*SearchMonitorsResp, error) {
 	rsp, err := c.SearchMonitors(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSearchMonitorsResponse(rsp)
+	return ParseSearchMonitorsResp(rsp)
 }
 
-// ValidateMonitorWithBodyWithResponse request with arbitrary body returning *ValidateMonitorResponse
-func (c *ClientWithResponses) ValidateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateMonitorResponse, error) {
+// ValidateMonitorWithBodyWithResponse request with arbitrary body returning *ValidateMonitorResp
+func (c *ClientWithResponses) ValidateMonitorWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateMonitorResp, error) {
 	rsp, err := c.ValidateMonitorWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseValidateMonitorResponse(rsp)
+	return ParseValidateMonitorResp(rsp)
 }
 
-func (c *ClientWithResponses) ValidateMonitorWithResponse(ctx context.Context, body ValidateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateMonitorResponse, error) {
+func (c *ClientWithResponses) ValidateMonitorWithResponse(ctx context.Context, body ValidateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateMonitorResp, error) {
 	rsp, err := c.ValidateMonitor(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseValidateMonitorResponse(rsp)
+	return ParseValidateMonitorResp(rsp)
 }
 
-// DeleteMonitorWithResponse request returning *DeleteMonitorResponse
-func (c *ClientWithResponses) DeleteMonitorWithResponse(ctx context.Context, monitorId int64, params *DeleteMonitorParams, reqEditors ...RequestEditorFn) (*DeleteMonitorResponse, error) {
+// DeleteMonitorWithResponse request returning *DeleteMonitorResp
+func (c *ClientWithResponses) DeleteMonitorWithResponse(ctx context.Context, monitorId int64, params *DeleteMonitorParams, reqEditors ...RequestEditorFn) (*DeleteMonitorResp, error) {
 	rsp, err := c.DeleteMonitor(ctx, monitorId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteMonitorResponse(rsp)
+	return ParseDeleteMonitorResp(rsp)
 }
 
-// GetMonitorWithResponse request returning *GetMonitorResponse
-func (c *ClientWithResponses) GetMonitorWithResponse(ctx context.Context, monitorId int64, params *GetMonitorParams, reqEditors ...RequestEditorFn) (*GetMonitorResponse, error) {
+// GetMonitorWithResponse request returning *GetMonitorResp
+func (c *ClientWithResponses) GetMonitorWithResponse(ctx context.Context, monitorId int64, params *GetMonitorParams, reqEditors ...RequestEditorFn) (*GetMonitorResp, error) {
 	rsp, err := c.GetMonitor(ctx, monitorId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetMonitorResponse(rsp)
+	return ParseGetMonitorResp(rsp)
 }
 
-// UpdateMonitorWithBodyWithResponse request with arbitrary body returning *UpdateMonitorResponse
-func (c *ClientWithResponses) UpdateMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMonitorResponse, error) {
+// UpdateMonitorWithBodyWithResponse request with arbitrary body returning *UpdateMonitorResp
+func (c *ClientWithResponses) UpdateMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMonitorResp, error) {
 	rsp, err := c.UpdateMonitorWithBody(ctx, monitorId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateMonitorResponse(rsp)
+	return ParseUpdateMonitorResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateMonitorWithResponse(ctx context.Context, monitorId int64, body UpdateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMonitorResponse, error) {
+func (c *ClientWithResponses) UpdateMonitorWithResponse(ctx context.Context, monitorId int64, body UpdateMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMonitorResp, error) {
 	rsp, err := c.UpdateMonitor(ctx, monitorId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateMonitorResponse(rsp)
+	return ParseUpdateMonitorResp(rsp)
 }
 
-// ListMonitorDowntimesWithResponse request returning *ListMonitorDowntimesResponse
-func (c *ClientWithResponses) ListMonitorDowntimesWithResponse(ctx context.Context, monitorId int64, reqEditors ...RequestEditorFn) (*ListMonitorDowntimesResponse, error) {
+// ListMonitorDowntimesWithResponse request returning *ListMonitorDowntimesResp
+func (c *ClientWithResponses) ListMonitorDowntimesWithResponse(ctx context.Context, monitorId int64, reqEditors ...RequestEditorFn) (*ListMonitorDowntimesResp, error) {
 	rsp, err := c.ListMonitorDowntimes(ctx, monitorId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListMonitorDowntimesResponse(rsp)
+	return ParseListMonitorDowntimesResp(rsp)
 }
 
-// ValidateExistingMonitorWithBodyWithResponse request with arbitrary body returning *ValidateExistingMonitorResponse
-func (c *ClientWithResponses) ValidateExistingMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResponse, error) {
+// ValidateExistingMonitorWithBodyWithResponse request with arbitrary body returning *ValidateExistingMonitorResp
+func (c *ClientWithResponses) ValidateExistingMonitorWithBodyWithResponse(ctx context.Context, monitorId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResp, error) {
 	rsp, err := c.ValidateExistingMonitorWithBody(ctx, monitorId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseValidateExistingMonitorResponse(rsp)
+	return ParseValidateExistingMonitorResp(rsp)
 }
 
-func (c *ClientWithResponses) ValidateExistingMonitorWithResponse(ctx context.Context, monitorId int64, body ValidateExistingMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResponse, error) {
+func (c *ClientWithResponses) ValidateExistingMonitorWithResponse(ctx context.Context, monitorId int64, body ValidateExistingMonitorJSONRequestBody, reqEditors ...RequestEditorFn) (*ValidateExistingMonitorResp, error) {
 	rsp, err := c.ValidateExistingMonitor(ctx, monitorId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseValidateExistingMonitorResponse(rsp)
+	return ParseValidateExistingMonitorResp(rsp)
 }
 
-// GetMonthlyCustomReportsWithResponse request returning *GetMonthlyCustomReportsResponse
-func (c *ClientWithResponses) GetMonthlyCustomReportsWithResponse(ctx context.Context, params *GetMonthlyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetMonthlyCustomReportsResponse, error) {
+// GetMonthlyCustomReportsWithResponse request returning *GetMonthlyCustomReportsResp
+func (c *ClientWithResponses) GetMonthlyCustomReportsWithResponse(ctx context.Context, params *GetMonthlyCustomReportsParams, reqEditors ...RequestEditorFn) (*GetMonthlyCustomReportsResp, error) {
 	rsp, err := c.GetMonthlyCustomReports(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetMonthlyCustomReportsResponse(rsp)
+	return ParseGetMonthlyCustomReportsResp(rsp)
 }
 
-// GetSpecifiedMonthlyCustomReportsWithResponse request returning *GetSpecifiedMonthlyCustomReportsResponse
-func (c *ClientWithResponses) GetSpecifiedMonthlyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedMonthlyCustomReportsResponse, error) {
+// GetSpecifiedMonthlyCustomReportsWithResponse request returning *GetSpecifiedMonthlyCustomReportsResp
+func (c *ClientWithResponses) GetSpecifiedMonthlyCustomReportsWithResponse(ctx context.Context, reportId string, reqEditors ...RequestEditorFn) (*GetSpecifiedMonthlyCustomReportsResp, error) {
 	rsp, err := c.GetSpecifiedMonthlyCustomReports(ctx, reportId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSpecifiedMonthlyCustomReportsResponse(rsp)
+	return ParseGetSpecifiedMonthlyCustomReportsResp(rsp)
 }
 
-// ListNotebooksWithResponse request returning *ListNotebooksResponse
-func (c *ClientWithResponses) ListNotebooksWithResponse(ctx context.Context, params *ListNotebooksParams, reqEditors ...RequestEditorFn) (*ListNotebooksResponse, error) {
+// ListNotebooksWithResponse request returning *ListNotebooksResp
+func (c *ClientWithResponses) ListNotebooksWithResponse(ctx context.Context, params *ListNotebooksParams, reqEditors ...RequestEditorFn) (*ListNotebooksResp, error) {
 	rsp, err := c.ListNotebooks(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListNotebooksResponse(rsp)
+	return ParseListNotebooksResp(rsp)
 }
 
-// CreateNotebookWithBodyWithResponse request with arbitrary body returning *CreateNotebookResponse
-func (c *ClientWithResponses) CreateNotebookWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNotebookResponse, error) {
+// CreateNotebookWithBodyWithResponse request with arbitrary body returning *CreateNotebookResp
+func (c *ClientWithResponses) CreateNotebookWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateNotebookResp, error) {
 	rsp, err := c.CreateNotebookWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateNotebookResponse(rsp)
+	return ParseCreateNotebookResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateNotebookWithResponse(ctx context.Context, body CreateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNotebookResponse, error) {
+func (c *ClientWithResponses) CreateNotebookWithResponse(ctx context.Context, body CreateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateNotebookResp, error) {
 	rsp, err := c.CreateNotebook(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateNotebookResponse(rsp)
+	return ParseCreateNotebookResp(rsp)
 }
 
-// DeleteNotebookWithResponse request returning *DeleteNotebookResponse
-func (c *ClientWithResponses) DeleteNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*DeleteNotebookResponse, error) {
+// DeleteNotebookWithResponse request returning *DeleteNotebookResp
+func (c *ClientWithResponses) DeleteNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*DeleteNotebookResp, error) {
 	rsp, err := c.DeleteNotebook(ctx, notebookId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteNotebookResponse(rsp)
+	return ParseDeleteNotebookResp(rsp)
 }
 
-// GetNotebookWithResponse request returning *GetNotebookResponse
-func (c *ClientWithResponses) GetNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*GetNotebookResponse, error) {
+// GetNotebookWithResponse request returning *GetNotebookResp
+func (c *ClientWithResponses) GetNotebookWithResponse(ctx context.Context, notebookId int64, reqEditors ...RequestEditorFn) (*GetNotebookResp, error) {
 	rsp, err := c.GetNotebook(ctx, notebookId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetNotebookResponse(rsp)
+	return ParseGetNotebookResp(rsp)
 }
 
-// UpdateNotebookWithBodyWithResponse request with arbitrary body returning *UpdateNotebookResponse
-func (c *ClientWithResponses) UpdateNotebookWithBodyWithResponse(ctx context.Context, notebookId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateNotebookResponse, error) {
+// UpdateNotebookWithBodyWithResponse request with arbitrary body returning *UpdateNotebookResp
+func (c *ClientWithResponses) UpdateNotebookWithBodyWithResponse(ctx context.Context, notebookId int64, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateNotebookResp, error) {
 	rsp, err := c.UpdateNotebookWithBody(ctx, notebookId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateNotebookResponse(rsp)
+	return ParseUpdateNotebookResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateNotebookWithResponse(ctx context.Context, notebookId int64, body UpdateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateNotebookResponse, error) {
+func (c *ClientWithResponses) UpdateNotebookWithResponse(ctx context.Context, notebookId int64, body UpdateNotebookJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateNotebookResp, error) {
 	rsp, err := c.UpdateNotebook(ctx, notebookId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateNotebookResponse(rsp)
+	return ParseUpdateNotebookResp(rsp)
 }
 
-// ListOrgsWithResponse request returning *ListOrgsResponse
-func (c *ClientWithResponses) ListOrgsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListOrgsResponse, error) {
+// ListOrgsWithResponse request returning *ListOrgsResp
+func (c *ClientWithResponses) ListOrgsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListOrgsResp, error) {
 	rsp, err := c.ListOrgs(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListOrgsResponse(rsp)
+	return ParseListOrgsResp(rsp)
 }
 
-// CreateChildOrgWithBodyWithResponse request with arbitrary body returning *CreateChildOrgResponse
-func (c *ClientWithResponses) CreateChildOrgWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateChildOrgResponse, error) {
+// CreateChildOrgWithBodyWithResponse request with arbitrary body returning *CreateChildOrgResp
+func (c *ClientWithResponses) CreateChildOrgWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateChildOrgResp, error) {
 	rsp, err := c.CreateChildOrgWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateChildOrgResponse(rsp)
+	return ParseCreateChildOrgResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateChildOrgWithResponse(ctx context.Context, body CreateChildOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateChildOrgResponse, error) {
+func (c *ClientWithResponses) CreateChildOrgWithResponse(ctx context.Context, body CreateChildOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateChildOrgResp, error) {
 	rsp, err := c.CreateChildOrg(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateChildOrgResponse(rsp)
+	return ParseCreateChildOrgResp(rsp)
 }
 
-// GetOrgWithResponse request returning *GetOrgResponse
-func (c *ClientWithResponses) GetOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetOrgResponse, error) {
+// GetOrgWithResponse request returning *GetOrgResp
+func (c *ClientWithResponses) GetOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetOrgResp, error) {
 	rsp, err := c.GetOrg(ctx, publicId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetOrgResponse(rsp)
+	return ParseGetOrgResp(rsp)
 }
 
-// UpdateOrgWithBodyWithResponse request with arbitrary body returning *UpdateOrgResponse
-func (c *ClientWithResponses) UpdateOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateOrgResponse, error) {
+// UpdateOrgWithBodyWithResponse request with arbitrary body returning *UpdateOrgResp
+func (c *ClientWithResponses) UpdateOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateOrgResp, error) {
 	rsp, err := c.UpdateOrgWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateOrgResponse(rsp)
+	return ParseUpdateOrgResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateOrgWithResponse(ctx context.Context, publicId string, body UpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateOrgResponse, error) {
+func (c *ClientWithResponses) UpdateOrgWithResponse(ctx context.Context, publicId string, body UpdateOrgJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateOrgResp, error) {
 	rsp, err := c.UpdateOrg(ctx, publicId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateOrgResponse(rsp)
+	return ParseUpdateOrgResp(rsp)
 }
 
-// DowngradeOrgWithResponse request returning *DowngradeOrgResponse
-func (c *ClientWithResponses) DowngradeOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*DowngradeOrgResponse, error) {
+// DowngradeOrgWithResponse request returning *DowngradeOrgResp
+func (c *ClientWithResponses) DowngradeOrgWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*DowngradeOrgResp, error) {
 	rsp, err := c.DowngradeOrg(ctx, publicId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDowngradeOrgResponse(rsp)
+	return ParseDowngradeOrgResp(rsp)
 }
 
-// UploadIdPForOrgWithBodyWithResponse request with arbitrary body returning *UploadIdPForOrgResponse
-func (c *ClientWithResponses) UploadIdPForOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UploadIdPForOrgResponse, error) {
+// UploadIdPForOrgWithBodyWithResponse request with arbitrary body returning *UploadIdPForOrgResp
+func (c *ClientWithResponses) UploadIdPForOrgWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UploadIdPForOrgResp, error) {
 	rsp, err := c.UploadIdPForOrgWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUploadIdPForOrgResponse(rsp)
+	return ParseUploadIdPForOrgResp(rsp)
 }
 
-// QueryMetricsWithResponse request returning *QueryMetricsResponse
-func (c *ClientWithResponses) QueryMetricsWithResponse(ctx context.Context, params *QueryMetricsParams, reqEditors ...RequestEditorFn) (*QueryMetricsResponse, error) {
+// QueryMetricsWithResponse request returning *QueryMetricsResp
+func (c *ClientWithResponses) QueryMetricsWithResponse(ctx context.Context, params *QueryMetricsParams, reqEditors ...RequestEditorFn) (*QueryMetricsResp, error) {
 	rsp, err := c.QueryMetrics(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseQueryMetricsResponse(rsp)
+	return ParseQueryMetricsResp(rsp)
 }
 
-// ListMetricsWithResponse request returning *ListMetricsResponse
-func (c *ClientWithResponses) ListMetricsWithResponse(ctx context.Context, params *ListMetricsParams, reqEditors ...RequestEditorFn) (*ListMetricsResponse, error) {
+// ListMetricsWithResponse request returning *ListMetricsResp
+func (c *ClientWithResponses) ListMetricsWithResponse(ctx context.Context, params *ListMetricsParams, reqEditors ...RequestEditorFn) (*ListMetricsResp, error) {
 	rsp, err := c.ListMetrics(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListMetricsResponse(rsp)
+	return ParseListMetricsResp(rsp)
 }
 
-// AddSecurityMonitoringSignalToIncidentWithBodyWithResponse request with arbitrary body returning *AddSecurityMonitoringSignalToIncidentResponse
-func (c *ClientWithResponses) AddSecurityMonitoringSignalToIncidentWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResponse, error) {
+// AddSecurityMonitoringSignalToIncidentWithBodyWithResponse request with arbitrary body returning *AddSecurityMonitoringSignalToIncidentResp
+func (c *ClientWithResponses) AddSecurityMonitoringSignalToIncidentWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResp, error) {
 	rsp, err := c.AddSecurityMonitoringSignalToIncidentWithBody(ctx, signalId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseAddSecurityMonitoringSignalToIncidentResponse(rsp)
+	return ParseAddSecurityMonitoringSignalToIncidentResp(rsp)
 }
 
-func (c *ClientWithResponses) AddSecurityMonitoringSignalToIncidentWithResponse(ctx context.Context, signalId SignalID, body AddSecurityMonitoringSignalToIncidentJSONRequestBody, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResponse, error) {
+func (c *ClientWithResponses) AddSecurityMonitoringSignalToIncidentWithResponse(ctx context.Context, signalId SignalID, body AddSecurityMonitoringSignalToIncidentJSONRequestBody, reqEditors ...RequestEditorFn) (*AddSecurityMonitoringSignalToIncidentResp, error) {
 	rsp, err := c.AddSecurityMonitoringSignalToIncident(ctx, signalId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseAddSecurityMonitoringSignalToIncidentResponse(rsp)
+	return ParseAddSecurityMonitoringSignalToIncidentResp(rsp)
 }
 
-// EditSecurityMonitoringSignalAssigneeWithBodyWithResponse request with arbitrary body returning *EditSecurityMonitoringSignalAssigneeResponse
-func (c *ClientWithResponses) EditSecurityMonitoringSignalAssigneeWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResponse, error) {
+// EditSecurityMonitoringSignalAssigneeWithBodyWithResponse request with arbitrary body returning *EditSecurityMonitoringSignalAssigneeResp
+func (c *ClientWithResponses) EditSecurityMonitoringSignalAssigneeWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResp, error) {
 	rsp, err := c.EditSecurityMonitoringSignalAssigneeWithBody(ctx, signalId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEditSecurityMonitoringSignalAssigneeResponse(rsp)
+	return ParseEditSecurityMonitoringSignalAssigneeResp(rsp)
 }
 
-func (c *ClientWithResponses) EditSecurityMonitoringSignalAssigneeWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalAssigneeJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResponse, error) {
+func (c *ClientWithResponses) EditSecurityMonitoringSignalAssigneeWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalAssigneeJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalAssigneeResp, error) {
 	rsp, err := c.EditSecurityMonitoringSignalAssignee(ctx, signalId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEditSecurityMonitoringSignalAssigneeResponse(rsp)
+	return ParseEditSecurityMonitoringSignalAssigneeResp(rsp)
 }
 
-// EditSecurityMonitoringSignalStateWithBodyWithResponse request with arbitrary body returning *EditSecurityMonitoringSignalStateResponse
-func (c *ClientWithResponses) EditSecurityMonitoringSignalStateWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResponse, error) {
+// EditSecurityMonitoringSignalStateWithBodyWithResponse request with arbitrary body returning *EditSecurityMonitoringSignalStateResp
+func (c *ClientWithResponses) EditSecurityMonitoringSignalStateWithBodyWithResponse(ctx context.Context, signalId SignalID, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResp, error) {
 	rsp, err := c.EditSecurityMonitoringSignalStateWithBody(ctx, signalId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEditSecurityMonitoringSignalStateResponse(rsp)
+	return ParseEditSecurityMonitoringSignalStateResp(rsp)
 }
 
-func (c *ClientWithResponses) EditSecurityMonitoringSignalStateWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalStateJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResponse, error) {
+func (c *ClientWithResponses) EditSecurityMonitoringSignalStateWithResponse(ctx context.Context, signalId SignalID, body EditSecurityMonitoringSignalStateJSONRequestBody, reqEditors ...RequestEditorFn) (*EditSecurityMonitoringSignalStateResp, error) {
 	rsp, err := c.EditSecurityMonitoringSignalState(ctx, signalId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEditSecurityMonitoringSignalStateResponse(rsp)
+	return ParseEditSecurityMonitoringSignalStateResp(rsp)
 }
 
-// SubmitMetricsWithBodyWithResponse request with arbitrary body returning *SubmitMetricsResponse
-func (c *ClientWithResponses) SubmitMetricsWithBodyWithResponse(ctx context.Context, params *SubmitMetricsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitMetricsResponse, error) {
+// SubmitMetricsWithBodyWithResponse request with arbitrary body returning *SubmitMetricsResp
+func (c *ClientWithResponses) SubmitMetricsWithBodyWithResponse(ctx context.Context, params *SubmitMetricsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitMetricsResp, error) {
 	rsp, err := c.SubmitMetricsWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitMetricsResponse(rsp)
+	return ParseSubmitMetricsResp(rsp)
 }
 
-// ListSLOsWithResponse request returning *ListSLOsResponse
-func (c *ClientWithResponses) ListSLOsWithResponse(ctx context.Context, params *ListSLOsParams, reqEditors ...RequestEditorFn) (*ListSLOsResponse, error) {
+// ListSLOsWithResponse request returning *ListSLOsResp
+func (c *ClientWithResponses) ListSLOsWithResponse(ctx context.Context, params *ListSLOsParams, reqEditors ...RequestEditorFn) (*ListSLOsResp, error) {
 	rsp, err := c.ListSLOs(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListSLOsResponse(rsp)
+	return ParseListSLOsResp(rsp)
 }
 
-// CreateSLOWithBodyWithResponse request with arbitrary body returning *CreateSLOResponse
-func (c *ClientWithResponses) CreateSLOWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOResponse, error) {
+// CreateSLOWithBodyWithResponse request with arbitrary body returning *CreateSLOResp
+func (c *ClientWithResponses) CreateSLOWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOResp, error) {
 	rsp, err := c.CreateSLOWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSLOResponse(rsp)
+	return ParseCreateSLOResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateSLOWithResponse(ctx context.Context, body CreateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOResponse, error) {
+func (c *ClientWithResponses) CreateSLOWithResponse(ctx context.Context, body CreateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOResp, error) {
 	rsp, err := c.CreateSLO(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSLOResponse(rsp)
+	return ParseCreateSLOResp(rsp)
 }
 
-// DeleteSLOTimeframeInBulkWithBodyWithResponse request with arbitrary body returning *DeleteSLOTimeframeInBulkResponse
-func (c *ClientWithResponses) DeleteSLOTimeframeInBulkWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResponse, error) {
+// DeleteSLOTimeframeInBulkWithBodyWithResponse request with arbitrary body returning *DeleteSLOTimeframeInBulkResp
+func (c *ClientWithResponses) DeleteSLOTimeframeInBulkWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResp, error) {
 	rsp, err := c.DeleteSLOTimeframeInBulkWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteSLOTimeframeInBulkResponse(rsp)
+	return ParseDeleteSLOTimeframeInBulkResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteSLOTimeframeInBulkWithResponse(ctx context.Context, body DeleteSLOTimeframeInBulkJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResponse, error) {
+func (c *ClientWithResponses) DeleteSLOTimeframeInBulkWithResponse(ctx context.Context, body DeleteSLOTimeframeInBulkJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteSLOTimeframeInBulkResp, error) {
 	rsp, err := c.DeleteSLOTimeframeInBulk(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteSLOTimeframeInBulkResponse(rsp)
+	return ParseDeleteSLOTimeframeInBulkResp(rsp)
 }
 
-// CheckCanDeleteSLOWithResponse request returning *CheckCanDeleteSLOResponse
-func (c *ClientWithResponses) CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOHTTPResponse, error) {
+// CheckCanDeleteSLOWithResponse request returning *CheckCanDeleteSLOResp
+func (c *ClientWithResponses) CheckCanDeleteSLOWithResponse(ctx context.Context, params *CheckCanDeleteSLOParams, reqEditors ...RequestEditorFn) (*CheckCanDeleteSLOResp, error) {
 	rsp, err := c.CheckCanDeleteSLO(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCheckCanDeleteSLOResponse(rsp)
+	return ParseCheckCanDeleteSLOResp(rsp)
 }
 
-// ListSLOCorrectionWithResponse request returning *ListSLOCorrectionResponse
-func (c *ClientWithResponses) ListSLOCorrectionWithResponse(ctx context.Context, params *ListSLOCorrectionParams, reqEditors ...RequestEditorFn) (*ListSLOCorrectionResponse, error) {
+// ListSLOCorrectionWithResponse request returning *ListSLOCorrectionResp
+func (c *ClientWithResponses) ListSLOCorrectionWithResponse(ctx context.Context, params *ListSLOCorrectionParams, reqEditors ...RequestEditorFn) (*ListSLOCorrectionResp, error) {
 	rsp, err := c.ListSLOCorrection(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListSLOCorrectionResponse(rsp)
+	return ParseListSLOCorrectionResp(rsp)
 }
 
-// CreateSLOCorrectionWithBodyWithResponse request with arbitrary body returning *CreateSLOCorrectionResponse
-func (c *ClientWithResponses) CreateSLOCorrectionWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResponse, error) {
+// CreateSLOCorrectionWithBodyWithResponse request with arbitrary body returning *CreateSLOCorrectionResp
+func (c *ClientWithResponses) CreateSLOCorrectionWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResp, error) {
 	rsp, err := c.CreateSLOCorrectionWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSLOCorrectionResponse(rsp)
+	return ParseCreateSLOCorrectionResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateSLOCorrectionWithResponse(ctx context.Context, body CreateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResponse, error) {
+func (c *ClientWithResponses) CreateSLOCorrectionWithResponse(ctx context.Context, body CreateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSLOCorrectionResp, error) {
 	rsp, err := c.CreateSLOCorrection(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSLOCorrectionResponse(rsp)
+	return ParseCreateSLOCorrectionResp(rsp)
 }
 
-// DeleteSLOCorrectionWithResponse request returning *DeleteSLOCorrectionResponse
-func (c *ClientWithResponses) DeleteSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*DeleteSLOCorrectionResponse, error) {
+// DeleteSLOCorrectionWithResponse request returning *DeleteSLOCorrectionResp
+func (c *ClientWithResponses) DeleteSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*DeleteSLOCorrectionResp, error) {
 	rsp, err := c.DeleteSLOCorrection(ctx, sloCorrectionId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteSLOCorrectionResponse(rsp)
+	return ParseDeleteSLOCorrectionResp(rsp)
 }
 
-// GetSLOCorrectionWithResponse request returning *GetSLOCorrectionResponse
-func (c *ClientWithResponses) GetSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionResponse, error) {
+// GetSLOCorrectionWithResponse request returning *GetSLOCorrectionResp
+func (c *ClientWithResponses) GetSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionResp, error) {
 	rsp, err := c.GetSLOCorrection(ctx, sloCorrectionId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSLOCorrectionResponse(rsp)
+	return ParseGetSLOCorrectionResp(rsp)
 }
 
-// UpdateSLOCorrectionWithBodyWithResponse request with arbitrary body returning *UpdateSLOCorrectionResponse
-func (c *ClientWithResponses) UpdateSLOCorrectionWithBodyWithResponse(ctx context.Context, sloCorrectionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResponse, error) {
+// UpdateSLOCorrectionWithBodyWithResponse request with arbitrary body returning *UpdateSLOCorrectionResp
+func (c *ClientWithResponses) UpdateSLOCorrectionWithBodyWithResponse(ctx context.Context, sloCorrectionId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResp, error) {
 	rsp, err := c.UpdateSLOCorrectionWithBody(ctx, sloCorrectionId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateSLOCorrectionResponse(rsp)
+	return ParseUpdateSLOCorrectionResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, body UpdateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResponse, error) {
+func (c *ClientWithResponses) UpdateSLOCorrectionWithResponse(ctx context.Context, sloCorrectionId string, body UpdateSLOCorrectionJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOCorrectionResp, error) {
 	rsp, err := c.UpdateSLOCorrection(ctx, sloCorrectionId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateSLOCorrectionResponse(rsp)
+	return ParseUpdateSLOCorrectionResp(rsp)
 }
 
-// SearchSLOWithResponse request returning *SearchSLOResponse
-func (c *ClientWithResponses) SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOHTTPResponse, error) {
+// SearchSLOWithResponse request returning *SearchSLOResp
+func (c *ClientWithResponses) SearchSLOWithResponse(ctx context.Context, params *SearchSLOParams, reqEditors ...RequestEditorFn) (*SearchSLOResp, error) {
 	rsp, err := c.SearchSLO(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSearchSLOResponse(rsp)
+	return ParseSearchSLOResp(rsp)
 }
 
-// DeleteSLOWithResponse request returning *DeleteSLOResponse
-func (c *ClientWithResponses) DeleteSLOWithResponse(ctx context.Context, sloId string, params *DeleteSLOParams, reqEditors ...RequestEditorFn) (*DeleteSLOResponse, error) {
+// DeleteSLOWithResponse request returning *DeleteSLOResp
+func (c *ClientWithResponses) DeleteSLOWithResponse(ctx context.Context, sloId string, params *DeleteSLOParams, reqEditors ...RequestEditorFn) (*DeleteSLOResp, error) {
 	rsp, err := c.DeleteSLO(ctx, sloId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteSLOResponse(rsp)
+	return ParseDeleteSLOResp(rsp)
 }
 
-// GetSLOWithResponse request returning *GetSLOResponse
-func (c *ClientWithResponses) GetSLOWithResponse(ctx context.Context, sloId string, params *GetSLOParams, reqEditors ...RequestEditorFn) (*GetSLOResponse, error) {
+// GetSLOWithResponse request returning *GetSLOResp
+func (c *ClientWithResponses) GetSLOWithResponse(ctx context.Context, sloId string, params *GetSLOParams, reqEditors ...RequestEditorFn) (*GetSLOResp, error) {
 	rsp, err := c.GetSLO(ctx, sloId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSLOResponse(rsp)
+	return ParseGetSLOResp(rsp)
 }
 
-// UpdateSLOWithBodyWithResponse request with arbitrary body returning *UpdateSLOResponse
-func (c *ClientWithResponses) UpdateSLOWithBodyWithResponse(ctx context.Context, sloId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOResponse, error) {
+// UpdateSLOWithBodyWithResponse request with arbitrary body returning *UpdateSLOResp
+func (c *ClientWithResponses) UpdateSLOWithBodyWithResponse(ctx context.Context, sloId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateSLOResp, error) {
 	rsp, err := c.UpdateSLOWithBody(ctx, sloId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateSLOResponse(rsp)
+	return ParseUpdateSLOResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateSLOWithResponse(ctx context.Context, sloId string, body UpdateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOResponse, error) {
+func (c *ClientWithResponses) UpdateSLOWithResponse(ctx context.Context, sloId string, body UpdateSLOJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateSLOResp, error) {
 	rsp, err := c.UpdateSLO(ctx, sloId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateSLOResponse(rsp)
+	return ParseUpdateSLOResp(rsp)
 }
 
-// GetSLOCorrectionsWithResponse request returning *GetSLOCorrectionsResponse
-func (c *ClientWithResponses) GetSLOCorrectionsWithResponse(ctx context.Context, sloId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionsResponse, error) {
+// GetSLOCorrectionsWithResponse request returning *GetSLOCorrectionsResp
+func (c *ClientWithResponses) GetSLOCorrectionsWithResponse(ctx context.Context, sloId string, reqEditors ...RequestEditorFn) (*GetSLOCorrectionsResp, error) {
 	rsp, err := c.GetSLOCorrections(ctx, sloId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSLOCorrectionsResponse(rsp)
+	return ParseGetSLOCorrectionsResp(rsp)
 }
 
-// GetSLOHistoryWithResponse request returning *GetSLOHistoryResponse
-func (c *ClientWithResponses) GetSLOHistoryWithResponse(ctx context.Context, sloId string, params *GetSLOHistoryParams, reqEditors ...RequestEditorFn) (*GetSLOHistoryResponse, error) {
+// GetSLOHistoryWithResponse request returning *GetSLOHistoryResp
+func (c *ClientWithResponses) GetSLOHistoryWithResponse(ctx context.Context, sloId string, params *GetSLOHistoryParams, reqEditors ...RequestEditorFn) (*GetSLOHistoryResp, error) {
 	rsp, err := c.GetSLOHistory(ctx, sloId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSLOHistoryResponse(rsp)
+	return ParseGetSLOHistoryResp(rsp)
 }
 
-// GetSyntheticsCIBatchWithResponse request returning *GetSyntheticsCIBatchResponse
-func (c *ClientWithResponses) GetSyntheticsCIBatchWithResponse(ctx context.Context, batchId string, reqEditors ...RequestEditorFn) (*GetSyntheticsCIBatchResponse, error) {
+// GetSyntheticsCIBatchWithResponse request returning *GetSyntheticsCIBatchResp
+func (c *ClientWithResponses) GetSyntheticsCIBatchWithResponse(ctx context.Context, batchId string, reqEditors ...RequestEditorFn) (*GetSyntheticsCIBatchResp, error) {
 	rsp, err := c.GetSyntheticsCIBatch(ctx, batchId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSyntheticsCIBatchResponse(rsp)
+	return ParseGetSyntheticsCIBatchResp(rsp)
 }
 
-// ListLocationsWithResponse request returning *ListLocationsResponse
-func (c *ClientWithResponses) ListLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLocationsResponse, error) {
+// ListLocationsWithResponse request returning *ListLocationsResp
+func (c *ClientWithResponses) ListLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListLocationsResp, error) {
 	rsp, err := c.ListLocations(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListLocationsResponse(rsp)
+	return ParseListLocationsResp(rsp)
 }
 
-// CreatePrivateLocationWithBodyWithResponse request with arbitrary body returning *CreatePrivateLocationResponse
-func (c *ClientWithResponses) CreatePrivateLocationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResponse, error) {
+// CreatePrivateLocationWithBodyWithResponse request with arbitrary body returning *CreatePrivateLocationResp
+func (c *ClientWithResponses) CreatePrivateLocationWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResp, error) {
 	rsp, err := c.CreatePrivateLocationWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreatePrivateLocationResponse(rsp)
+	return ParseCreatePrivateLocationResp(rsp)
 }
 
-func (c *ClientWithResponses) CreatePrivateLocationWithResponse(ctx context.Context, body CreatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResponse, error) {
+func (c *ClientWithResponses) CreatePrivateLocationWithResponse(ctx context.Context, body CreatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*CreatePrivateLocationResp, error) {
 	rsp, err := c.CreatePrivateLocation(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreatePrivateLocationResponse(rsp)
+	return ParseCreatePrivateLocationResp(rsp)
 }
 
-// DeletePrivateLocationWithResponse request returning *DeletePrivateLocationResponse
-func (c *ClientWithResponses) DeletePrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*DeletePrivateLocationResponse, error) {
+// DeletePrivateLocationWithResponse request returning *DeletePrivateLocationResp
+func (c *ClientWithResponses) DeletePrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*DeletePrivateLocationResp, error) {
 	rsp, err := c.DeletePrivateLocation(ctx, locationId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeletePrivateLocationResponse(rsp)
+	return ParseDeletePrivateLocationResp(rsp)
 }
 
-// GetPrivateLocationWithResponse request returning *GetPrivateLocationResponse
-func (c *ClientWithResponses) GetPrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*GetPrivateLocationResponse, error) {
+// GetPrivateLocationWithResponse request returning *GetPrivateLocationResp
+func (c *ClientWithResponses) GetPrivateLocationWithResponse(ctx context.Context, locationId string, reqEditors ...RequestEditorFn) (*GetPrivateLocationResp, error) {
 	rsp, err := c.GetPrivateLocation(ctx, locationId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetPrivateLocationResponse(rsp)
+	return ParseGetPrivateLocationResp(rsp)
 }
 
-// UpdatePrivateLocationWithBodyWithResponse request with arbitrary body returning *UpdatePrivateLocationResponse
-func (c *ClientWithResponses) UpdatePrivateLocationWithBodyWithResponse(ctx context.Context, locationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResponse, error) {
+// UpdatePrivateLocationWithBodyWithResponse request with arbitrary body returning *UpdatePrivateLocationResp
+func (c *ClientWithResponses) UpdatePrivateLocationWithBodyWithResponse(ctx context.Context, locationId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResp, error) {
 	rsp, err := c.UpdatePrivateLocationWithBody(ctx, locationId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdatePrivateLocationResponse(rsp)
+	return ParseUpdatePrivateLocationResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdatePrivateLocationWithResponse(ctx context.Context, locationId string, body UpdatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResponse, error) {
+func (c *ClientWithResponses) UpdatePrivateLocationWithResponse(ctx context.Context, locationId string, body UpdatePrivateLocationJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdatePrivateLocationResp, error) {
 	rsp, err := c.UpdatePrivateLocation(ctx, locationId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdatePrivateLocationResponse(rsp)
+	return ParseUpdatePrivateLocationResp(rsp)
 }
 
-// GetSyntheticsDefaultLocationsWithResponse request returning *GetSyntheticsDefaultLocationsResponse
-func (c *ClientWithResponses) GetSyntheticsDefaultLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetSyntheticsDefaultLocationsResponse, error) {
+// GetSyntheticsDefaultLocationsWithResponse request returning *GetSyntheticsDefaultLocationsResp
+func (c *ClientWithResponses) GetSyntheticsDefaultLocationsWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*GetSyntheticsDefaultLocationsResp, error) {
 	rsp, err := c.GetSyntheticsDefaultLocations(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetSyntheticsDefaultLocationsResponse(rsp)
+	return ParseGetSyntheticsDefaultLocationsResp(rsp)
 }
 
-// ListTestsWithResponse request returning *ListTestsResponse
-func (c *ClientWithResponses) ListTestsWithResponse(ctx context.Context, params *ListTestsParams, reqEditors ...RequestEditorFn) (*ListTestsResponse, error) {
+// ListTestsWithResponse request returning *ListTestsResp
+func (c *ClientWithResponses) ListTestsWithResponse(ctx context.Context, params *ListTestsParams, reqEditors ...RequestEditorFn) (*ListTestsResp, error) {
 	rsp, err := c.ListTests(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListTestsResponse(rsp)
+	return ParseListTestsResp(rsp)
 }
 
-// CreateSyntheticsAPITestWithBodyWithResponse request with arbitrary body returning *CreateSyntheticsAPITestResponse
-func (c *ClientWithResponses) CreateSyntheticsAPITestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResponse, error) {
+// CreateSyntheticsAPITestWithBodyWithResponse request with arbitrary body returning *CreateSyntheticsAPITestResp
+func (c *ClientWithResponses) CreateSyntheticsAPITestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResp, error) {
 	rsp, err := c.CreateSyntheticsAPITestWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSyntheticsAPITestResponse(rsp)
+	return ParseCreateSyntheticsAPITestResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateSyntheticsAPITestWithResponse(ctx context.Context, body CreateSyntheticsAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResponse, error) {
+func (c *ClientWithResponses) CreateSyntheticsAPITestWithResponse(ctx context.Context, body CreateSyntheticsAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsAPITestResp, error) {
 	rsp, err := c.CreateSyntheticsAPITest(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSyntheticsAPITestResponse(rsp)
+	return ParseCreateSyntheticsAPITestResp(rsp)
 }
 
-// GetAPITestWithResponse request returning *GetAPITestResponse
-func (c *ClientWithResponses) GetAPITestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetAPITestResponse, error) {
+// GetAPITestWithResponse request returning *GetAPITestResp
+func (c *ClientWithResponses) GetAPITestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetAPITestResp, error) {
 	rsp, err := c.GetAPITest(ctx, publicId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetAPITestResponse(rsp)
+	return ParseGetAPITestResp(rsp)
 }
 
-// UpdateAPITestWithBodyWithResponse request with arbitrary body returning *UpdateAPITestResponse
-func (c *ClientWithResponses) UpdateAPITestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPITestResponse, error) {
+// UpdateAPITestWithBodyWithResponse request with arbitrary body returning *UpdateAPITestResp
+func (c *ClientWithResponses) UpdateAPITestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateAPITestResp, error) {
 	rsp, err := c.UpdateAPITestWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAPITestResponse(rsp)
+	return ParseUpdateAPITestResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateAPITestWithResponse(ctx context.Context, publicId string, body UpdateAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPITestResponse, error) {
+func (c *ClientWithResponses) UpdateAPITestWithResponse(ctx context.Context, publicId string, body UpdateAPITestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateAPITestResp, error) {
 	rsp, err := c.UpdateAPITest(ctx, publicId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateAPITestResponse(rsp)
+	return ParseUpdateAPITestResp(rsp)
 }
 
-// CreateSyntheticsBrowserTestWithBodyWithResponse request with arbitrary body returning *CreateSyntheticsBrowserTestResponse
-func (c *ClientWithResponses) CreateSyntheticsBrowserTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResponse, error) {
+// CreateSyntheticsBrowserTestWithBodyWithResponse request with arbitrary body returning *CreateSyntheticsBrowserTestResp
+func (c *ClientWithResponses) CreateSyntheticsBrowserTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResp, error) {
 	rsp, err := c.CreateSyntheticsBrowserTestWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSyntheticsBrowserTestResponse(rsp)
+	return ParseCreateSyntheticsBrowserTestResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateSyntheticsBrowserTestWithResponse(ctx context.Context, body CreateSyntheticsBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResponse, error) {
+func (c *ClientWithResponses) CreateSyntheticsBrowserTestWithResponse(ctx context.Context, body CreateSyntheticsBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsBrowserTestResp, error) {
 	rsp, err := c.CreateSyntheticsBrowserTest(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSyntheticsBrowserTestResponse(rsp)
+	return ParseCreateSyntheticsBrowserTestResp(rsp)
 }
 
-// GetBrowserTestWithResponse request returning *GetBrowserTestResponse
-func (c *ClientWithResponses) GetBrowserTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResponse, error) {
+// GetBrowserTestWithResponse request returning *GetBrowserTestResp
+func (c *ClientWithResponses) GetBrowserTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResp, error) {
 	rsp, err := c.GetBrowserTest(ctx, publicId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetBrowserTestResponse(rsp)
+	return ParseGetBrowserTestResp(rsp)
 }
 
-// UpdateBrowserTestWithBodyWithResponse request with arbitrary body returning *UpdateBrowserTestResponse
-func (c *ClientWithResponses) UpdateBrowserTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResponse, error) {
+// UpdateBrowserTestWithBodyWithResponse request with arbitrary body returning *UpdateBrowserTestResp
+func (c *ClientWithResponses) UpdateBrowserTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResp, error) {
 	rsp, err := c.UpdateBrowserTestWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateBrowserTestResponse(rsp)
+	return ParseUpdateBrowserTestResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateBrowserTestWithResponse(ctx context.Context, publicId string, body UpdateBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResponse, error) {
+func (c *ClientWithResponses) UpdateBrowserTestWithResponse(ctx context.Context, publicId string, body UpdateBrowserTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateBrowserTestResp, error) {
 	rsp, err := c.UpdateBrowserTest(ctx, publicId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateBrowserTestResponse(rsp)
+	return ParseUpdateBrowserTestResp(rsp)
 }
 
-// GetBrowserTestLatestResultsWithResponse request returning *GetBrowserTestLatestResultsResponse
-func (c *ClientWithResponses) GetBrowserTestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetBrowserTestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetBrowserTestLatestResultsResponse, error) {
+// GetBrowserTestLatestResultsWithResponse request returning *GetBrowserTestLatestResultsResp
+func (c *ClientWithResponses) GetBrowserTestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetBrowserTestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetBrowserTestLatestResultsResp, error) {
 	rsp, err := c.GetBrowserTestLatestResults(ctx, publicId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetBrowserTestLatestResultsResponse(rsp)
+	return ParseGetBrowserTestLatestResultsResp(rsp)
 }
 
-// GetBrowserTestResultWithResponse request returning *GetBrowserTestResultResponse
-func (c *ClientWithResponses) GetBrowserTestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResultResponse, error) {
+// GetBrowserTestResultWithResponse request returning *GetBrowserTestResultResp
+func (c *ClientWithResponses) GetBrowserTestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetBrowserTestResultResp, error) {
 	rsp, err := c.GetBrowserTestResult(ctx, publicId, resultId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetBrowserTestResultResponse(rsp)
+	return ParseGetBrowserTestResultResp(rsp)
 }
 
-// DeleteTestsWithBodyWithResponse request with arbitrary body returning *DeleteTestsResponse
-func (c *ClientWithResponses) DeleteTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteTestsResponse, error) {
+// DeleteTestsWithBodyWithResponse request with arbitrary body returning *DeleteTestsResp
+func (c *ClientWithResponses) DeleteTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DeleteTestsResp, error) {
 	rsp, err := c.DeleteTestsWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteTestsResponse(rsp)
+	return ParseDeleteTestsResp(rsp)
 }
 
-func (c *ClientWithResponses) DeleteTestsWithResponse(ctx context.Context, body DeleteTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteTestsResponse, error) {
+func (c *ClientWithResponses) DeleteTestsWithResponse(ctx context.Context, body DeleteTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*DeleteTestsResp, error) {
 	rsp, err := c.DeleteTests(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteTestsResponse(rsp)
+	return ParseDeleteTestsResp(rsp)
 }
 
-// CreateSyntheticsMobileTestWithBodyWithResponse request with arbitrary body returning *CreateSyntheticsMobileTestResponse
-func (c *ClientWithResponses) CreateSyntheticsMobileTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResponse, error) {
+// CreateSyntheticsMobileTestWithBodyWithResponse request with arbitrary body returning *CreateSyntheticsMobileTestResp
+func (c *ClientWithResponses) CreateSyntheticsMobileTestWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResp, error) {
 	rsp, err := c.CreateSyntheticsMobileTestWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSyntheticsMobileTestResponse(rsp)
+	return ParseCreateSyntheticsMobileTestResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateSyntheticsMobileTestWithResponse(ctx context.Context, body CreateSyntheticsMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResponse, error) {
+func (c *ClientWithResponses) CreateSyntheticsMobileTestWithResponse(ctx context.Context, body CreateSyntheticsMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateSyntheticsMobileTestResp, error) {
 	rsp, err := c.CreateSyntheticsMobileTest(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateSyntheticsMobileTestResponse(rsp)
+	return ParseCreateSyntheticsMobileTestResp(rsp)
 }
 
-// GetMobileTestWithResponse request returning *GetMobileTestResponse
-func (c *ClientWithResponses) GetMobileTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetMobileTestResponse, error) {
+// GetMobileTestWithResponse request returning *GetMobileTestResp
+func (c *ClientWithResponses) GetMobileTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetMobileTestResp, error) {
 	rsp, err := c.GetMobileTest(ctx, publicId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetMobileTestResponse(rsp)
+	return ParseGetMobileTestResp(rsp)
 }
 
-// UpdateMobileTestWithBodyWithResponse request with arbitrary body returning *UpdateMobileTestResponse
-func (c *ClientWithResponses) UpdateMobileTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMobileTestResponse, error) {
+// UpdateMobileTestWithBodyWithResponse request with arbitrary body returning *UpdateMobileTestResp
+func (c *ClientWithResponses) UpdateMobileTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateMobileTestResp, error) {
 	rsp, err := c.UpdateMobileTestWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateMobileTestResponse(rsp)
+	return ParseUpdateMobileTestResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateMobileTestWithResponse(ctx context.Context, publicId string, body UpdateMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMobileTestResponse, error) {
+func (c *ClientWithResponses) UpdateMobileTestWithResponse(ctx context.Context, publicId string, body UpdateMobileTestJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateMobileTestResp, error) {
 	rsp, err := c.UpdateMobileTest(ctx, publicId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateMobileTestResponse(rsp)
+	return ParseUpdateMobileTestResp(rsp)
 }
 
-// SearchTestsWithResponse request returning *SearchTestsResponse
-func (c *ClientWithResponses) SearchTestsWithResponse(ctx context.Context, params *SearchTestsParams, reqEditors ...RequestEditorFn) (*SearchTestsResponse, error) {
+// SearchTestsWithResponse request returning *SearchTestsResp
+func (c *ClientWithResponses) SearchTestsWithResponse(ctx context.Context, params *SearchTestsParams, reqEditors ...RequestEditorFn) (*SearchTestsResp, error) {
 	rsp, err := c.SearchTests(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSearchTestsResponse(rsp)
+	return ParseSearchTestsResp(rsp)
 }
 
-// TriggerTestsWithBodyWithResponse request with arbitrary body returning *TriggerTestsResponse
-func (c *ClientWithResponses) TriggerTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerTestsResponse, error) {
+// TriggerTestsWithBodyWithResponse request with arbitrary body returning *TriggerTestsResp
+func (c *ClientWithResponses) TriggerTestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerTestsResp, error) {
 	rsp, err := c.TriggerTestsWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseTriggerTestsResponse(rsp)
+	return ParseTriggerTestsResp(rsp)
 }
 
-func (c *ClientWithResponses) TriggerTestsWithResponse(ctx context.Context, body TriggerTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerTestsResponse, error) {
+func (c *ClientWithResponses) TriggerTestsWithResponse(ctx context.Context, body TriggerTestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerTestsResp, error) {
 	rsp, err := c.TriggerTests(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseTriggerTestsResponse(rsp)
+	return ParseTriggerTestsResp(rsp)
 }
 
-// TriggerCITestsWithBodyWithResponse request with arbitrary body returning *TriggerCITestsResponse
-func (c *ClientWithResponses) TriggerCITestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerCITestsResponse, error) {
+// TriggerCITestsWithBodyWithResponse request with arbitrary body returning *TriggerCITestsResp
+func (c *ClientWithResponses) TriggerCITestsWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*TriggerCITestsResp, error) {
 	rsp, err := c.TriggerCITestsWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseTriggerCITestsResponse(rsp)
+	return ParseTriggerCITestsResp(rsp)
 }
 
-func (c *ClientWithResponses) TriggerCITestsWithResponse(ctx context.Context, body TriggerCITestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerCITestsResponse, error) {
+func (c *ClientWithResponses) TriggerCITestsWithResponse(ctx context.Context, body TriggerCITestsJSONRequestBody, reqEditors ...RequestEditorFn) (*TriggerCITestsResp, error) {
 	rsp, err := c.TriggerCITests(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseTriggerCITestsResponse(rsp)
+	return ParseTriggerCITestsResp(rsp)
 }
 
-// FetchUptimesWithBodyWithResponse request with arbitrary body returning *FetchUptimesResponse
-func (c *ClientWithResponses) FetchUptimesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FetchUptimesResponse, error) {
+// FetchUptimesWithBodyWithResponse request with arbitrary body returning *FetchUptimesResp
+func (c *ClientWithResponses) FetchUptimesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*FetchUptimesResp, error) {
 	rsp, err := c.FetchUptimesWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseFetchUptimesResponse(rsp)
+	return ParseFetchUptimesResp(rsp)
 }
 
-func (c *ClientWithResponses) FetchUptimesWithResponse(ctx context.Context, body FetchUptimesJSONRequestBody, reqEditors ...RequestEditorFn) (*FetchUptimesResponse, error) {
+func (c *ClientWithResponses) FetchUptimesWithResponse(ctx context.Context, body FetchUptimesJSONRequestBody, reqEditors ...RequestEditorFn) (*FetchUptimesResp, error) {
 	rsp, err := c.FetchUptimes(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseFetchUptimesResponse(rsp)
+	return ParseFetchUptimesResp(rsp)
 }
 
-// GetTestWithResponse request returning *GetTestResponse
-func (c *ClientWithResponses) GetTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetTestResponse, error) {
+// GetTestWithResponse request returning *GetTestResp
+func (c *ClientWithResponses) GetTestWithResponse(ctx context.Context, publicId string, reqEditors ...RequestEditorFn) (*GetTestResp, error) {
 	rsp, err := c.GetTest(ctx, publicId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetTestResponse(rsp)
+	return ParseGetTestResp(rsp)
 }
 
-// PatchTestWithBodyWithResponse request with arbitrary body returning *PatchTestResponse
-func (c *ClientWithResponses) PatchTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PatchTestResponse, error) {
+// PatchTestWithBodyWithResponse request with arbitrary body returning *PatchTestResp
+func (c *ClientWithResponses) PatchTestWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*PatchTestResp, error) {
 	rsp, err := c.PatchTestWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParsePatchTestResponse(rsp)
+	return ParsePatchTestResp(rsp)
 }
 
-func (c *ClientWithResponses) PatchTestWithResponse(ctx context.Context, publicId string, body PatchTestJSONRequestBody, reqEditors ...RequestEditorFn) (*PatchTestResponse, error) {
+func (c *ClientWithResponses) PatchTestWithResponse(ctx context.Context, publicId string, body PatchTestJSONRequestBody, reqEditors ...RequestEditorFn) (*PatchTestResp, error) {
 	rsp, err := c.PatchTest(ctx, publicId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParsePatchTestResponse(rsp)
+	return ParsePatchTestResp(rsp)
 }
 
-// GetAPITestLatestResultsWithResponse request returning *GetAPITestLatestResultsResponse
-func (c *ClientWithResponses) GetAPITestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetAPITestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetAPITestLatestResultsResponse, error) {
+// GetAPITestLatestResultsWithResponse request returning *GetAPITestLatestResultsResp
+func (c *ClientWithResponses) GetAPITestLatestResultsWithResponse(ctx context.Context, publicId string, params *GetAPITestLatestResultsParams, reqEditors ...RequestEditorFn) (*GetAPITestLatestResultsResp, error) {
 	rsp, err := c.GetAPITestLatestResults(ctx, publicId, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetAPITestLatestResultsResponse(rsp)
+	return ParseGetAPITestLatestResultsResp(rsp)
 }
 
-// GetAPITestResultWithResponse request returning *GetAPITestResultResponse
-func (c *ClientWithResponses) GetAPITestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetAPITestResultResponse, error) {
+// GetAPITestResultWithResponse request returning *GetAPITestResultResp
+func (c *ClientWithResponses) GetAPITestResultWithResponse(ctx context.Context, publicId string, resultId string, reqEditors ...RequestEditorFn) (*GetAPITestResultResp, error) {
 	rsp, err := c.GetAPITestResult(ctx, publicId, resultId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetAPITestResultResponse(rsp)
+	return ParseGetAPITestResultResp(rsp)
 }
 
-// UpdateTestPauseStatusWithBodyWithResponse request with arbitrary body returning *UpdateTestPauseStatusResponse
-func (c *ClientWithResponses) UpdateTestPauseStatusWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResponse, error) {
+// UpdateTestPauseStatusWithBodyWithResponse request with arbitrary body returning *UpdateTestPauseStatusResp
+func (c *ClientWithResponses) UpdateTestPauseStatusWithBodyWithResponse(ctx context.Context, publicId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResp, error) {
 	rsp, err := c.UpdateTestPauseStatusWithBody(ctx, publicId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateTestPauseStatusResponse(rsp)
+	return ParseUpdateTestPauseStatusResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateTestPauseStatusWithResponse(ctx context.Context, publicId string, body UpdateTestPauseStatusJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResponse, error) {
+func (c *ClientWithResponses) UpdateTestPauseStatusWithResponse(ctx context.Context, publicId string, body UpdateTestPauseStatusJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateTestPauseStatusResp, error) {
 	rsp, err := c.UpdateTestPauseStatus(ctx, publicId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateTestPauseStatusResponse(rsp)
+	return ParseUpdateTestPauseStatusResp(rsp)
 }
 
-// ListGlobalVariablesWithResponse request returning *ListGlobalVariablesResponse
-func (c *ClientWithResponses) ListGlobalVariablesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGlobalVariablesResponse, error) {
+// ListGlobalVariablesWithResponse request returning *ListGlobalVariablesResp
+func (c *ClientWithResponses) ListGlobalVariablesWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListGlobalVariablesResp, error) {
 	rsp, err := c.ListGlobalVariables(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListGlobalVariablesResponse(rsp)
+	return ParseListGlobalVariablesResp(rsp)
 }
 
-// CreateGlobalVariableWithBodyWithResponse request with arbitrary body returning *CreateGlobalVariableResponse
-func (c *ClientWithResponses) CreateGlobalVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResponse, error) {
+// CreateGlobalVariableWithBodyWithResponse request with arbitrary body returning *CreateGlobalVariableResp
+func (c *ClientWithResponses) CreateGlobalVariableWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResp, error) {
 	rsp, err := c.CreateGlobalVariableWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateGlobalVariableResponse(rsp)
+	return ParseCreateGlobalVariableResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateGlobalVariableWithResponse(ctx context.Context, body CreateGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResponse, error) {
+func (c *ClientWithResponses) CreateGlobalVariableWithResponse(ctx context.Context, body CreateGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateGlobalVariableResp, error) {
 	rsp, err := c.CreateGlobalVariable(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateGlobalVariableResponse(rsp)
+	return ParseCreateGlobalVariableResp(rsp)
 }
 
-// DeleteGlobalVariableWithResponse request returning *DeleteGlobalVariableResponse
-func (c *ClientWithResponses) DeleteGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*DeleteGlobalVariableResponse, error) {
+// DeleteGlobalVariableWithResponse request returning *DeleteGlobalVariableResp
+func (c *ClientWithResponses) DeleteGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*DeleteGlobalVariableResp, error) {
 	rsp, err := c.DeleteGlobalVariable(ctx, variableId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteGlobalVariableResponse(rsp)
+	return ParseDeleteGlobalVariableResp(rsp)
 }
 
-// GetGlobalVariableWithResponse request returning *GetGlobalVariableResponse
-func (c *ClientWithResponses) GetGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*GetGlobalVariableResponse, error) {
+// GetGlobalVariableWithResponse request returning *GetGlobalVariableResp
+func (c *ClientWithResponses) GetGlobalVariableWithResponse(ctx context.Context, variableId string, reqEditors ...RequestEditorFn) (*GetGlobalVariableResp, error) {
 	rsp, err := c.GetGlobalVariable(ctx, variableId, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetGlobalVariableResponse(rsp)
+	return ParseGetGlobalVariableResp(rsp)
 }
 
-// EditGlobalVariableWithBodyWithResponse request with arbitrary body returning *EditGlobalVariableResponse
-func (c *ClientWithResponses) EditGlobalVariableWithBodyWithResponse(ctx context.Context, variableId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditGlobalVariableResponse, error) {
+// EditGlobalVariableWithBodyWithResponse request with arbitrary body returning *EditGlobalVariableResp
+func (c *ClientWithResponses) EditGlobalVariableWithBodyWithResponse(ctx context.Context, variableId string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*EditGlobalVariableResp, error) {
 	rsp, err := c.EditGlobalVariableWithBody(ctx, variableId, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEditGlobalVariableResponse(rsp)
+	return ParseEditGlobalVariableResp(rsp)
 }
 
-func (c *ClientWithResponses) EditGlobalVariableWithResponse(ctx context.Context, variableId string, body EditGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*EditGlobalVariableResponse, error) {
+func (c *ClientWithResponses) EditGlobalVariableWithResponse(ctx context.Context, variableId string, body EditGlobalVariableJSONRequestBody, reqEditors ...RequestEditorFn) (*EditGlobalVariableResp, error) {
 	rsp, err := c.EditGlobalVariable(ctx, variableId, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseEditGlobalVariableResponse(rsp)
+	return ParseEditGlobalVariableResp(rsp)
 }
 
-// ListHostTagsWithResponse request returning *ListHostTagsResponse
-func (c *ClientWithResponses) ListHostTagsWithResponse(ctx context.Context, params *ListHostTagsParams, reqEditors ...RequestEditorFn) (*ListHostTagsResponse, error) {
+// ListHostTagsWithResponse request returning *ListHostTagsResp
+func (c *ClientWithResponses) ListHostTagsWithResponse(ctx context.Context, params *ListHostTagsParams, reqEditors ...RequestEditorFn) (*ListHostTagsResp, error) {
 	rsp, err := c.ListHostTags(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListHostTagsResponse(rsp)
+	return ParseListHostTagsResp(rsp)
 }
 
-// DeleteHostTagsWithResponse request returning *DeleteHostTagsResponse
-func (c *ClientWithResponses) DeleteHostTagsWithResponse(ctx context.Context, hostName string, params *DeleteHostTagsParams, reqEditors ...RequestEditorFn) (*DeleteHostTagsResponse, error) {
+// DeleteHostTagsWithResponse request returning *DeleteHostTagsResp
+func (c *ClientWithResponses) DeleteHostTagsWithResponse(ctx context.Context, hostName string, params *DeleteHostTagsParams, reqEditors ...RequestEditorFn) (*DeleteHostTagsResp, error) {
 	rsp, err := c.DeleteHostTags(ctx, hostName, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDeleteHostTagsResponse(rsp)
+	return ParseDeleteHostTagsResp(rsp)
 }
 
-// GetHostTagsWithResponse request returning *GetHostTagsResponse
-func (c *ClientWithResponses) GetHostTagsWithResponse(ctx context.Context, hostName string, params *GetHostTagsParams, reqEditors ...RequestEditorFn) (*GetHostTagsResponse, error) {
+// GetHostTagsWithResponse request returning *GetHostTagsResp
+func (c *ClientWithResponses) GetHostTagsWithResponse(ctx context.Context, hostName string, params *GetHostTagsParams, reqEditors ...RequestEditorFn) (*GetHostTagsResp, error) {
 	rsp, err := c.GetHostTags(ctx, hostName, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetHostTagsResponse(rsp)
+	return ParseGetHostTagsResp(rsp)
 }
 
-// CreateHostTagsWithBodyWithResponse request with arbitrary body returning *CreateHostTagsResponse
-func (c *ClientWithResponses) CreateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateHostTagsResponse, error) {
+// CreateHostTagsWithBodyWithResponse request with arbitrary body returning *CreateHostTagsResp
+func (c *ClientWithResponses) CreateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateHostTagsResp, error) {
 	rsp, err := c.CreateHostTagsWithBody(ctx, hostName, params, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateHostTagsResponse(rsp)
+	return ParseCreateHostTagsResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateHostTagsWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, body CreateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateHostTagsResponse, error) {
+func (c *ClientWithResponses) CreateHostTagsWithResponse(ctx context.Context, hostName string, params *CreateHostTagsParams, body CreateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateHostTagsResp, error) {
 	rsp, err := c.CreateHostTags(ctx, hostName, params, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateHostTagsResponse(rsp)
+	return ParseCreateHostTagsResp(rsp)
 }
 
-// UpdateHostTagsWithBodyWithResponse request with arbitrary body returning *UpdateHostTagsResponse
-func (c *ClientWithResponses) UpdateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateHostTagsResponse, error) {
+// UpdateHostTagsWithBodyWithResponse request with arbitrary body returning *UpdateHostTagsResp
+func (c *ClientWithResponses) UpdateHostTagsWithBodyWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateHostTagsResp, error) {
 	rsp, err := c.UpdateHostTagsWithBody(ctx, hostName, params, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateHostTagsResponse(rsp)
+	return ParseUpdateHostTagsResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateHostTagsWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, body UpdateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateHostTagsResponse, error) {
+func (c *ClientWithResponses) UpdateHostTagsWithResponse(ctx context.Context, hostName string, params *UpdateHostTagsParams, body UpdateHostTagsJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateHostTagsResp, error) {
 	rsp, err := c.UpdateHostTags(ctx, hostName, params, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateHostTagsResponse(rsp)
+	return ParseUpdateHostTagsResp(rsp)
 }
 
-// GetUsageAnalyzedLogsWithResponse request returning *GetUsageAnalyzedLogsResponse
-func (c *ClientWithResponses) GetUsageAnalyzedLogsWithResponse(ctx context.Context, params *GetUsageAnalyzedLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAnalyzedLogsResponse, error) {
+// GetUsageAnalyzedLogsWithResponse request returning *GetUsageAnalyzedLogsResp
+func (c *ClientWithResponses) GetUsageAnalyzedLogsWithResponse(ctx context.Context, params *GetUsageAnalyzedLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAnalyzedLogsResp, error) {
 	rsp, err := c.GetUsageAnalyzedLogs(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageAnalyzedLogsResponse(rsp)
+	return ParseGetUsageAnalyzedLogsResp(rsp)
 }
 
-// GetUsageAuditLogsWithResponse request returning *GetUsageAuditLogsResponse
-func (c *ClientWithResponses) GetUsageAuditLogsWithResponse(ctx context.Context, params *GetUsageAuditLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAuditLogsResponse, error) {
+// GetUsageAuditLogsWithResponse request returning *GetUsageAuditLogsResp
+func (c *ClientWithResponses) GetUsageAuditLogsWithResponse(ctx context.Context, params *GetUsageAuditLogsParams, reqEditors ...RequestEditorFn) (*GetUsageAuditLogsResp, error) {
 	rsp, err := c.GetUsageAuditLogs(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageAuditLogsResponse(rsp)
+	return ParseGetUsageAuditLogsResp(rsp)
 }
 
-// GetUsageLambdaWithResponse request returning *GetUsageLambdaResponse
-func (c *ClientWithResponses) GetUsageLambdaWithResponse(ctx context.Context, params *GetUsageLambdaParams, reqEditors ...RequestEditorFn) (*GetUsageLambdaResponse, error) {
+// GetUsageLambdaWithResponse request returning *GetUsageLambdaResp
+func (c *ClientWithResponses) GetUsageLambdaWithResponse(ctx context.Context, params *GetUsageLambdaParams, reqEditors ...RequestEditorFn) (*GetUsageLambdaResp, error) {
 	rsp, err := c.GetUsageLambda(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageLambdaResponse(rsp)
+	return ParseGetUsageLambdaResp(rsp)
 }
 
-// GetUsageBillableSummaryWithResponse request returning *GetUsageBillableSummaryResponse
-func (c *ClientWithResponses) GetUsageBillableSummaryWithResponse(ctx context.Context, params *GetUsageBillableSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageBillableSummaryResponse, error) {
+// GetUsageBillableSummaryWithResponse request returning *GetUsageBillableSummaryResp
+func (c *ClientWithResponses) GetUsageBillableSummaryWithResponse(ctx context.Context, params *GetUsageBillableSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageBillableSummaryResp, error) {
 	rsp, err := c.GetUsageBillableSummary(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageBillableSummaryResponse(rsp)
+	return ParseGetUsageBillableSummaryResp(rsp)
 }
 
-// GetUsageCIAppWithResponse request returning *GetUsageCIAppResponse
-func (c *ClientWithResponses) GetUsageCIAppWithResponse(ctx context.Context, params *GetUsageCIAppParams, reqEditors ...RequestEditorFn) (*GetUsageCIAppResponse, error) {
+// GetUsageCIAppWithResponse request returning *GetUsageCIAppResp
+func (c *ClientWithResponses) GetUsageCIAppWithResponse(ctx context.Context, params *GetUsageCIAppParams, reqEditors ...RequestEditorFn) (*GetUsageCIAppResp, error) {
 	rsp, err := c.GetUsageCIApp(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageCIAppResponse(rsp)
+	return ParseGetUsageCIAppResp(rsp)
 }
 
-// GetUsageCloudSecurityPostureManagementWithResponse request returning *GetUsageCloudSecurityPostureManagementResponse
-func (c *ClientWithResponses) GetUsageCloudSecurityPostureManagementWithResponse(ctx context.Context, params *GetUsageCloudSecurityPostureManagementParams, reqEditors ...RequestEditorFn) (*GetUsageCloudSecurityPostureManagementResponse, error) {
+// GetUsageCloudSecurityPostureManagementWithResponse request returning *GetUsageCloudSecurityPostureManagementResp
+func (c *ClientWithResponses) GetUsageCloudSecurityPostureManagementWithResponse(ctx context.Context, params *GetUsageCloudSecurityPostureManagementParams, reqEditors ...RequestEditorFn) (*GetUsageCloudSecurityPostureManagementResp, error) {
 	rsp, err := c.GetUsageCloudSecurityPostureManagement(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageCloudSecurityPostureManagementResponse(rsp)
+	return ParseGetUsageCloudSecurityPostureManagementResp(rsp)
 }
 
-// GetUsageCWSWithResponse request returning *GetUsageCWSResponse
-func (c *ClientWithResponses) GetUsageCWSWithResponse(ctx context.Context, params *GetUsageCWSParams, reqEditors ...RequestEditorFn) (*GetUsageCWSResponse, error) {
+// GetUsageCWSWithResponse request returning *GetUsageCWSResp
+func (c *ClientWithResponses) GetUsageCWSWithResponse(ctx context.Context, params *GetUsageCWSParams, reqEditors ...RequestEditorFn) (*GetUsageCWSResp, error) {
 	rsp, err := c.GetUsageCWS(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageCWSResponse(rsp)
+	return ParseGetUsageCWSResp(rsp)
 }
 
-// GetUsageDBMWithResponse request returning *GetUsageDBMResponse
-func (c *ClientWithResponses) GetUsageDBMWithResponse(ctx context.Context, params *GetUsageDBMParams, reqEditors ...RequestEditorFn) (*GetUsageDBMResponse, error) {
+// GetUsageDBMWithResponse request returning *GetUsageDBMResp
+func (c *ClientWithResponses) GetUsageDBMWithResponse(ctx context.Context, params *GetUsageDBMParams, reqEditors ...RequestEditorFn) (*GetUsageDBMResp, error) {
 	rsp, err := c.GetUsageDBM(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageDBMResponse(rsp)
+	return ParseGetUsageDBMResp(rsp)
 }
 
-// GetUsageFargateWithResponse request returning *GetUsageFargateResponse
-func (c *ClientWithResponses) GetUsageFargateWithResponse(ctx context.Context, params *GetUsageFargateParams, reqEditors ...RequestEditorFn) (*GetUsageFargateResponse, error) {
+// GetUsageFargateWithResponse request returning *GetUsageFargateResp
+func (c *ClientWithResponses) GetUsageFargateWithResponse(ctx context.Context, params *GetUsageFargateParams, reqEditors ...RequestEditorFn) (*GetUsageFargateResp, error) {
 	rsp, err := c.GetUsageFargate(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageFargateResponse(rsp)
+	return ParseGetUsageFargateResp(rsp)
 }
 
-// GetUsageHostsWithResponse request returning *GetUsageHostsResponse
-func (c *ClientWithResponses) GetUsageHostsWithResponse(ctx context.Context, params *GetUsageHostsParams, reqEditors ...RequestEditorFn) (*GetUsageHostsResponse, error) {
+// GetUsageHostsWithResponse request returning *GetUsageHostsResp
+func (c *ClientWithResponses) GetUsageHostsWithResponse(ctx context.Context, params *GetUsageHostsParams, reqEditors ...RequestEditorFn) (*GetUsageHostsResp, error) {
 	rsp, err := c.GetUsageHosts(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageHostsResponse(rsp)
+	return ParseGetUsageHostsResp(rsp)
 }
 
-// GetHourlyUsageAttributionWithResponse request returning *GetHourlyUsageAttributionResponse
-func (c *ClientWithResponses) GetHourlyUsageAttributionWithResponse(ctx context.Context, params *GetHourlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetHourlyUsageAttributionResponse, error) {
+// GetHourlyUsageAttributionWithResponse request returning *GetHourlyUsageAttributionResp
+func (c *ClientWithResponses) GetHourlyUsageAttributionWithResponse(ctx context.Context, params *GetHourlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetHourlyUsageAttributionResp, error) {
 	rsp, err := c.GetHourlyUsageAttribution(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetHourlyUsageAttributionResponse(rsp)
+	return ParseGetHourlyUsageAttributionResp(rsp)
 }
 
-// GetIncidentManagementWithResponse request returning *GetIncidentManagementResponse
-func (c *ClientWithResponses) GetIncidentManagementWithResponse(ctx context.Context, params *GetIncidentManagementParams, reqEditors ...RequestEditorFn) (*GetIncidentManagementResponse, error) {
+// GetIncidentManagementWithResponse request returning *GetIncidentManagementResp
+func (c *ClientWithResponses) GetIncidentManagementWithResponse(ctx context.Context, params *GetIncidentManagementParams, reqEditors ...RequestEditorFn) (*GetIncidentManagementResp, error) {
 	rsp, err := c.GetIncidentManagement(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetIncidentManagementResponse(rsp)
+	return ParseGetIncidentManagementResp(rsp)
 }
 
-// GetUsageIndexedSpansWithResponse request returning *GetUsageIndexedSpansResponse
-func (c *ClientWithResponses) GetUsageIndexedSpansWithResponse(ctx context.Context, params *GetUsageIndexedSpansParams, reqEditors ...RequestEditorFn) (*GetUsageIndexedSpansResponse, error) {
+// GetUsageIndexedSpansWithResponse request returning *GetUsageIndexedSpansResp
+func (c *ClientWithResponses) GetUsageIndexedSpansWithResponse(ctx context.Context, params *GetUsageIndexedSpansParams, reqEditors ...RequestEditorFn) (*GetUsageIndexedSpansResp, error) {
 	rsp, err := c.GetUsageIndexedSpans(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageIndexedSpansResponse(rsp)
+	return ParseGetUsageIndexedSpansResp(rsp)
 }
 
-// GetIngestedSpansWithResponse request returning *GetIngestedSpansResponse
-func (c *ClientWithResponses) GetIngestedSpansWithResponse(ctx context.Context, params *GetIngestedSpansParams, reqEditors ...RequestEditorFn) (*GetIngestedSpansResponse, error) {
+// GetIngestedSpansWithResponse request returning *GetIngestedSpansResp
+func (c *ClientWithResponses) GetIngestedSpansWithResponse(ctx context.Context, params *GetIngestedSpansParams, reqEditors ...RequestEditorFn) (*GetIngestedSpansResp, error) {
 	rsp, err := c.GetIngestedSpans(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetIngestedSpansResponse(rsp)
+	return ParseGetIngestedSpansResp(rsp)
 }
 
-// GetUsageInternetOfThingsWithResponse request returning *GetUsageInternetOfThingsResponse
-func (c *ClientWithResponses) GetUsageInternetOfThingsWithResponse(ctx context.Context, params *GetUsageInternetOfThingsParams, reqEditors ...RequestEditorFn) (*GetUsageInternetOfThingsResponse, error) {
+// GetUsageInternetOfThingsWithResponse request returning *GetUsageInternetOfThingsResp
+func (c *ClientWithResponses) GetUsageInternetOfThingsWithResponse(ctx context.Context, params *GetUsageInternetOfThingsParams, reqEditors ...RequestEditorFn) (*GetUsageInternetOfThingsResp, error) {
 	rsp, err := c.GetUsageInternetOfThings(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageInternetOfThingsResponse(rsp)
+	return ParseGetUsageInternetOfThingsResp(rsp)
 }
 
-// GetUsageLogsWithResponse request returning *GetUsageLogsResponse
-func (c *ClientWithResponses) GetUsageLogsWithResponse(ctx context.Context, params *GetUsageLogsParams, reqEditors ...RequestEditorFn) (*GetUsageLogsResponse, error) {
+// GetUsageLogsWithResponse request returning *GetUsageLogsResp
+func (c *ClientWithResponses) GetUsageLogsWithResponse(ctx context.Context, params *GetUsageLogsParams, reqEditors ...RequestEditorFn) (*GetUsageLogsResp, error) {
 	rsp, err := c.GetUsageLogs(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageLogsResponse(rsp)
+	return ParseGetUsageLogsResp(rsp)
 }
 
-// GetUsageLogsByRetentionWithResponse request returning *GetUsageLogsByRetentionResponse
-func (c *ClientWithResponses) GetUsageLogsByRetentionWithResponse(ctx context.Context, params *GetUsageLogsByRetentionParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByRetentionResponse, error) {
+// GetUsageLogsByRetentionWithResponse request returning *GetUsageLogsByRetentionResp
+func (c *ClientWithResponses) GetUsageLogsByRetentionWithResponse(ctx context.Context, params *GetUsageLogsByRetentionParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByRetentionResp, error) {
 	rsp, err := c.GetUsageLogsByRetention(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageLogsByRetentionResponse(rsp)
+	return ParseGetUsageLogsByRetentionResp(rsp)
 }
 
-// GetUsageLogsByIndexWithResponse request returning *GetUsageLogsByIndexResponse
-func (c *ClientWithResponses) GetUsageLogsByIndexWithResponse(ctx context.Context, params *GetUsageLogsByIndexParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByIndexResponse, error) {
+// GetUsageLogsByIndexWithResponse request returning *GetUsageLogsByIndexResp
+func (c *ClientWithResponses) GetUsageLogsByIndexWithResponse(ctx context.Context, params *GetUsageLogsByIndexParams, reqEditors ...RequestEditorFn) (*GetUsageLogsByIndexResp, error) {
 	rsp, err := c.GetUsageLogsByIndex(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageLogsByIndexResponse(rsp)
+	return ParseGetUsageLogsByIndexResp(rsp)
 }
 
-// GetMonthlyUsageAttributionWithResponse request returning *GetMonthlyUsageAttributionResponse
-func (c *ClientWithResponses) GetMonthlyUsageAttributionWithResponse(ctx context.Context, params *GetMonthlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetMonthlyUsageAttributionResponse, error) {
+// GetMonthlyUsageAttributionWithResponse request returning *GetMonthlyUsageAttributionResp
+func (c *ClientWithResponses) GetMonthlyUsageAttributionWithResponse(ctx context.Context, params *GetMonthlyUsageAttributionParams, reqEditors ...RequestEditorFn) (*GetMonthlyUsageAttributionResp, error) {
 	rsp, err := c.GetMonthlyUsageAttribution(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetMonthlyUsageAttributionResponse(rsp)
+	return ParseGetMonthlyUsageAttributionResp(rsp)
 }
 
-// GetUsageNetworkFlowsWithResponse request returning *GetUsageNetworkFlowsResponse
-func (c *ClientWithResponses) GetUsageNetworkFlowsWithResponse(ctx context.Context, params *GetUsageNetworkFlowsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkFlowsResponse, error) {
+// GetUsageNetworkFlowsWithResponse request returning *GetUsageNetworkFlowsResp
+func (c *ClientWithResponses) GetUsageNetworkFlowsWithResponse(ctx context.Context, params *GetUsageNetworkFlowsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkFlowsResp, error) {
 	rsp, err := c.GetUsageNetworkFlows(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageNetworkFlowsResponse(rsp)
+	return ParseGetUsageNetworkFlowsResp(rsp)
 }
 
-// GetUsageNetworkHostsWithResponse request returning *GetUsageNetworkHostsResponse
-func (c *ClientWithResponses) GetUsageNetworkHostsWithResponse(ctx context.Context, params *GetUsageNetworkHostsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkHostsResponse, error) {
+// GetUsageNetworkHostsWithResponse request returning *GetUsageNetworkHostsResp
+func (c *ClientWithResponses) GetUsageNetworkHostsWithResponse(ctx context.Context, params *GetUsageNetworkHostsParams, reqEditors ...RequestEditorFn) (*GetUsageNetworkHostsResp, error) {
 	rsp, err := c.GetUsageNetworkHosts(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageNetworkHostsResponse(rsp)
+	return ParseGetUsageNetworkHostsResp(rsp)
 }
 
-// GetUsageOnlineArchiveWithResponse request returning *GetUsageOnlineArchiveResponse
-func (c *ClientWithResponses) GetUsageOnlineArchiveWithResponse(ctx context.Context, params *GetUsageOnlineArchiveParams, reqEditors ...RequestEditorFn) (*GetUsageOnlineArchiveResponse, error) {
+// GetUsageOnlineArchiveWithResponse request returning *GetUsageOnlineArchiveResp
+func (c *ClientWithResponses) GetUsageOnlineArchiveWithResponse(ctx context.Context, params *GetUsageOnlineArchiveParams, reqEditors ...RequestEditorFn) (*GetUsageOnlineArchiveResp, error) {
 	rsp, err := c.GetUsageOnlineArchive(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageOnlineArchiveResponse(rsp)
+	return ParseGetUsageOnlineArchiveResp(rsp)
 }
 
-// GetUsageProfilingWithResponse request returning *GetUsageProfilingResponse
-func (c *ClientWithResponses) GetUsageProfilingWithResponse(ctx context.Context, params *GetUsageProfilingParams, reqEditors ...RequestEditorFn) (*GetUsageProfilingResponse, error) {
+// GetUsageProfilingWithResponse request returning *GetUsageProfilingResp
+func (c *ClientWithResponses) GetUsageProfilingWithResponse(ctx context.Context, params *GetUsageProfilingParams, reqEditors ...RequestEditorFn) (*GetUsageProfilingResp, error) {
 	rsp, err := c.GetUsageProfiling(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageProfilingResponse(rsp)
+	return ParseGetUsageProfilingResp(rsp)
 }
 
-// GetUsageRumUnitsWithResponse request returning *GetUsageRumUnitsResponse
-func (c *ClientWithResponses) GetUsageRumUnitsWithResponse(ctx context.Context, params *GetUsageRumUnitsParams, reqEditors ...RequestEditorFn) (*GetUsageRumUnitsResponse, error) {
+// GetUsageRumUnitsWithResponse request returning *GetUsageRumUnitsResp
+func (c *ClientWithResponses) GetUsageRumUnitsWithResponse(ctx context.Context, params *GetUsageRumUnitsParams, reqEditors ...RequestEditorFn) (*GetUsageRumUnitsResp, error) {
 	rsp, err := c.GetUsageRumUnits(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageRumUnitsResponse(rsp)
+	return ParseGetUsageRumUnitsResp(rsp)
 }
 
-// GetUsageRumSessionsWithResponse request returning *GetUsageRumSessionsResponse
-func (c *ClientWithResponses) GetUsageRumSessionsWithResponse(ctx context.Context, params *GetUsageRumSessionsParams, reqEditors ...RequestEditorFn) (*GetUsageRumSessionsResponse, error) {
+// GetUsageRumSessionsWithResponse request returning *GetUsageRumSessionsResp
+func (c *ClientWithResponses) GetUsageRumSessionsWithResponse(ctx context.Context, params *GetUsageRumSessionsParams, reqEditors ...RequestEditorFn) (*GetUsageRumSessionsResp, error) {
 	rsp, err := c.GetUsageRumSessions(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageRumSessionsResponse(rsp)
+	return ParseGetUsageRumSessionsResp(rsp)
 }
 
-// GetUsageSDSWithResponse request returning *GetUsageSDSResponse
-func (c *ClientWithResponses) GetUsageSDSWithResponse(ctx context.Context, params *GetUsageSDSParams, reqEditors ...RequestEditorFn) (*GetUsageSDSResponse, error) {
+// GetUsageSDSWithResponse request returning *GetUsageSDSResp
+func (c *ClientWithResponses) GetUsageSDSWithResponse(ctx context.Context, params *GetUsageSDSParams, reqEditors ...RequestEditorFn) (*GetUsageSDSResp, error) {
 	rsp, err := c.GetUsageSDS(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageSDSResponse(rsp)
+	return ParseGetUsageSDSResp(rsp)
 }
 
-// GetUsageSNMPWithResponse request returning *GetUsageSNMPResponse
-func (c *ClientWithResponses) GetUsageSNMPWithResponse(ctx context.Context, params *GetUsageSNMPParams, reqEditors ...RequestEditorFn) (*GetUsageSNMPResponse, error) {
+// GetUsageSNMPWithResponse request returning *GetUsageSNMPResp
+func (c *ClientWithResponses) GetUsageSNMPWithResponse(ctx context.Context, params *GetUsageSNMPParams, reqEditors ...RequestEditorFn) (*GetUsageSNMPResp, error) {
 	rsp, err := c.GetUsageSNMP(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageSNMPResponse(rsp)
+	return ParseGetUsageSNMPResp(rsp)
 }
 
-// GetUsageSummaryWithResponse request returning *GetUsageSummaryResponse
-func (c *ClientWithResponses) GetUsageSummaryWithResponse(ctx context.Context, params *GetUsageSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageSummaryResponse, error) {
+// GetUsageSummaryWithResponse request returning *GetUsageSummaryResp
+func (c *ClientWithResponses) GetUsageSummaryWithResponse(ctx context.Context, params *GetUsageSummaryParams, reqEditors ...RequestEditorFn) (*GetUsageSummaryResp, error) {
 	rsp, err := c.GetUsageSummary(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageSummaryResponse(rsp)
+	return ParseGetUsageSummaryResp(rsp)
 }
 
-// GetUsageSyntheticsWithResponse request returning *GetUsageSyntheticsResponse
-func (c *ClientWithResponses) GetUsageSyntheticsWithResponse(ctx context.Context, params *GetUsageSyntheticsParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsResponse, error) {
+// GetUsageSyntheticsWithResponse request returning *GetUsageSyntheticsResp
+func (c *ClientWithResponses) GetUsageSyntheticsWithResponse(ctx context.Context, params *GetUsageSyntheticsParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsResp, error) {
 	rsp, err := c.GetUsageSynthetics(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageSyntheticsResponse(rsp)
+	return ParseGetUsageSyntheticsResp(rsp)
 }
 
-// GetUsageSyntheticsAPIWithResponse request returning *GetUsageSyntheticsAPIResponse
-func (c *ClientWithResponses) GetUsageSyntheticsAPIWithResponse(ctx context.Context, params *GetUsageSyntheticsAPIParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsAPIResponse, error) {
+// GetUsageSyntheticsAPIWithResponse request returning *GetUsageSyntheticsAPIResp
+func (c *ClientWithResponses) GetUsageSyntheticsAPIWithResponse(ctx context.Context, params *GetUsageSyntheticsAPIParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsAPIResp, error) {
 	rsp, err := c.GetUsageSyntheticsAPI(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageSyntheticsAPIResponse(rsp)
+	return ParseGetUsageSyntheticsAPIResp(rsp)
 }
 
-// GetUsageSyntheticsBrowserWithResponse request returning *GetUsageSyntheticsBrowserResponse
-func (c *ClientWithResponses) GetUsageSyntheticsBrowserWithResponse(ctx context.Context, params *GetUsageSyntheticsBrowserParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsBrowserResponse, error) {
+// GetUsageSyntheticsBrowserWithResponse request returning *GetUsageSyntheticsBrowserResp
+func (c *ClientWithResponses) GetUsageSyntheticsBrowserWithResponse(ctx context.Context, params *GetUsageSyntheticsBrowserParams, reqEditors ...RequestEditorFn) (*GetUsageSyntheticsBrowserResp, error) {
 	rsp, err := c.GetUsageSyntheticsBrowser(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageSyntheticsBrowserResponse(rsp)
+	return ParseGetUsageSyntheticsBrowserResp(rsp)
 }
 
-// GetUsageTimeseriesWithResponse request returning *GetUsageTimeseriesResponse
-func (c *ClientWithResponses) GetUsageTimeseriesWithResponse(ctx context.Context, params *GetUsageTimeseriesParams, reqEditors ...RequestEditorFn) (*GetUsageTimeseriesResponse, error) {
+// GetUsageTimeseriesWithResponse request returning *GetUsageTimeseriesResp
+func (c *ClientWithResponses) GetUsageTimeseriesWithResponse(ctx context.Context, params *GetUsageTimeseriesParams, reqEditors ...RequestEditorFn) (*GetUsageTimeseriesResp, error) {
 	rsp, err := c.GetUsageTimeseries(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageTimeseriesResponse(rsp)
+	return ParseGetUsageTimeseriesResp(rsp)
 }
 
-// GetUsageTopAvgMetricsWithResponse request returning *GetUsageTopAvgMetricsResponse
-func (c *ClientWithResponses) GetUsageTopAvgMetricsWithResponse(ctx context.Context, params *GetUsageTopAvgMetricsParams, reqEditors ...RequestEditorFn) (*GetUsageTopAvgMetricsResponse, error) {
+// GetUsageTopAvgMetricsWithResponse request returning *GetUsageTopAvgMetricsResp
+func (c *ClientWithResponses) GetUsageTopAvgMetricsWithResponse(ctx context.Context, params *GetUsageTopAvgMetricsParams, reqEditors ...RequestEditorFn) (*GetUsageTopAvgMetricsResp, error) {
 	rsp, err := c.GetUsageTopAvgMetrics(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUsageTopAvgMetricsResponse(rsp)
+	return ParseGetUsageTopAvgMetricsResp(rsp)
 }
 
-// ListUsersWithResponse request returning *ListUsersResponse
-func (c *ClientWithResponses) ListUsersWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListUsersResponse, error) {
+// ListUsersWithResponse request returning *ListUsersResp
+func (c *ClientWithResponses) ListUsersWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ListUsersResp, error) {
 	rsp, err := c.ListUsers(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseListUsersResponse(rsp)
+	return ParseListUsersResp(rsp)
 }
 
-// CreateUserWithBodyWithResponse request with arbitrary body returning *CreateUserResponse
-func (c *ClientWithResponses) CreateUserWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateUserResponse, error) {
+// CreateUserWithBodyWithResponse request with arbitrary body returning *CreateUserResp
+func (c *ClientWithResponses) CreateUserWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*CreateUserResp, error) {
 	rsp, err := c.CreateUserWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateUserResponse(rsp)
+	return ParseCreateUserResp(rsp)
 }
 
-func (c *ClientWithResponses) CreateUserWithResponse(ctx context.Context, body CreateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateUserResponse, error) {
+func (c *ClientWithResponses) CreateUserWithResponse(ctx context.Context, body CreateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*CreateUserResp, error) {
 	rsp, err := c.CreateUser(ctx, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseCreateUserResponse(rsp)
+	return ParseCreateUserResp(rsp)
 }
 
-// DisableUserWithResponse request returning *DisableUserResponse
-func (c *ClientWithResponses) DisableUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*DisableUserResponse, error) {
+// DisableUserWithResponse request returning *DisableUserResp
+func (c *ClientWithResponses) DisableUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*DisableUserResp, error) {
 	rsp, err := c.DisableUser(ctx, userHandle, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseDisableUserResponse(rsp)
+	return ParseDisableUserResp(rsp)
 }
 
-// GetUserWithResponse request returning *GetUserResponse
-func (c *ClientWithResponses) GetUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*GetUserResponse, error) {
+// GetUserWithResponse request returning *GetUserResp
+func (c *ClientWithResponses) GetUserWithResponse(ctx context.Context, userHandle string, reqEditors ...RequestEditorFn) (*GetUserResp, error) {
 	rsp, err := c.GetUser(ctx, userHandle, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseGetUserResponse(rsp)
+	return ParseGetUserResp(rsp)
 }
 
-// UpdateUserWithBodyWithResponse request with arbitrary body returning *UpdateUserResponse
-func (c *ClientWithResponses) UpdateUserWithBodyWithResponse(ctx context.Context, userHandle string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateUserResponse, error) {
+// UpdateUserWithBodyWithResponse request with arbitrary body returning *UpdateUserResp
+func (c *ClientWithResponses) UpdateUserWithBodyWithResponse(ctx context.Context, userHandle string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*UpdateUserResp, error) {
 	rsp, err := c.UpdateUserWithBody(ctx, userHandle, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateUserResponse(rsp)
+	return ParseUpdateUserResp(rsp)
 }
 
-func (c *ClientWithResponses) UpdateUserWithResponse(ctx context.Context, userHandle string, body UpdateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateUserResponse, error) {
+func (c *ClientWithResponses) UpdateUserWithResponse(ctx context.Context, userHandle string, body UpdateUserJSONRequestBody, reqEditors ...RequestEditorFn) (*UpdateUserResp, error) {
 	rsp, err := c.UpdateUser(ctx, userHandle, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseUpdateUserResponse(rsp)
+	return ParseUpdateUserResp(rsp)
 }
 
-// ValidateWithResponse request returning *ValidateResponse
-func (c *ClientWithResponses) ValidateWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ValidateResponse, error) {
+// ValidateWithResponse request returning *ValidateResp
+func (c *ClientWithResponses) ValidateWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*ValidateResp, error) {
 	rsp, err := c.Validate(ctx, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseValidateResponse(rsp)
+	return ParseValidateResp(rsp)
 }
 
-// SubmitLogWithBodyWithResponse request with arbitrary body returning *SubmitLogResponse
-func (c *ClientWithResponses) SubmitLogWithBodyWithResponse(ctx context.Context, params *SubmitLogParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitLogResponse, error) {
+// SubmitLogWithBodyWithResponse request with arbitrary body returning *SubmitLogResp
+func (c *ClientWithResponses) SubmitLogWithBodyWithResponse(ctx context.Context, params *SubmitLogParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*SubmitLogResp, error) {
 	rsp, err := c.SubmitLogWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitLogResponse(rsp)
+	return ParseSubmitLogResp(rsp)
 }
 
-func (c *ClientWithResponses) SubmitLogWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResponse, error) {
+func (c *ClientWithResponses) SubmitLogWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogJSONRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResp, error) {
 	rsp, err := c.SubmitLog(ctx, params, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitLogResponse(rsp)
+	return ParseSubmitLogResp(rsp)
 }
 
-func (c *ClientWithResponses) SubmitLogWithTextBodyWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogTextRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResponse, error) {
+func (c *ClientWithResponses) SubmitLogWithTextBodyWithResponse(ctx context.Context, params *SubmitLogParams, body SubmitLogTextRequestBody, reqEditors ...RequestEditorFn) (*SubmitLogResp, error) {
 	rsp, err := c.SubmitLogWithTextBody(ctx, params, body, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
-	return ParseSubmitLogResponse(rsp)
+	return ParseSubmitLogResp(rsp)
 }
 
-// ParseGetIPRangesResponse parses an HTTP response from a GetIPRangesWithResponse call
-func ParseGetIPRangesResponse(rsp *http.Response) (*GetIPRangesResponse, error) {
+// ParseGetIPRangesResp parses an HTTP response from a GetIPRangesWithResponse call
+func ParseGetIPRangesResp(rsp *http.Response) (*GetIPRangesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetIPRangesResponse{
+	response := &GetIPRangesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -48777,15 +48777,15 @@ func ParseGetIPRangesResponse(rsp *http.Response) (*GetIPRangesResponse, error) 
 	return response, nil
 }
 
-// ParseListAPIKeysResponse parses an HTTP response from a ListAPIKeysWithResponse call
-func ParseListAPIKeysResponse(rsp *http.Response) (*ListAPIKeysResponse, error) {
+// ParseListAPIKeysResp parses an HTTP response from a ListAPIKeysWithResponse call
+func ParseListAPIKeysResp(rsp *http.Response) (*ListAPIKeysResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAPIKeysResponse{
+	response := &ListAPIKeysResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -48817,15 +48817,15 @@ func ParseListAPIKeysResponse(rsp *http.Response) (*ListAPIKeysResponse, error) 
 	return response, nil
 }
 
-// ParseCreateAPIKeyResponse parses an HTTP response from a CreateAPIKeyWithResponse call
-func ParseCreateAPIKeyResponse(rsp *http.Response) (*CreateAPIKeyResponse, error) {
+// ParseCreateAPIKeyResp parses an HTTP response from a CreateAPIKeyWithResponse call
+func ParseCreateAPIKeyResp(rsp *http.Response) (*CreateAPIKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateAPIKeyResponse{
+	response := &CreateAPIKeyResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -48864,116 +48864,15 @@ func ParseCreateAPIKeyResponse(rsp *http.Response) (*CreateAPIKeyResponse, error
 	return response, nil
 }
 
-// ParseDeleteAPIKeyResponse parses an HTTP response from a DeleteAPIKeyWithResponse call
-func ParseDeleteAPIKeyResponse(rsp *http.Response) (*DeleteAPIKeyResponse, error) {
+// ParseDeleteAPIKeyResp parses an HTTP response from a DeleteAPIKeyWithResponse call
+func ParseDeleteAPIKeyResp(rsp *http.Response) (*DeleteAPIKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteAPIKeyResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest ApiKeyResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseGetAPIKeyResponse parses an HTTP response from a GetAPIKeyWithResponse call
-func ParseGetAPIKeyResponse(rsp *http.Response) (*GetAPIKeyResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetAPIKeyResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest ApiKeyResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseUpdateAPIKeyResponse parses an HTTP response from a UpdateAPIKeyWithResponse call
-func ParseUpdateAPIKeyResponse(rsp *http.Response) (*UpdateAPIKeyResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &UpdateAPIKeyResponse{
+	response := &DeleteAPIKeyResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49019,15 +48918,116 @@ func ParseUpdateAPIKeyResponse(rsp *http.Response) (*UpdateAPIKeyResponse, error
 	return response, nil
 }
 
-// ParseListApplicationKeysResponse parses an HTTP response from a ListApplicationKeysWithResponse call
-func ParseListApplicationKeysResponse(rsp *http.Response) (*ListApplicationKeysResponse, error) {
+// ParseGetAPIKeyResp parses an HTTP response from a GetAPIKeyWithResponse call
+func ParseGetAPIKeyResp(rsp *http.Response) (*GetAPIKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListApplicationKeysResponse{
+	response := &GetAPIKeyResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ApiKeyResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseUpdateAPIKeyResp parses an HTTP response from a UpdateAPIKeyWithResponse call
+func ParseUpdateAPIKeyResp(rsp *http.Response) (*UpdateAPIKeyResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &UpdateAPIKeyResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ApiKeyResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseListApplicationKeysResp parses an HTTP response from a ListApplicationKeysWithResponse call
+func ParseListApplicationKeysResp(rsp *http.Response) (*ListApplicationKeysResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &ListApplicationKeysResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49059,15 +49059,15 @@ func ParseListApplicationKeysResponse(rsp *http.Response) (*ListApplicationKeysR
 	return response, nil
 }
 
-// ParseCreateApplicationKeyResponse parses an HTTP response from a CreateApplicationKeyWithResponse call
-func ParseCreateApplicationKeyResponse(rsp *http.Response) (*CreateApplicationKeyResponse, error) {
+// ParseCreateApplicationKeyResp parses an HTTP response from a CreateApplicationKeyWithResponse call
+func ParseCreateApplicationKeyResp(rsp *http.Response) (*CreateApplicationKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateApplicationKeyResponse{
+	response := &CreateApplicationKeyResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49113,15 +49113,15 @@ func ParseCreateApplicationKeyResponse(rsp *http.Response) (*CreateApplicationKe
 	return response, nil
 }
 
-// ParseDeleteApplicationKeyResponse parses an HTTP response from a DeleteApplicationKeyWithResponse call
-func ParseDeleteApplicationKeyResponse(rsp *http.Response) (*DeleteApplicationKeyResponse, error) {
+// ParseDeleteApplicationKeyResp parses an HTTP response from a DeleteApplicationKeyWithResponse call
+func ParseDeleteApplicationKeyResp(rsp *http.Response) (*DeleteApplicationKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteApplicationKeyResponse{
+	response := &DeleteApplicationKeyResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49160,15 +49160,15 @@ func ParseDeleteApplicationKeyResponse(rsp *http.Response) (*DeleteApplicationKe
 	return response, nil
 }
 
-// ParseGetApplicationKeyResponse parses an HTTP response from a GetApplicationKeyWithResponse call
-func ParseGetApplicationKeyResponse(rsp *http.Response) (*GetApplicationKeyResponse, error) {
+// ParseGetApplicationKeyResp parses an HTTP response from a GetApplicationKeyWithResponse call
+func ParseGetApplicationKeyResp(rsp *http.Response) (*GetApplicationKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetApplicationKeyResponse{
+	response := &GetApplicationKeyResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49207,15 +49207,15 @@ func ParseGetApplicationKeyResponse(rsp *http.Response) (*GetApplicationKeyRespo
 	return response, nil
 }
 
-// ParseUpdateApplicationKeyResponse parses an HTTP response from a UpdateApplicationKeyWithResponse call
-func ParseUpdateApplicationKeyResponse(rsp *http.Response) (*UpdateApplicationKeyResponse, error) {
+// ParseUpdateApplicationKeyResp parses an HTTP response from a UpdateApplicationKeyWithResponse call
+func ParseUpdateApplicationKeyResp(rsp *http.Response) (*UpdateApplicationKeyResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateApplicationKeyResponse{
+	response := &UpdateApplicationKeyResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49268,15 +49268,15 @@ func ParseUpdateApplicationKeyResponse(rsp *http.Response) (*UpdateApplicationKe
 	return response, nil
 }
 
-// ParseSubmitServiceCheckResponse parses an HTTP response from a SubmitServiceCheckWithResponse call
-func ParseSubmitServiceCheckResponse(rsp *http.Response) (*SubmitServiceCheckResponse, error) {
+// ParseSubmitServiceCheckResp parses an HTTP response from a SubmitServiceCheckWithResponse call
+func ParseSubmitServiceCheckResp(rsp *http.Response) (*SubmitServiceCheckResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SubmitServiceCheckResponse{
+	response := &SubmitServiceCheckResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49294,15 +49294,15 @@ func ParseSubmitServiceCheckResponse(rsp *http.Response) (*SubmitServiceCheckRes
 	return response, nil
 }
 
-// ParseGetDailyCustomReportsResponse parses an HTTP response from a GetDailyCustomReportsWithResponse call
-func ParseGetDailyCustomReportsResponse(rsp *http.Response) (*GetDailyCustomReportsResponse, error) {
+// ParseGetDailyCustomReportsResp parses an HTTP response from a GetDailyCustomReportsWithResponse call
+func ParseGetDailyCustomReportsResp(rsp *http.Response) (*GetDailyCustomReportsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetDailyCustomReportsResponse{
+	response := &GetDailyCustomReportsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49334,15 +49334,15 @@ func ParseGetDailyCustomReportsResponse(rsp *http.Response) (*GetDailyCustomRepo
 	return response, nil
 }
 
-// ParseGetSpecifiedDailyCustomReportsResponse parses an HTTP response from a GetSpecifiedDailyCustomReportsWithResponse call
-func ParseGetSpecifiedDailyCustomReportsResponse(rsp *http.Response) (*GetSpecifiedDailyCustomReportsResponse, error) {
+// ParseGetSpecifiedDailyCustomReportsResp parses an HTTP response from a GetSpecifiedDailyCustomReportsWithResponse call
+func ParseGetSpecifiedDailyCustomReportsResp(rsp *http.Response) (*GetSpecifiedDailyCustomReportsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSpecifiedDailyCustomReportsResponse{
+	response := &GetSpecifiedDailyCustomReportsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49381,15 +49381,15 @@ func ParseGetSpecifiedDailyCustomReportsResponse(rsp *http.Response) (*GetSpecif
 	return response, nil
 }
 
-// ParseDeleteDashboardsResponse parses an HTTP response from a DeleteDashboardsWithResponse call
-func ParseDeleteDashboardsResponse(rsp *http.Response) (*DeleteDashboardsResponse, error) {
+// ParseDeleteDashboardsResp parses an HTTP response from a DeleteDashboardsWithResponse call
+func ParseDeleteDashboardsResp(rsp *http.Response) (*DeleteDashboardsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteDashboardsResponse{
+	response := &DeleteDashboardsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49428,15 +49428,15 @@ func ParseDeleteDashboardsResponse(rsp *http.Response) (*DeleteDashboardsRespons
 	return response, nil
 }
 
-// ParseListDashboardsResponse parses an HTTP response from a ListDashboardsWithResponse call
-func ParseListDashboardsResponse(rsp *http.Response) (*ListDashboardsResponse, error) {
+// ParseListDashboardsResp parses an HTTP response from a ListDashboardsWithResponse call
+func ParseListDashboardsResp(rsp *http.Response) (*ListDashboardsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListDashboardsResponse{
+	response := &ListDashboardsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49468,15 +49468,15 @@ func ParseListDashboardsResponse(rsp *http.Response) (*ListDashboardsResponse, e
 	return response, nil
 }
 
-// ParseRestoreDashboardsResponse parses an HTTP response from a RestoreDashboardsWithResponse call
-func ParseRestoreDashboardsResponse(rsp *http.Response) (*RestoreDashboardsResponse, error) {
+// ParseRestoreDashboardsResp parses an HTTP response from a RestoreDashboardsWithResponse call
+func ParseRestoreDashboardsResp(rsp *http.Response) (*RestoreDashboardsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &RestoreDashboardsResponse{
+	response := &RestoreDashboardsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49515,15 +49515,15 @@ func ParseRestoreDashboardsResponse(rsp *http.Response) (*RestoreDashboardsRespo
 	return response, nil
 }
 
-// ParseCreateDashboardResponse parses an HTTP response from a CreateDashboardWithResponse call
-func ParseCreateDashboardResponse(rsp *http.Response) (*CreateDashboardResponse, error) {
+// ParseCreateDashboardResp parses an HTTP response from a CreateDashboardWithResponse call
+func ParseCreateDashboardResp(rsp *http.Response) (*CreateDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateDashboardResponse{
+	response := &CreateDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49562,15 +49562,15 @@ func ParseCreateDashboardResponse(rsp *http.Response) (*CreateDashboardResponse,
 	return response, nil
 }
 
-// ParseListDashboardListsResponse parses an HTTP response from a ListDashboardListsWithResponse call
-func ParseListDashboardListsResponse(rsp *http.Response) (*ListDashboardListsResponse, error) {
+// ParseListDashboardListsResp parses an HTTP response from a ListDashboardListsWithResponse call
+func ParseListDashboardListsResp(rsp *http.Response) (*ListDashboardListsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListDashboardListsResponse{
+	response := &ListDashboardListsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49602,15 +49602,15 @@ func ParseListDashboardListsResponse(rsp *http.Response) (*ListDashboardListsRes
 	return response, nil
 }
 
-// ParseCreateDashboardListResponse parses an HTTP response from a CreateDashboardListWithResponse call
-func ParseCreateDashboardListResponse(rsp *http.Response) (*CreateDashboardListResponse, error) {
+// ParseCreateDashboardListResp parses an HTTP response from a CreateDashboardListWithResponse call
+func ParseCreateDashboardListResp(rsp *http.Response) (*CreateDashboardListResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateDashboardListResponse{
+	response := &CreateDashboardListResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49649,15 +49649,15 @@ func ParseCreateDashboardListResponse(rsp *http.Response) (*CreateDashboardListR
 	return response, nil
 }
 
-// ParseDeleteDashboardListResponse parses an HTTP response from a DeleteDashboardListWithResponse call
-func ParseDeleteDashboardListResponse(rsp *http.Response) (*DeleteDashboardListResponse, error) {
+// ParseDeleteDashboardListResp parses an HTTP response from a DeleteDashboardListWithResponse call
+func ParseDeleteDashboardListResp(rsp *http.Response) (*DeleteDashboardListResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteDashboardListResponse{
+	response := &DeleteDashboardListResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49696,15 +49696,15 @@ func ParseDeleteDashboardListResponse(rsp *http.Response) (*DeleteDashboardListR
 	return response, nil
 }
 
-// ParseGetDashboardListResponse parses an HTTP response from a GetDashboardListWithResponse call
-func ParseGetDashboardListResponse(rsp *http.Response) (*GetDashboardListResponse, error) {
+// ParseGetDashboardListResp parses an HTTP response from a GetDashboardListWithResponse call
+func ParseGetDashboardListResp(rsp *http.Response) (*GetDashboardListResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetDashboardListResponse{
+	response := &GetDashboardListResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49743,15 +49743,15 @@ func ParseGetDashboardListResponse(rsp *http.Response) (*GetDashboardListRespons
 	return response, nil
 }
 
-// ParseUpdateDashboardListResponse parses an HTTP response from a UpdateDashboardListWithResponse call
-func ParseUpdateDashboardListResponse(rsp *http.Response) (*UpdateDashboardListResponse, error) {
+// ParseUpdateDashboardListResp parses an HTTP response from a UpdateDashboardListWithResponse call
+func ParseUpdateDashboardListResp(rsp *http.Response) (*UpdateDashboardListResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateDashboardListResponse{
+	response := &UpdateDashboardListResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49797,15 +49797,15 @@ func ParseUpdateDashboardListResponse(rsp *http.Response) (*UpdateDashboardListR
 	return response, nil
 }
 
-// ParseCreatePublicDashboardResponse parses an HTTP response from a CreatePublicDashboardWithResponse call
-func ParseCreatePublicDashboardResponse(rsp *http.Response) (*CreatePublicDashboardResponse, error) {
+// ParseCreatePublicDashboardResp parses an HTTP response from a CreatePublicDashboardWithResponse call
+func ParseCreatePublicDashboardResp(rsp *http.Response) (*CreatePublicDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreatePublicDashboardResponse{
+	response := &CreatePublicDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49851,15 +49851,15 @@ func ParseCreatePublicDashboardResponse(rsp *http.Response) (*CreatePublicDashbo
 	return response, nil
 }
 
-// ParseDeletePublicDashboardResponse parses an HTTP response from a DeletePublicDashboardWithResponse call
-func ParseDeletePublicDashboardResponse(rsp *http.Response) (*DeletePublicDashboardResponse, error) {
+// ParseDeletePublicDashboardResp parses an HTTP response from a DeletePublicDashboardWithResponse call
+func ParseDeletePublicDashboardResp(rsp *http.Response) (*DeletePublicDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeletePublicDashboardResponse{
+	response := &DeletePublicDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49898,15 +49898,15 @@ func ParseDeletePublicDashboardResponse(rsp *http.Response) (*DeletePublicDashbo
 	return response, nil
 }
 
-// ParseGetPublicDashboardResponse parses an HTTP response from a GetPublicDashboardWithResponse call
-func ParseGetPublicDashboardResponse(rsp *http.Response) (*GetPublicDashboardResponse, error) {
+// ParseGetPublicDashboardResp parses an HTTP response from a GetPublicDashboardWithResponse call
+func ParseGetPublicDashboardResp(rsp *http.Response) (*GetPublicDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetPublicDashboardResponse{
+	response := &GetPublicDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49945,15 +49945,15 @@ func ParseGetPublicDashboardResponse(rsp *http.Response) (*GetPublicDashboardRes
 	return response, nil
 }
 
-// ParseUpdatePublicDashboardResponse parses an HTTP response from a UpdatePublicDashboardWithResponse call
-func ParseUpdatePublicDashboardResponse(rsp *http.Response) (*UpdatePublicDashboardResponse, error) {
+// ParseUpdatePublicDashboardResp parses an HTTP response from a UpdatePublicDashboardWithResponse call
+func ParseUpdatePublicDashboardResp(rsp *http.Response) (*UpdatePublicDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdatePublicDashboardResponse{
+	response := &UpdatePublicDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -49999,15 +49999,15 @@ func ParseUpdatePublicDashboardResponse(rsp *http.Response) (*UpdatePublicDashbo
 	return response, nil
 }
 
-// ParseDeletePublicDashboardInvitationResponse parses an HTTP response from a DeletePublicDashboardInvitationWithResponse call
-func ParseDeletePublicDashboardInvitationResponse(rsp *http.Response) (*DeletePublicDashboardInvitationResponse, error) {
+// ParseDeletePublicDashboardInvitationResp parses an HTTP response from a DeletePublicDashboardInvitationWithResponse call
+func ParseDeletePublicDashboardInvitationResp(rsp *http.Response) (*DeletePublicDashboardInvitationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeletePublicDashboardInvitationResponse{
+	response := &DeletePublicDashboardInvitationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50039,15 +50039,15 @@ func ParseDeletePublicDashboardInvitationResponse(rsp *http.Response) (*DeletePu
 	return response, nil
 }
 
-// ParseGetPublicDashboardInvitationsResponse parses an HTTP response from a GetPublicDashboardInvitationsWithResponse call
-func ParseGetPublicDashboardInvitationsResponse(rsp *http.Response) (*GetPublicDashboardInvitationsResponse, error) {
+// ParseGetPublicDashboardInvitationsResp parses an HTTP response from a GetPublicDashboardInvitationsWithResponse call
+func ParseGetPublicDashboardInvitationsResp(rsp *http.Response) (*GetPublicDashboardInvitationsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetPublicDashboardInvitationsResponse{
+	response := &GetPublicDashboardInvitationsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50086,15 +50086,15 @@ func ParseGetPublicDashboardInvitationsResponse(rsp *http.Response) (*GetPublicD
 	return response, nil
 }
 
-// ParseSendPublicDashboardInvitationResponse parses an HTTP response from a SendPublicDashboardInvitationWithResponse call
-func ParseSendPublicDashboardInvitationResponse(rsp *http.Response) (*SendPublicDashboardInvitationResponse, error) {
+// ParseSendPublicDashboardInvitationResp parses an HTTP response from a SendPublicDashboardInvitationWithResponse call
+func ParseSendPublicDashboardInvitationResp(rsp *http.Response) (*SendPublicDashboardInvitationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SendPublicDashboardInvitationResponse{
+	response := &SendPublicDashboardInvitationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50140,15 +50140,15 @@ func ParseSendPublicDashboardInvitationResponse(rsp *http.Response) (*SendPublic
 	return response, nil
 }
 
-// ParseDeleteDashboardResponse parses an HTTP response from a DeleteDashboardWithResponse call
-func ParseDeleteDashboardResponse(rsp *http.Response) (*DeleteDashboardResponse, error) {
+// ParseDeleteDashboardResp parses an HTTP response from a DeleteDashboardWithResponse call
+func ParseDeleteDashboardResp(rsp *http.Response) (*DeleteDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteDashboardResponse{
+	response := &DeleteDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50187,15 +50187,15 @@ func ParseDeleteDashboardResponse(rsp *http.Response) (*DeleteDashboardResponse,
 	return response, nil
 }
 
-// ParseGetDashboardResponse parses an HTTP response from a GetDashboardWithResponse call
-func ParseGetDashboardResponse(rsp *http.Response) (*GetDashboardResponse, error) {
+// ParseGetDashboardResp parses an HTTP response from a GetDashboardWithResponse call
+func ParseGetDashboardResp(rsp *http.Response) (*GetDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetDashboardResponse{
+	response := &GetDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50234,15 +50234,15 @@ func ParseGetDashboardResponse(rsp *http.Response) (*GetDashboardResponse, error
 	return response, nil
 }
 
-// ParseUpdateDashboardResponse parses an HTTP response from a UpdateDashboardWithResponse call
-func ParseUpdateDashboardResponse(rsp *http.Response) (*UpdateDashboardResponse, error) {
+// ParseUpdateDashboardResp parses an HTTP response from a UpdateDashboardWithResponse call
+func ParseUpdateDashboardResp(rsp *http.Response) (*UpdateDashboardResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateDashboardResponse{
+	response := &UpdateDashboardResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50288,15 +50288,15 @@ func ParseUpdateDashboardResponse(rsp *http.Response) (*UpdateDashboardResponse,
 	return response, nil
 }
 
-// ParseSubmitDistributionPointsResponse parses an HTTP response from a SubmitDistributionPointsWithResponse call
-func ParseSubmitDistributionPointsResponse(rsp *http.Response) (*SubmitDistributionPointsResponse, error) {
+// ParseSubmitDistributionPointsResp parses an HTTP response from a SubmitDistributionPointsWithResponse call
+func ParseSubmitDistributionPointsResp(rsp *http.Response) (*SubmitDistributionPointsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SubmitDistributionPointsResponse{
+	response := &SubmitDistributionPointsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50314,15 +50314,15 @@ func ParseSubmitDistributionPointsResponse(rsp *http.Response) (*SubmitDistribut
 	return response, nil
 }
 
-// ParseListDowntimesResponse parses an HTTP response from a ListDowntimesWithResponse call
-func ParseListDowntimesResponse(rsp *http.Response) (*ListDowntimesResponse, error) {
+// ParseListDowntimesResp parses an HTTP response from a ListDowntimesWithResponse call
+func ParseListDowntimesResp(rsp *http.Response) (*ListDowntimesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListDowntimesResponse{
+	response := &ListDowntimesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50354,15 +50354,15 @@ func ParseListDowntimesResponse(rsp *http.Response) (*ListDowntimesResponse, err
 	return response, nil
 }
 
-// ParseCreateDowntimeResponse parses an HTTP response from a CreateDowntimeWithResponse call
-func ParseCreateDowntimeResponse(rsp *http.Response) (*CreateDowntimeResponse, error) {
+// ParseCreateDowntimeResp parses an HTTP response from a CreateDowntimeWithResponse call
+func ParseCreateDowntimeResp(rsp *http.Response) (*CreateDowntimeResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateDowntimeResponse{
+	response := &CreateDowntimeResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50401,15 +50401,15 @@ func ParseCreateDowntimeResponse(rsp *http.Response) (*CreateDowntimeResponse, e
 	return response, nil
 }
 
-// ParseCancelDowntimesByScopeResponse parses an HTTP response from a CancelDowntimesByScopeWithResponse call
-func ParseCancelDowntimesByScopeResponse(rsp *http.Response) (*CancelDowntimesByScopeResponse, error) {
+// ParseCancelDowntimesByScopeResp parses an HTTP response from a CancelDowntimesByScopeWithResponse call
+func ParseCancelDowntimesByScopeResp(rsp *http.Response) (*CancelDowntimesByScopeResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CancelDowntimesByScopeResponse{
+	response := &CancelDowntimesByScopeResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50455,15 +50455,15 @@ func ParseCancelDowntimesByScopeResponse(rsp *http.Response) (*CancelDowntimesBy
 	return response, nil
 }
 
-// ParseCancelDowntimeResponse parses an HTTP response from a CancelDowntimeWithResponse call
-func ParseCancelDowntimeResponse(rsp *http.Response) (*CancelDowntimeResponse, error) {
+// ParseCancelDowntimeResp parses an HTTP response from a CancelDowntimeWithResponse call
+func ParseCancelDowntimeResp(rsp *http.Response) (*CancelDowntimeResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CancelDowntimeResponse{
+	response := &CancelDowntimeResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50495,15 +50495,15 @@ func ParseCancelDowntimeResponse(rsp *http.Response) (*CancelDowntimeResponse, e
 	return response, nil
 }
 
-// ParseGetDowntimeResponse parses an HTTP response from a GetDowntimeWithResponse call
-func ParseGetDowntimeResponse(rsp *http.Response) (*GetDowntimeResponse, error) {
+// ParseGetDowntimeResp parses an HTTP response from a GetDowntimeWithResponse call
+func ParseGetDowntimeResp(rsp *http.Response) (*GetDowntimeResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetDowntimeResponse{
+	response := &GetDowntimeResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50542,15 +50542,15 @@ func ParseGetDowntimeResponse(rsp *http.Response) (*GetDowntimeResponse, error) 
 	return response, nil
 }
 
-// ParseUpdateDowntimeResponse parses an HTTP response from a UpdateDowntimeWithResponse call
-func ParseUpdateDowntimeResponse(rsp *http.Response) (*UpdateDowntimeResponse, error) {
+// ParseUpdateDowntimeResp parses an HTTP response from a UpdateDowntimeWithResponse call
+func ParseUpdateDowntimeResp(rsp *http.Response) (*UpdateDowntimeResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateDowntimeResponse{
+	response := &UpdateDowntimeResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50596,15 +50596,15 @@ func ParseUpdateDowntimeResponse(rsp *http.Response) (*UpdateDowntimeResponse, e
 	return response, nil
 }
 
-// ParseListEventsResponse parses an HTTP response from a ListEventsWithResponse call
-func ParseListEventsResponse(rsp *http.Response) (*ListEventsResponse, error) {
+// ParseListEventsResp parses an HTTP response from a ListEventsWithResponse call
+func ParseListEventsResp(rsp *http.Response) (*ListEventsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListEventsResponse{
+	response := &ListEventsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50643,15 +50643,15 @@ func ParseListEventsResponse(rsp *http.Response) (*ListEventsResponse, error) {
 	return response, nil
 }
 
-// ParseCreateEventResponse parses an HTTP response from a CreateEventWithResponse call
-func ParseCreateEventResponse(rsp *http.Response) (*CreateEventResponse, error) {
+// ParseCreateEventResp parses an HTTP response from a CreateEventWithResponse call
+func ParseCreateEventResp(rsp *http.Response) (*CreateEventResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateEventResponse{
+	response := &CreateEventResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50683,15 +50683,15 @@ func ParseCreateEventResponse(rsp *http.Response) (*CreateEventResponse, error) 
 	return response, nil
 }
 
-// ParseGetEventResponse parses an HTTP response from a GetEventWithResponse call
-func ParseGetEventResponse(rsp *http.Response) (*GetEventResponse, error) {
+// ParseGetEventResp parses an HTTP response from a GetEventWithResponse call
+func ParseGetEventResp(rsp *http.Response) (*GetEventResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetEventResponse{
+	response := &GetEventResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50730,15 +50730,15 @@ func ParseGetEventResponse(rsp *http.Response) (*GetEventResponse, error) {
 	return response, nil
 }
 
-// ParseGetGraphSnapshotResponse parses an HTTP response from a GetGraphSnapshotWithResponse call
-func ParseGetGraphSnapshotResponse(rsp *http.Response) (*GetGraphSnapshotResponse, error) {
+// ParseGetGraphSnapshotResp parses an HTTP response from a GetGraphSnapshotWithResponse call
+func ParseGetGraphSnapshotResp(rsp *http.Response) (*GetGraphSnapshotResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetGraphSnapshotResponse{
+	response := &GetGraphSnapshotResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50777,15 +50777,15 @@ func ParseGetGraphSnapshotResponse(rsp *http.Response) (*GetGraphSnapshotRespons
 	return response, nil
 }
 
-// ParseMuteHostResponse parses an HTTP response from a MuteHostWithResponse call
-func ParseMuteHostResponse(rsp *http.Response) (*MuteHostResponse, error) {
+// ParseMuteHostResp parses an HTTP response from a MuteHostWithResponse call
+func ParseMuteHostResp(rsp *http.Response) (*MuteHostResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &MuteHostResponse{
+	response := &MuteHostResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50824,15 +50824,15 @@ func ParseMuteHostResponse(rsp *http.Response) (*MuteHostResponse, error) {
 	return response, nil
 }
 
-// ParseUnmuteHostResponse parses an HTTP response from a UnmuteHostWithResponse call
-func ParseUnmuteHostResponse(rsp *http.Response) (*UnmuteHostResponse, error) {
+// ParseUnmuteHostResp parses an HTTP response from a UnmuteHostWithResponse call
+func ParseUnmuteHostResp(rsp *http.Response) (*UnmuteHostResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UnmuteHostResponse{
+	response := &UnmuteHostResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50871,15 +50871,15 @@ func ParseUnmuteHostResponse(rsp *http.Response) (*UnmuteHostResponse, error) {
 	return response, nil
 }
 
-// ParseListHostsResponse parses an HTTP response from a ListHostsWithResponse call
-func ParseListHostsResponse(rsp *http.Response) (*ListHostsResponse, error) {
+// ParseListHostsResp parses an HTTP response from a ListHostsWithResponse call
+func ParseListHostsResp(rsp *http.Response) (*ListHostsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListHostsResponse{
+	response := &ListHostsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50918,15 +50918,15 @@ func ParseListHostsResponse(rsp *http.Response) (*ListHostsResponse, error) {
 	return response, nil
 }
 
-// ParseGetHostTotalsResponse parses an HTTP response from a GetHostTotalsWithResponse call
-func ParseGetHostTotalsResponse(rsp *http.Response) (*GetHostTotalsResponse, error) {
+// ParseGetHostTotalsResp parses an HTTP response from a GetHostTotalsWithResponse call
+func ParseGetHostTotalsResp(rsp *http.Response) (*GetHostTotalsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetHostTotalsResponse{
+	response := &GetHostTotalsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -50965,15 +50965,15 @@ func ParseGetHostTotalsResponse(rsp *http.Response) (*GetHostTotalsResponse, err
 	return response, nil
 }
 
-// ParseDeleteAWSAccountResponse parses an HTTP response from a DeleteAWSAccountWithResponse call
-func ParseDeleteAWSAccountResponse(rsp *http.Response) (*DeleteAWSAccountResponse, error) {
+// ParseDeleteAWSAccountResp parses an HTTP response from a DeleteAWSAccountWithResponse call
+func ParseDeleteAWSAccountResp(rsp *http.Response) (*DeleteAWSAccountResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteAWSAccountResponse{
+	response := &DeleteAWSAccountResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51019,15 +51019,15 @@ func ParseDeleteAWSAccountResponse(rsp *http.Response) (*DeleteAWSAccountRespons
 	return response, nil
 }
 
-// ParseListAWSAccountsResponse parses an HTTP response from a ListAWSAccountsWithResponse call
-func ParseListAWSAccountsResponse(rsp *http.Response) (*ListAWSAccountsResponse, error) {
+// ParseListAWSAccountsResp parses an HTTP response from a ListAWSAccountsWithResponse call
+func ParseListAWSAccountsResp(rsp *http.Response) (*ListAWSAccountsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAWSAccountsResponse{
+	response := &ListAWSAccountsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51066,15 +51066,15 @@ func ParseListAWSAccountsResponse(rsp *http.Response) (*ListAWSAccountsResponse,
 	return response, nil
 }
 
-// ParseCreateAWSAccountResponse parses an HTTP response from a CreateAWSAccountWithResponse call
-func ParseCreateAWSAccountResponse(rsp *http.Response) (*CreateAWSAccountResponse, error) {
+// ParseCreateAWSAccountResp parses an HTTP response from a CreateAWSAccountWithResponse call
+func ParseCreateAWSAccountResp(rsp *http.Response) (*CreateAWSAccountResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateAWSAccountResponse{
+	response := &CreateAWSAccountResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51120,15 +51120,15 @@ func ParseCreateAWSAccountResponse(rsp *http.Response) (*CreateAWSAccountRespons
 	return response, nil
 }
 
-// ParseUpdateAWSAccountResponse parses an HTTP response from a UpdateAWSAccountWithResponse call
-func ParseUpdateAWSAccountResponse(rsp *http.Response) (*UpdateAWSAccountResponse, error) {
+// ParseUpdateAWSAccountResp parses an HTTP response from a UpdateAWSAccountWithResponse call
+func ParseUpdateAWSAccountResp(rsp *http.Response) (*UpdateAWSAccountResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateAWSAccountResponse{
+	response := &UpdateAWSAccountResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51174,15 +51174,15 @@ func ParseUpdateAWSAccountResponse(rsp *http.Response) (*UpdateAWSAccountRespons
 	return response, nil
 }
 
-// ParseListAvailableAWSNamespacesResponse parses an HTTP response from a ListAvailableAWSNamespacesWithResponse call
-func ParseListAvailableAWSNamespacesResponse(rsp *http.Response) (*ListAvailableAWSNamespacesResponse, error) {
+// ParseListAvailableAWSNamespacesResp parses an HTTP response from a ListAvailableAWSNamespacesWithResponse call
+func ParseListAvailableAWSNamespacesResp(rsp *http.Response) (*ListAvailableAWSNamespacesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAvailableAWSNamespacesResponse{
+	response := &ListAvailableAWSNamespacesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51214,15 +51214,15 @@ func ParseListAvailableAWSNamespacesResponse(rsp *http.Response) (*ListAvailable
 	return response, nil
 }
 
-// ParseDeleteAWSEventBridgeSourceResponse parses an HTTP response from a DeleteAWSEventBridgeSourceWithResponse call
-func ParseDeleteAWSEventBridgeSourceResponse(rsp *http.Response) (*DeleteAWSEventBridgeSourceResponse, error) {
+// ParseDeleteAWSEventBridgeSourceResp parses an HTTP response from a DeleteAWSEventBridgeSourceWithResponse call
+func ParseDeleteAWSEventBridgeSourceResp(rsp *http.Response) (*DeleteAWSEventBridgeSourceResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteAWSEventBridgeSourceResponse{
+	response := &DeleteAWSEventBridgeSourceResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51261,15 +51261,15 @@ func ParseDeleteAWSEventBridgeSourceResponse(rsp *http.Response) (*DeleteAWSEven
 	return response, nil
 }
 
-// ParseListAWSEventBridgeSourcesResponse parses an HTTP response from a ListAWSEventBridgeSourcesWithResponse call
-func ParseListAWSEventBridgeSourcesResponse(rsp *http.Response) (*ListAWSEventBridgeSourcesResponse, error) {
+// ParseListAWSEventBridgeSourcesResp parses an HTTP response from a ListAWSEventBridgeSourcesWithResponse call
+func ParseListAWSEventBridgeSourcesResp(rsp *http.Response) (*ListAWSEventBridgeSourcesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAWSEventBridgeSourcesResponse{
+	response := &ListAWSEventBridgeSourcesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51308,15 +51308,15 @@ func ParseListAWSEventBridgeSourcesResponse(rsp *http.Response) (*ListAWSEventBr
 	return response, nil
 }
 
-// ParseCreateAWSEventBridgeSourceResponse parses an HTTP response from a CreateAWSEventBridgeSourceWithResponse call
-func ParseCreateAWSEventBridgeSourceResponse(rsp *http.Response) (*CreateAWSEventBridgeSourceResponse, error) {
+// ParseCreateAWSEventBridgeSourceResp parses an HTTP response from a CreateAWSEventBridgeSourceWithResponse call
+func ParseCreateAWSEventBridgeSourceResp(rsp *http.Response) (*CreateAWSEventBridgeSourceResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateAWSEventBridgeSourceResponse{
+	response := &CreateAWSEventBridgeSourceResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51355,15 +51355,15 @@ func ParseCreateAWSEventBridgeSourceResponse(rsp *http.Response) (*CreateAWSEven
 	return response, nil
 }
 
-// ParseDeleteAWSTagFilterResponse parses an HTTP response from a DeleteAWSTagFilterWithResponse call
-func ParseDeleteAWSTagFilterResponse(rsp *http.Response) (*DeleteAWSTagFilterResponse, error) {
+// ParseDeleteAWSTagFilterResp parses an HTTP response from a DeleteAWSTagFilterWithResponse call
+func ParseDeleteAWSTagFilterResp(rsp *http.Response) (*DeleteAWSTagFilterResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteAWSTagFilterResponse{
+	response := &DeleteAWSTagFilterResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51402,15 +51402,15 @@ func ParseDeleteAWSTagFilterResponse(rsp *http.Response) (*DeleteAWSTagFilterRes
 	return response, nil
 }
 
-// ParseListAWSTagFiltersResponse parses an HTTP response from a ListAWSTagFiltersWithResponse call
-func ParseListAWSTagFiltersResponse(rsp *http.Response) (*ListAWSTagFiltersResponse, error) {
+// ParseListAWSTagFiltersResp parses an HTTP response from a ListAWSTagFiltersWithResponse call
+func ParseListAWSTagFiltersResp(rsp *http.Response) (*ListAWSTagFiltersResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAWSTagFiltersResponse{
+	response := &ListAWSTagFiltersResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51449,15 +51449,15 @@ func ParseListAWSTagFiltersResponse(rsp *http.Response) (*ListAWSTagFiltersRespo
 	return response, nil
 }
 
-// ParseCreateAWSTagFilterResponse parses an HTTP response from a CreateAWSTagFilterWithResponse call
-func ParseCreateAWSTagFilterResponse(rsp *http.Response) (*CreateAWSTagFilterResponse, error) {
+// ParseCreateAWSTagFilterResp parses an HTTP response from a CreateAWSTagFilterWithResponse call
+func ParseCreateAWSTagFilterResp(rsp *http.Response) (*CreateAWSTagFilterResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateAWSTagFilterResponse{
+	response := &CreateAWSTagFilterResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51496,15 +51496,15 @@ func ParseCreateAWSTagFilterResponse(rsp *http.Response) (*CreateAWSTagFilterRes
 	return response, nil
 }
 
-// ParseCreateNewAWSExternalIDResponse parses an HTTP response from a CreateNewAWSExternalIDWithResponse call
-func ParseCreateNewAWSExternalIDResponse(rsp *http.Response) (*CreateNewAWSExternalIDResponse, error) {
+// ParseCreateNewAWSExternalIDResp parses an HTTP response from a CreateNewAWSExternalIDWithResponse call
+func ParseCreateNewAWSExternalIDResp(rsp *http.Response) (*CreateNewAWSExternalIDResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateNewAWSExternalIDResponse{
+	response := &CreateNewAWSExternalIDResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51543,15 +51543,15 @@ func ParseCreateNewAWSExternalIDResponse(rsp *http.Response) (*CreateNewAWSExter
 	return response, nil
 }
 
-// ParseDeleteAWSLambdaARNResponse parses an HTTP response from a DeleteAWSLambdaARNWithResponse call
-func ParseDeleteAWSLambdaARNResponse(rsp *http.Response) (*DeleteAWSLambdaARNResponse, error) {
+// ParseDeleteAWSLambdaARNResp parses an HTTP response from a DeleteAWSLambdaARNWithResponse call
+func ParseDeleteAWSLambdaARNResp(rsp *http.Response) (*DeleteAWSLambdaARNResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteAWSLambdaARNResponse{
+	response := &DeleteAWSLambdaARNResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51590,15 +51590,15 @@ func ParseDeleteAWSLambdaARNResponse(rsp *http.Response) (*DeleteAWSLambdaARNRes
 	return response, nil
 }
 
-// ParseListAWSLogsIntegrationsResponse parses an HTTP response from a ListAWSLogsIntegrationsWithResponse call
-func ParseListAWSLogsIntegrationsResponse(rsp *http.Response) (*ListAWSLogsIntegrationsResponse, error) {
+// ParseListAWSLogsIntegrationsResp parses an HTTP response from a ListAWSLogsIntegrationsWithResponse call
+func ParseListAWSLogsIntegrationsResp(rsp *http.Response) (*ListAWSLogsIntegrationsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAWSLogsIntegrationsResponse{
+	response := &ListAWSLogsIntegrationsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51637,15 +51637,15 @@ func ParseListAWSLogsIntegrationsResponse(rsp *http.Response) (*ListAWSLogsInteg
 	return response, nil
 }
 
-// ParseCreateAWSLambdaARNResponse parses an HTTP response from a CreateAWSLambdaARNWithResponse call
-func ParseCreateAWSLambdaARNResponse(rsp *http.Response) (*CreateAWSLambdaARNResponse, error) {
+// ParseCreateAWSLambdaARNResp parses an HTTP response from a CreateAWSLambdaARNWithResponse call
+func ParseCreateAWSLambdaARNResp(rsp *http.Response) (*CreateAWSLambdaARNResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateAWSLambdaARNResponse{
+	response := &CreateAWSLambdaARNResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51684,15 +51684,15 @@ func ParseCreateAWSLambdaARNResponse(rsp *http.Response) (*CreateAWSLambdaARNRes
 	return response, nil
 }
 
-// ParseCheckAWSLogsLambdaAsyncResponse parses an HTTP response from a CheckAWSLogsLambdaAsyncWithResponse call
-func ParseCheckAWSLogsLambdaAsyncResponse(rsp *http.Response) (*CheckAWSLogsLambdaAsyncResponse, error) {
+// ParseCheckAWSLogsLambdaAsyncResp parses an HTTP response from a CheckAWSLogsLambdaAsyncWithResponse call
+func ParseCheckAWSLogsLambdaAsyncResp(rsp *http.Response) (*CheckAWSLogsLambdaAsyncResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CheckAWSLogsLambdaAsyncResponse{
+	response := &CheckAWSLogsLambdaAsyncResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51731,15 +51731,15 @@ func ParseCheckAWSLogsLambdaAsyncResponse(rsp *http.Response) (*CheckAWSLogsLamb
 	return response, nil
 }
 
-// ParseListAWSLogsServicesResponse parses an HTTP response from a ListAWSLogsServicesWithResponse call
-func ParseListAWSLogsServicesResponse(rsp *http.Response) (*ListAWSLogsServicesResponse, error) {
+// ParseListAWSLogsServicesResp parses an HTTP response from a ListAWSLogsServicesWithResponse call
+func ParseListAWSLogsServicesResp(rsp *http.Response) (*ListAWSLogsServicesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAWSLogsServicesResponse{
+	response := &ListAWSLogsServicesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51771,15 +51771,15 @@ func ParseListAWSLogsServicesResponse(rsp *http.Response) (*ListAWSLogsServicesR
 	return response, nil
 }
 
-// ParseEnableAWSLogServicesResponse parses an HTTP response from a EnableAWSLogServicesWithResponse call
-func ParseEnableAWSLogServicesResponse(rsp *http.Response) (*EnableAWSLogServicesResponse, error) {
+// ParseEnableAWSLogServicesResp parses an HTTP response from a EnableAWSLogServicesWithResponse call
+func ParseEnableAWSLogServicesResp(rsp *http.Response) (*EnableAWSLogServicesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &EnableAWSLogServicesResponse{
+	response := &EnableAWSLogServicesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51818,15 +51818,15 @@ func ParseEnableAWSLogServicesResponse(rsp *http.Response) (*EnableAWSLogService
 	return response, nil
 }
 
-// ParseCheckAWSLogsServicesAsyncResponse parses an HTTP response from a CheckAWSLogsServicesAsyncWithResponse call
-func ParseCheckAWSLogsServicesAsyncResponse(rsp *http.Response) (*CheckAWSLogsServicesAsyncResponse, error) {
+// ParseCheckAWSLogsServicesAsyncResp parses an HTTP response from a CheckAWSLogsServicesAsyncWithResponse call
+func ParseCheckAWSLogsServicesAsyncResp(rsp *http.Response) (*CheckAWSLogsServicesAsyncResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CheckAWSLogsServicesAsyncResponse{
+	response := &CheckAWSLogsServicesAsyncResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51865,15 +51865,15 @@ func ParseCheckAWSLogsServicesAsyncResponse(rsp *http.Response) (*CheckAWSLogsSe
 	return response, nil
 }
 
-// ParseDeleteAzureIntegrationResponse parses an HTTP response from a DeleteAzureIntegrationWithResponse call
-func ParseDeleteAzureIntegrationResponse(rsp *http.Response) (*DeleteAzureIntegrationResponse, error) {
+// ParseDeleteAzureIntegrationResp parses an HTTP response from a DeleteAzureIntegrationWithResponse call
+func ParseDeleteAzureIntegrationResp(rsp *http.Response) (*DeleteAzureIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteAzureIntegrationResponse{
+	response := &DeleteAzureIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51912,15 +51912,15 @@ func ParseDeleteAzureIntegrationResponse(rsp *http.Response) (*DeleteAzureIntegr
 	return response, nil
 }
 
-// ParseListAzureIntegrationResponse parses an HTTP response from a ListAzureIntegrationWithResponse call
-func ParseListAzureIntegrationResponse(rsp *http.Response) (*ListAzureIntegrationResponse, error) {
+// ParseListAzureIntegrationResp parses an HTTP response from a ListAzureIntegrationWithResponse call
+func ParseListAzureIntegrationResp(rsp *http.Response) (*ListAzureIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListAzureIntegrationResponse{
+	response := &ListAzureIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -51959,15 +51959,15 @@ func ParseListAzureIntegrationResponse(rsp *http.Response) (*ListAzureIntegratio
 	return response, nil
 }
 
-// ParseCreateAzureIntegrationResponse parses an HTTP response from a CreateAzureIntegrationWithResponse call
-func ParseCreateAzureIntegrationResponse(rsp *http.Response) (*CreateAzureIntegrationResponse, error) {
+// ParseCreateAzureIntegrationResp parses an HTTP response from a CreateAzureIntegrationWithResponse call
+func ParseCreateAzureIntegrationResp(rsp *http.Response) (*CreateAzureIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateAzureIntegrationResponse{
+	response := &CreateAzureIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52006,15 +52006,15 @@ func ParseCreateAzureIntegrationResponse(rsp *http.Response) (*CreateAzureIntegr
 	return response, nil
 }
 
-// ParseUpdateAzureIntegrationResponse parses an HTTP response from a UpdateAzureIntegrationWithResponse call
-func ParseUpdateAzureIntegrationResponse(rsp *http.Response) (*UpdateAzureIntegrationResponse, error) {
+// ParseUpdateAzureIntegrationResp parses an HTTP response from a UpdateAzureIntegrationWithResponse call
+func ParseUpdateAzureIntegrationResp(rsp *http.Response) (*UpdateAzureIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateAzureIntegrationResponse{
+	response := &UpdateAzureIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52053,15 +52053,15 @@ func ParseUpdateAzureIntegrationResponse(rsp *http.Response) (*UpdateAzureIntegr
 	return response, nil
 }
 
-// ParseUpdateAzureHostFiltersResponse parses an HTTP response from a UpdateAzureHostFiltersWithResponse call
-func ParseUpdateAzureHostFiltersResponse(rsp *http.Response) (*UpdateAzureHostFiltersResponse, error) {
+// ParseUpdateAzureHostFiltersResp parses an HTTP response from a UpdateAzureHostFiltersWithResponse call
+func ParseUpdateAzureHostFiltersResp(rsp *http.Response) (*UpdateAzureHostFiltersResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateAzureHostFiltersResponse{
+	response := &UpdateAzureHostFiltersResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52100,15 +52100,15 @@ func ParseUpdateAzureHostFiltersResponse(rsp *http.Response) (*UpdateAzureHostFi
 	return response, nil
 }
 
-// ParseDeleteGCPIntegrationResponse parses an HTTP response from a DeleteGCPIntegrationWithResponse call
-func ParseDeleteGCPIntegrationResponse(rsp *http.Response) (*DeleteGCPIntegrationResponse, error) {
+// ParseDeleteGCPIntegrationResp parses an HTTP response from a DeleteGCPIntegrationWithResponse call
+func ParseDeleteGCPIntegrationResp(rsp *http.Response) (*DeleteGCPIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteGCPIntegrationResponse{
+	response := &DeleteGCPIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52147,15 +52147,15 @@ func ParseDeleteGCPIntegrationResponse(rsp *http.Response) (*DeleteGCPIntegratio
 	return response, nil
 }
 
-// ParseListGCPIntegrationResponse parses an HTTP response from a ListGCPIntegrationWithResponse call
-func ParseListGCPIntegrationResponse(rsp *http.Response) (*ListGCPIntegrationResponse, error) {
+// ParseListGCPIntegrationResp parses an HTTP response from a ListGCPIntegrationWithResponse call
+func ParseListGCPIntegrationResp(rsp *http.Response) (*ListGCPIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListGCPIntegrationResponse{
+	response := &ListGCPIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52194,15 +52194,15 @@ func ParseListGCPIntegrationResponse(rsp *http.Response) (*ListGCPIntegrationRes
 	return response, nil
 }
 
-// ParseCreateGCPIntegrationResponse parses an HTTP response from a CreateGCPIntegrationWithResponse call
-func ParseCreateGCPIntegrationResponse(rsp *http.Response) (*CreateGCPIntegrationResponse, error) {
+// ParseCreateGCPIntegrationResp parses an HTTP response from a CreateGCPIntegrationWithResponse call
+func ParseCreateGCPIntegrationResp(rsp *http.Response) (*CreateGCPIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateGCPIntegrationResponse{
+	response := &CreateGCPIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52241,15 +52241,15 @@ func ParseCreateGCPIntegrationResponse(rsp *http.Response) (*CreateGCPIntegratio
 	return response, nil
 }
 
-// ParseUpdateGCPIntegrationResponse parses an HTTP response from a UpdateGCPIntegrationWithResponse call
-func ParseUpdateGCPIntegrationResponse(rsp *http.Response) (*UpdateGCPIntegrationResponse, error) {
+// ParseUpdateGCPIntegrationResp parses an HTTP response from a UpdateGCPIntegrationWithResponse call
+func ParseUpdateGCPIntegrationResp(rsp *http.Response) (*UpdateGCPIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateGCPIntegrationResponse{
+	response := &UpdateGCPIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52288,15 +52288,15 @@ func ParseUpdateGCPIntegrationResponse(rsp *http.Response) (*UpdateGCPIntegratio
 	return response, nil
 }
 
-// ParseCreatePagerDutyIntegrationServiceResponse parses an HTTP response from a CreatePagerDutyIntegrationServiceWithResponse call
-func ParseCreatePagerDutyIntegrationServiceResponse(rsp *http.Response) (*CreatePagerDutyIntegrationServiceResponse, error) {
+// ParseCreatePagerDutyIntegrationServiceResp parses an HTTP response from a CreatePagerDutyIntegrationServiceWithResponse call
+func ParseCreatePagerDutyIntegrationServiceResp(rsp *http.Response) (*CreatePagerDutyIntegrationServiceResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreatePagerDutyIntegrationServiceResponse{
+	response := &CreatePagerDutyIntegrationServiceResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52335,15 +52335,15 @@ func ParseCreatePagerDutyIntegrationServiceResponse(rsp *http.Response) (*Create
 	return response, nil
 }
 
-// ParseDeletePagerDutyIntegrationServiceResponse parses an HTTP response from a DeletePagerDutyIntegrationServiceWithResponse call
-func ParseDeletePagerDutyIntegrationServiceResponse(rsp *http.Response) (*DeletePagerDutyIntegrationServiceResponse, error) {
+// ParseDeletePagerDutyIntegrationServiceResp parses an HTTP response from a DeletePagerDutyIntegrationServiceWithResponse call
+func ParseDeletePagerDutyIntegrationServiceResp(rsp *http.Response) (*DeletePagerDutyIntegrationServiceResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeletePagerDutyIntegrationServiceResponse{
+	response := &DeletePagerDutyIntegrationServiceResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52375,15 +52375,15 @@ func ParseDeletePagerDutyIntegrationServiceResponse(rsp *http.Response) (*Delete
 	return response, nil
 }
 
-// ParseGetPagerDutyIntegrationServiceResponse parses an HTTP response from a GetPagerDutyIntegrationServiceWithResponse call
-func ParseGetPagerDutyIntegrationServiceResponse(rsp *http.Response) (*GetPagerDutyIntegrationServiceResponse, error) {
+// ParseGetPagerDutyIntegrationServiceResp parses an HTTP response from a GetPagerDutyIntegrationServiceWithResponse call
+func ParseGetPagerDutyIntegrationServiceResp(rsp *http.Response) (*GetPagerDutyIntegrationServiceResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetPagerDutyIntegrationServiceResponse{
+	response := &GetPagerDutyIntegrationServiceResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52422,15 +52422,15 @@ func ParseGetPagerDutyIntegrationServiceResponse(rsp *http.Response) (*GetPagerD
 	return response, nil
 }
 
-// ParseUpdatePagerDutyIntegrationServiceResponse parses an HTTP response from a UpdatePagerDutyIntegrationServiceWithResponse call
-func ParseUpdatePagerDutyIntegrationServiceResponse(rsp *http.Response) (*UpdatePagerDutyIntegrationServiceResponse, error) {
+// ParseUpdatePagerDutyIntegrationServiceResp parses an HTTP response from a UpdatePagerDutyIntegrationServiceWithResponse call
+func ParseUpdatePagerDutyIntegrationServiceResp(rsp *http.Response) (*UpdatePagerDutyIntegrationServiceResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdatePagerDutyIntegrationServiceResponse{
+	response := &UpdatePagerDutyIntegrationServiceResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52469,15 +52469,15 @@ func ParseUpdatePagerDutyIntegrationServiceResponse(rsp *http.Response) (*Update
 	return response, nil
 }
 
-// ParseGetSlackIntegrationChannelsResponse parses an HTTP response from a GetSlackIntegrationChannelsWithResponse call
-func ParseGetSlackIntegrationChannelsResponse(rsp *http.Response) (*GetSlackIntegrationChannelsResponse, error) {
+// ParseGetSlackIntegrationChannelsResp parses an HTTP response from a GetSlackIntegrationChannelsWithResponse call
+func ParseGetSlackIntegrationChannelsResp(rsp *http.Response) (*GetSlackIntegrationChannelsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSlackIntegrationChannelsResponse{
+	response := &GetSlackIntegrationChannelsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52523,15 +52523,15 @@ func ParseGetSlackIntegrationChannelsResponse(rsp *http.Response) (*GetSlackInte
 	return response, nil
 }
 
-// ParseCreateSlackIntegrationChannelResponse parses an HTTP response from a CreateSlackIntegrationChannelWithResponse call
-func ParseCreateSlackIntegrationChannelResponse(rsp *http.Response) (*CreateSlackIntegrationChannelResponse, error) {
+// ParseCreateSlackIntegrationChannelResp parses an HTTP response from a CreateSlackIntegrationChannelWithResponse call
+func ParseCreateSlackIntegrationChannelResp(rsp *http.Response) (*CreateSlackIntegrationChannelResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateSlackIntegrationChannelResponse{
+	response := &CreateSlackIntegrationChannelResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52577,15 +52577,15 @@ func ParseCreateSlackIntegrationChannelResponse(rsp *http.Response) (*CreateSlac
 	return response, nil
 }
 
-// ParseRemoveSlackIntegrationChannelResponse parses an HTTP response from a RemoveSlackIntegrationChannelWithResponse call
-func ParseRemoveSlackIntegrationChannelResponse(rsp *http.Response) (*RemoveSlackIntegrationChannelResponse, error) {
+// ParseRemoveSlackIntegrationChannelResp parses an HTTP response from a RemoveSlackIntegrationChannelWithResponse call
+func ParseRemoveSlackIntegrationChannelResp(rsp *http.Response) (*RemoveSlackIntegrationChannelResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &RemoveSlackIntegrationChannelResponse{
+	response := &RemoveSlackIntegrationChannelResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52624,69 +52624,15 @@ func ParseRemoveSlackIntegrationChannelResponse(rsp *http.Response) (*RemoveSlac
 	return response, nil
 }
 
-// ParseGetSlackIntegrationChannelResponse parses an HTTP response from a GetSlackIntegrationChannelWithResponse call
-func ParseGetSlackIntegrationChannelResponse(rsp *http.Response) (*GetSlackIntegrationChannelResponse, error) {
+// ParseGetSlackIntegrationChannelResp parses an HTTP response from a GetSlackIntegrationChannelWithResponse call
+func ParseGetSlackIntegrationChannelResp(rsp *http.Response) (*GetSlackIntegrationChannelResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSlackIntegrationChannelResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest SlackIntegrationChannel
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseUpdateSlackIntegrationChannelResponse parses an HTTP response from a UpdateSlackIntegrationChannelWithResponse call
-func ParseUpdateSlackIntegrationChannelResponse(rsp *http.Response) (*UpdateSlackIntegrationChannelResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &UpdateSlackIntegrationChannelResponse{
+	response := &GetSlackIntegrationChannelResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52732,15 +52678,69 @@ func ParseUpdateSlackIntegrationChannelResponse(rsp *http.Response) (*UpdateSlac
 	return response, nil
 }
 
-// ParseCreateWebhooksIntegrationCustomVariableResponse parses an HTTP response from a CreateWebhooksIntegrationCustomVariableWithResponse call
-func ParseCreateWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*CreateWebhooksIntegrationCustomVariableResponse, error) {
+// ParseUpdateSlackIntegrationChannelResp parses an HTTP response from a UpdateSlackIntegrationChannelWithResponse call
+func ParseUpdateSlackIntegrationChannelResp(rsp *http.Response) (*UpdateSlackIntegrationChannelResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateWebhooksIntegrationCustomVariableResponse{
+	response := &UpdateSlackIntegrationChannelResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest SlackIntegrationChannel
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCreateWebhooksIntegrationCustomVariableResp parses an HTTP response from a CreateWebhooksIntegrationCustomVariableWithResponse call
+func ParseCreateWebhooksIntegrationCustomVariableResp(rsp *http.Response) (*CreateWebhooksIntegrationCustomVariableResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CreateWebhooksIntegrationCustomVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52779,15 +52779,15 @@ func ParseCreateWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*
 	return response, nil
 }
 
-// ParseDeleteWebhooksIntegrationCustomVariableResponse parses an HTTP response from a DeleteWebhooksIntegrationCustomVariableWithResponse call
-func ParseDeleteWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*DeleteWebhooksIntegrationCustomVariableResponse, error) {
+// ParseDeleteWebhooksIntegrationCustomVariableResp parses an HTTP response from a DeleteWebhooksIntegrationCustomVariableWithResponse call
+func ParseDeleteWebhooksIntegrationCustomVariableResp(rsp *http.Response) (*DeleteWebhooksIntegrationCustomVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteWebhooksIntegrationCustomVariableResponse{
+	response := &DeleteWebhooksIntegrationCustomVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52819,69 +52819,15 @@ func ParseDeleteWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*
 	return response, nil
 }
 
-// ParseGetWebhooksIntegrationCustomVariableResponse parses an HTTP response from a GetWebhooksIntegrationCustomVariableWithResponse call
-func ParseGetWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*GetWebhooksIntegrationCustomVariableResponse, error) {
+// ParseGetWebhooksIntegrationCustomVariableResp parses an HTTP response from a GetWebhooksIntegrationCustomVariableWithResponse call
+func ParseGetWebhooksIntegrationCustomVariableResp(rsp *http.Response) (*GetWebhooksIntegrationCustomVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetWebhooksIntegrationCustomVariableResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest WebhooksIntegrationCustomVariableResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseUpdateWebhooksIntegrationCustomVariableResponse parses an HTTP response from a UpdateWebhooksIntegrationCustomVariableWithResponse call
-func ParseUpdateWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*UpdateWebhooksIntegrationCustomVariableResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &UpdateWebhooksIntegrationCustomVariableResponse{
+	response := &GetWebhooksIntegrationCustomVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52927,15 +52873,69 @@ func ParseUpdateWebhooksIntegrationCustomVariableResponse(rsp *http.Response) (*
 	return response, nil
 }
 
-// ParseCreateWebhooksIntegrationResponse parses an HTTP response from a CreateWebhooksIntegrationWithResponse call
-func ParseCreateWebhooksIntegrationResponse(rsp *http.Response) (*CreateWebhooksIntegrationResponse, error) {
+// ParseUpdateWebhooksIntegrationCustomVariableResp parses an HTTP response from a UpdateWebhooksIntegrationCustomVariableWithResponse call
+func ParseUpdateWebhooksIntegrationCustomVariableResp(rsp *http.Response) (*UpdateWebhooksIntegrationCustomVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateWebhooksIntegrationResponse{
+	response := &UpdateWebhooksIntegrationCustomVariableResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest WebhooksIntegrationCustomVariableResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseCreateWebhooksIntegrationResp parses an HTTP response from a CreateWebhooksIntegrationWithResponse call
+func ParseCreateWebhooksIntegrationResp(rsp *http.Response) (*CreateWebhooksIntegrationResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &CreateWebhooksIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -52974,15 +52974,15 @@ func ParseCreateWebhooksIntegrationResponse(rsp *http.Response) (*CreateWebhooks
 	return response, nil
 }
 
-// ParseDeleteWebhooksIntegrationResponse parses an HTTP response from a DeleteWebhooksIntegrationWithResponse call
-func ParseDeleteWebhooksIntegrationResponse(rsp *http.Response) (*DeleteWebhooksIntegrationResponse, error) {
+// ParseDeleteWebhooksIntegrationResp parses an HTTP response from a DeleteWebhooksIntegrationWithResponse call
+func ParseDeleteWebhooksIntegrationResp(rsp *http.Response) (*DeleteWebhooksIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteWebhooksIntegrationResponse{
+	response := &DeleteWebhooksIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53014,69 +53014,15 @@ func ParseDeleteWebhooksIntegrationResponse(rsp *http.Response) (*DeleteWebhooks
 	return response, nil
 }
 
-// ParseGetWebhooksIntegrationResponse parses an HTTP response from a GetWebhooksIntegrationWithResponse call
-func ParseGetWebhooksIntegrationResponse(rsp *http.Response) (*GetWebhooksIntegrationResponse, error) {
+// ParseGetWebhooksIntegrationResp parses an HTTP response from a GetWebhooksIntegrationWithResponse call
+func ParseGetWebhooksIntegrationResp(rsp *http.Response) (*GetWebhooksIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetWebhooksIntegrationResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest WebhooksIntegration
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseUpdateWebhooksIntegrationResponse parses an HTTP response from a UpdateWebhooksIntegrationWithResponse call
-func ParseUpdateWebhooksIntegrationResponse(rsp *http.Response) (*UpdateWebhooksIntegrationResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &UpdateWebhooksIntegrationResponse{
+	response := &GetWebhooksIntegrationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53122,15 +53068,69 @@ func ParseUpdateWebhooksIntegrationResponse(rsp *http.Response) (*UpdateWebhooks
 	return response, nil
 }
 
-// ParseListLogsResponse parses an HTTP response from a ListLogsWithResponse call
-func ParseListLogsResponse(rsp *http.Response) (*ListLogsResponse, error) {
+// ParseUpdateWebhooksIntegrationResp parses an HTTP response from a UpdateWebhooksIntegrationWithResponse call
+func ParseUpdateWebhooksIntegrationResp(rsp *http.Response) (*UpdateWebhooksIntegrationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListLogsResponse{
+	response := &UpdateWebhooksIntegrationResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest WebhooksIntegration
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseListLogsResp parses an HTTP response from a ListLogsWithResponse call
+func ParseListLogsResp(rsp *http.Response) (*ListLogsResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &ListLogsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53169,15 +53169,15 @@ func ParseListLogsResponse(rsp *http.Response) (*ListLogsResponse, error) {
 	return response, nil
 }
 
-// ParseGetLogsIndexOrderResponse parses an HTTP response from a GetLogsIndexOrderWithResponse call
-func ParseGetLogsIndexOrderResponse(rsp *http.Response) (*GetLogsIndexOrderResponse, error) {
+// ParseGetLogsIndexOrderResp parses an HTTP response from a GetLogsIndexOrderWithResponse call
+func ParseGetLogsIndexOrderResp(rsp *http.Response) (*GetLogsIndexOrderResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetLogsIndexOrderResponse{
+	response := &GetLogsIndexOrderResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53209,15 +53209,15 @@ func ParseGetLogsIndexOrderResponse(rsp *http.Response) (*GetLogsIndexOrderRespo
 	return response, nil
 }
 
-// ParseUpdateLogsIndexOrderResponse parses an HTTP response from a UpdateLogsIndexOrderWithResponse call
-func ParseUpdateLogsIndexOrderResponse(rsp *http.Response) (*UpdateLogsIndexOrderResponse, error) {
+// ParseUpdateLogsIndexOrderResp parses an HTTP response from a UpdateLogsIndexOrderWithResponse call
+func ParseUpdateLogsIndexOrderResp(rsp *http.Response) (*UpdateLogsIndexOrderResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateLogsIndexOrderResponse{
+	response := &UpdateLogsIndexOrderResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53256,15 +53256,15 @@ func ParseUpdateLogsIndexOrderResponse(rsp *http.Response) (*UpdateLogsIndexOrde
 	return response, nil
 }
 
-// ParseListLogIndexesResponse parses an HTTP response from a ListLogIndexesWithResponse call
-func ParseListLogIndexesResponse(rsp *http.Response) (*ListLogIndexesResponse, error) {
+// ParseListLogIndexesResp parses an HTTP response from a ListLogIndexesWithResponse call
+func ParseListLogIndexesResp(rsp *http.Response) (*ListLogIndexesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListLogIndexesResponse{
+	response := &ListLogIndexesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53296,15 +53296,15 @@ func ParseListLogIndexesResponse(rsp *http.Response) (*ListLogIndexesResponse, e
 	return response, nil
 }
 
-// ParseCreateLogsIndexResponse parses an HTTP response from a CreateLogsIndexWithResponse call
-func ParseCreateLogsIndexResponse(rsp *http.Response) (*CreateLogsIndexResponse, error) {
+// ParseCreateLogsIndexResp parses an HTTP response from a CreateLogsIndexWithResponse call
+func ParseCreateLogsIndexResp(rsp *http.Response) (*CreateLogsIndexResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateLogsIndexResponse{
+	response := &CreateLogsIndexResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53350,15 +53350,15 @@ func ParseCreateLogsIndexResponse(rsp *http.Response) (*CreateLogsIndexResponse,
 	return response, nil
 }
 
-// ParseDeleteLogsIndexResponse parses an HTTP response from a DeleteLogsIndexWithResponse call
-func ParseDeleteLogsIndexResponse(rsp *http.Response) (*DeleteLogsIndexResponse, error) {
+// ParseDeleteLogsIndexResp parses an HTTP response from a DeleteLogsIndexWithResponse call
+func ParseDeleteLogsIndexResp(rsp *http.Response) (*DeleteLogsIndexResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteLogsIndexResponse{
+	response := &DeleteLogsIndexResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53390,15 +53390,15 @@ func ParseDeleteLogsIndexResponse(rsp *http.Response) (*DeleteLogsIndexResponse,
 	return response, nil
 }
 
-// ParseGetLogsIndexResponse parses an HTTP response from a GetLogsIndexWithResponse call
-func ParseGetLogsIndexResponse(rsp *http.Response) (*GetLogsIndexResponse, error) {
+// ParseGetLogsIndexResp parses an HTTP response from a GetLogsIndexWithResponse call
+func ParseGetLogsIndexResp(rsp *http.Response) (*GetLogsIndexResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetLogsIndexResponse{
+	response := &GetLogsIndexResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53437,15 +53437,15 @@ func ParseGetLogsIndexResponse(rsp *http.Response) (*GetLogsIndexResponse, error
 	return response, nil
 }
 
-// ParseUpdateLogsIndexResponse parses an HTTP response from a UpdateLogsIndexWithResponse call
-func ParseUpdateLogsIndexResponse(rsp *http.Response) (*UpdateLogsIndexResponse, error) {
+// ParseUpdateLogsIndexResp parses an HTTP response from a UpdateLogsIndexWithResponse call
+func ParseUpdateLogsIndexResp(rsp *http.Response) (*UpdateLogsIndexResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateLogsIndexResponse{
+	response := &UpdateLogsIndexResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53484,15 +53484,15 @@ func ParseUpdateLogsIndexResponse(rsp *http.Response) (*UpdateLogsIndexResponse,
 	return response, nil
 }
 
-// ParseGetLogsPipelineOrderResponse parses an HTTP response from a GetLogsPipelineOrderWithResponse call
-func ParseGetLogsPipelineOrderResponse(rsp *http.Response) (*GetLogsPipelineOrderResponse, error) {
+// ParseGetLogsPipelineOrderResp parses an HTTP response from a GetLogsPipelineOrderWithResponse call
+func ParseGetLogsPipelineOrderResp(rsp *http.Response) (*GetLogsPipelineOrderResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetLogsPipelineOrderResponse{
+	response := &GetLogsPipelineOrderResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53524,15 +53524,15 @@ func ParseGetLogsPipelineOrderResponse(rsp *http.Response) (*GetLogsPipelineOrde
 	return response, nil
 }
 
-// ParseUpdateLogsPipelineOrderResponse parses an HTTP response from a UpdateLogsPipelineOrderWithResponse call
-func ParseUpdateLogsPipelineOrderResponse(rsp *http.Response) (*UpdateLogsPipelineOrderResponse, error) {
+// ParseUpdateLogsPipelineOrderResp parses an HTTP response from a UpdateLogsPipelineOrderWithResponse call
+func ParseUpdateLogsPipelineOrderResp(rsp *http.Response) (*UpdateLogsPipelineOrderResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateLogsPipelineOrderResponse{
+	response := &UpdateLogsPipelineOrderResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53578,15 +53578,15 @@ func ParseUpdateLogsPipelineOrderResponse(rsp *http.Response) (*UpdateLogsPipeli
 	return response, nil
 }
 
-// ParseListLogsPipelinesResponse parses an HTTP response from a ListLogsPipelinesWithResponse call
-func ParseListLogsPipelinesResponse(rsp *http.Response) (*ListLogsPipelinesResponse, error) {
+// ParseListLogsPipelinesResp parses an HTTP response from a ListLogsPipelinesWithResponse call
+func ParseListLogsPipelinesResp(rsp *http.Response) (*ListLogsPipelinesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListLogsPipelinesResponse{
+	response := &ListLogsPipelinesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53618,15 +53618,15 @@ func ParseListLogsPipelinesResponse(rsp *http.Response) (*ListLogsPipelinesRespo
 	return response, nil
 }
 
-// ParseCreateLogsPipelineResponse parses an HTTP response from a CreateLogsPipelineWithResponse call
-func ParseCreateLogsPipelineResponse(rsp *http.Response) (*CreateLogsPipelineResponse, error) {
+// ParseCreateLogsPipelineResp parses an HTTP response from a CreateLogsPipelineWithResponse call
+func ParseCreateLogsPipelineResp(rsp *http.Response) (*CreateLogsPipelineResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateLogsPipelineResponse{
+	response := &CreateLogsPipelineResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53665,15 +53665,15 @@ func ParseCreateLogsPipelineResponse(rsp *http.Response) (*CreateLogsPipelineRes
 	return response, nil
 }
 
-// ParseDeleteLogsPipelineResponse parses an HTTP response from a DeleteLogsPipelineWithResponse call
-func ParseDeleteLogsPipelineResponse(rsp *http.Response) (*DeleteLogsPipelineResponse, error) {
+// ParseDeleteLogsPipelineResp parses an HTTP response from a DeleteLogsPipelineWithResponse call
+func ParseDeleteLogsPipelineResp(rsp *http.Response) (*DeleteLogsPipelineResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteLogsPipelineResponse{
+	response := &DeleteLogsPipelineResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53705,62 +53705,15 @@ func ParseDeleteLogsPipelineResponse(rsp *http.Response) (*DeleteLogsPipelineRes
 	return response, nil
 }
 
-// ParseGetLogsPipelineResponse parses an HTTP response from a GetLogsPipelineWithResponse call
-func ParseGetLogsPipelineResponse(rsp *http.Response) (*GetLogsPipelineResponse, error) {
+// ParseGetLogsPipelineResp parses an HTTP response from a GetLogsPipelineWithResponse call
+func ParseGetLogsPipelineResp(rsp *http.Response) (*GetLogsPipelineResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetLogsPipelineResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest LogsPipeline
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest LogsAPIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON403 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseUpdateLogsPipelineResponse parses an HTTP response from a UpdateLogsPipelineWithResponse call
-func ParseUpdateLogsPipelineResponse(rsp *http.Response) (*UpdateLogsPipelineResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &UpdateLogsPipelineResponse{
+	response := &GetLogsPipelineResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53799,15 +53752,62 @@ func ParseUpdateLogsPipelineResponse(rsp *http.Response) (*UpdateLogsPipelineRes
 	return response, nil
 }
 
-// ParseListActiveMetricsResponse parses an HTTP response from a ListActiveMetricsWithResponse call
-func ParseListActiveMetricsResponse(rsp *http.Response) (*ListActiveMetricsResponse, error) {
+// ParseUpdateLogsPipelineResp parses an HTTP response from a UpdateLogsPipelineWithResponse call
+func ParseUpdateLogsPipelineResp(rsp *http.Response) (*UpdateLogsPipelineResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListActiveMetricsResponse{
+	response := &UpdateLogsPipelineResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest LogsPipeline
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest LogsAPIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseListActiveMetricsResp parses an HTTP response from a ListActiveMetricsWithResponse call
+func ParseListActiveMetricsResp(rsp *http.Response) (*ListActiveMetricsResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &ListActiveMetricsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53846,15 +53846,15 @@ func ParseListActiveMetricsResponse(rsp *http.Response) (*ListActiveMetricsRespo
 	return response, nil
 }
 
-// ParseGetMetricMetadataResponse parses an HTTP response from a GetMetricMetadataWithResponse call
-func ParseGetMetricMetadataResponse(rsp *http.Response) (*GetMetricMetadataResponse, error) {
+// ParseGetMetricMetadataResp parses an HTTP response from a GetMetricMetadataWithResponse call
+func ParseGetMetricMetadataResp(rsp *http.Response) (*GetMetricMetadataResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetMetricMetadataResponse{
+	response := &GetMetricMetadataResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53893,15 +53893,15 @@ func ParseGetMetricMetadataResponse(rsp *http.Response) (*GetMetricMetadataRespo
 	return response, nil
 }
 
-// ParseUpdateMetricMetadataResponse parses an HTTP response from a UpdateMetricMetadataWithResponse call
-func ParseUpdateMetricMetadataResponse(rsp *http.Response) (*UpdateMetricMetadataResponse, error) {
+// ParseUpdateMetricMetadataResp parses an HTTP response from a UpdateMetricMetadataWithResponse call
+func ParseUpdateMetricMetadataResp(rsp *http.Response) (*UpdateMetricMetadataResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateMetricMetadataResponse{
+	response := &UpdateMetricMetadataResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53947,15 +53947,15 @@ func ParseUpdateMetricMetadataResponse(rsp *http.Response) (*UpdateMetricMetadat
 	return response, nil
 }
 
-// ParseListMonitorsResponse parses an HTTP response from a ListMonitorsWithResponse call
-func ParseListMonitorsResponse(rsp *http.Response) (*ListMonitorsResponse, error) {
+// ParseListMonitorsResp parses an HTTP response from a ListMonitorsWithResponse call
+func ParseListMonitorsResp(rsp *http.Response) (*ListMonitorsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListMonitorsResponse{
+	response := &ListMonitorsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -53994,15 +53994,15 @@ func ParseListMonitorsResponse(rsp *http.Response) (*ListMonitorsResponse, error
 	return response, nil
 }
 
-// ParseCreateMonitorResponse parses an HTTP response from a CreateMonitorWithResponse call
-func ParseCreateMonitorResponse(rsp *http.Response) (*CreateMonitorResponse, error) {
+// ParseCreateMonitorResp parses an HTTP response from a CreateMonitorWithResponse call
+func ParseCreateMonitorResp(rsp *http.Response) (*CreateMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateMonitorResponse{
+	response := &CreateMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54041,15 +54041,15 @@ func ParseCreateMonitorResponse(rsp *http.Response) (*CreateMonitorResponse, err
 	return response, nil
 }
 
-// ParseCheckCanDeleteMonitorResponse parses an HTTP response from a CheckCanDeleteMonitorWithResponse call
-func ParseCheckCanDeleteMonitorResponse(rsp *http.Response) (*CheckCanDeleteMonitorHTTPResponse, error) {
+// ParseCheckCanDeleteMonitorResp parses an HTTP response from a CheckCanDeleteMonitorWithResponse call
+func ParseCheckCanDeleteMonitorResp(rsp *http.Response) (*CheckCanDeleteMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CheckCanDeleteMonitorHTTPResponse{
+	response := &CheckCanDeleteMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54095,15 +54095,15 @@ func ParseCheckCanDeleteMonitorResponse(rsp *http.Response) (*CheckCanDeleteMoni
 	return response, nil
 }
 
-// ParseSearchMonitorGroupsResponse parses an HTTP response from a SearchMonitorGroupsWithResponse call
-func ParseSearchMonitorGroupsResponse(rsp *http.Response) (*SearchMonitorGroupsResponse, error) {
+// ParseSearchMonitorGroupsResp parses an HTTP response from a SearchMonitorGroupsWithResponse call
+func ParseSearchMonitorGroupsResp(rsp *http.Response) (*SearchMonitorGroupsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SearchMonitorGroupsResponse{
+	response := &SearchMonitorGroupsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54142,15 +54142,15 @@ func ParseSearchMonitorGroupsResponse(rsp *http.Response) (*SearchMonitorGroupsR
 	return response, nil
 }
 
-// ParseSearchMonitorsResponse parses an HTTP response from a SearchMonitorsWithResponse call
-func ParseSearchMonitorsResponse(rsp *http.Response) (*SearchMonitorsResponse, error) {
+// ParseSearchMonitorsResp parses an HTTP response from a SearchMonitorsWithResponse call
+func ParseSearchMonitorsResp(rsp *http.Response) (*SearchMonitorsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SearchMonitorsResponse{
+	response := &SearchMonitorsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54189,15 +54189,15 @@ func ParseSearchMonitorsResponse(rsp *http.Response) (*SearchMonitorsResponse, e
 	return response, nil
 }
 
-// ParseValidateMonitorResponse parses an HTTP response from a ValidateMonitorWithResponse call
-func ParseValidateMonitorResponse(rsp *http.Response) (*ValidateMonitorResponse, error) {
+// ParseValidateMonitorResp parses an HTTP response from a ValidateMonitorWithResponse call
+func ParseValidateMonitorResp(rsp *http.Response) (*ValidateMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ValidateMonitorResponse{
+	response := &ValidateMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54236,15 +54236,15 @@ func ParseValidateMonitorResponse(rsp *http.Response) (*ValidateMonitorResponse,
 	return response, nil
 }
 
-// ParseDeleteMonitorResponse parses an HTTP response from a DeleteMonitorWithResponse call
-func ParseDeleteMonitorResponse(rsp *http.Response) (*DeleteMonitorResponse, error) {
+// ParseDeleteMonitorResp parses an HTTP response from a DeleteMonitorWithResponse call
+func ParseDeleteMonitorResp(rsp *http.Response) (*DeleteMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteMonitorResponse{
+	response := &DeleteMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54297,15 +54297,15 @@ func ParseDeleteMonitorResponse(rsp *http.Response) (*DeleteMonitorResponse, err
 	return response, nil
 }
 
-// ParseGetMonitorResponse parses an HTTP response from a GetMonitorWithResponse call
-func ParseGetMonitorResponse(rsp *http.Response) (*GetMonitorResponse, error) {
+// ParseGetMonitorResp parses an HTTP response from a GetMonitorWithResponse call
+func ParseGetMonitorResp(rsp *http.Response) (*GetMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetMonitorResponse{
+	response := &GetMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54351,15 +54351,15 @@ func ParseGetMonitorResponse(rsp *http.Response) (*GetMonitorResponse, error) {
 	return response, nil
 }
 
-// ParseUpdateMonitorResponse parses an HTTP response from a UpdateMonitorWithResponse call
-func ParseUpdateMonitorResponse(rsp *http.Response) (*UpdateMonitorResponse, error) {
+// ParseUpdateMonitorResp parses an HTTP response from a UpdateMonitorWithResponse call
+func ParseUpdateMonitorResp(rsp *http.Response) (*UpdateMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateMonitorResponse{
+	response := &UpdateMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54412,15 +54412,15 @@ func ParseUpdateMonitorResponse(rsp *http.Response) (*UpdateMonitorResponse, err
 	return response, nil
 }
 
-// ParseListMonitorDowntimesResponse parses an HTTP response from a ListMonitorDowntimesWithResponse call
-func ParseListMonitorDowntimesResponse(rsp *http.Response) (*ListMonitorDowntimesResponse, error) {
+// ParseListMonitorDowntimesResp parses an HTTP response from a ListMonitorDowntimesWithResponse call
+func ParseListMonitorDowntimesResp(rsp *http.Response) (*ListMonitorDowntimesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListMonitorDowntimesResponse{
+	response := &ListMonitorDowntimesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54459,15 +54459,15 @@ func ParseListMonitorDowntimesResponse(rsp *http.Response) (*ListMonitorDowntime
 	return response, nil
 }
 
-// ParseValidateExistingMonitorResponse parses an HTTP response from a ValidateExistingMonitorWithResponse call
-func ParseValidateExistingMonitorResponse(rsp *http.Response) (*ValidateExistingMonitorResponse, error) {
+// ParseValidateExistingMonitorResp parses an HTTP response from a ValidateExistingMonitorWithResponse call
+func ParseValidateExistingMonitorResp(rsp *http.Response) (*ValidateExistingMonitorResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ValidateExistingMonitorResponse{
+	response := &ValidateExistingMonitorResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54506,15 +54506,15 @@ func ParseValidateExistingMonitorResponse(rsp *http.Response) (*ValidateExisting
 	return response, nil
 }
 
-// ParseGetMonthlyCustomReportsResponse parses an HTTP response from a GetMonthlyCustomReportsWithResponse call
-func ParseGetMonthlyCustomReportsResponse(rsp *http.Response) (*GetMonthlyCustomReportsResponse, error) {
+// ParseGetMonthlyCustomReportsResp parses an HTTP response from a GetMonthlyCustomReportsWithResponse call
+func ParseGetMonthlyCustomReportsResp(rsp *http.Response) (*GetMonthlyCustomReportsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetMonthlyCustomReportsResponse{
+	response := &GetMonthlyCustomReportsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54546,15 +54546,15 @@ func ParseGetMonthlyCustomReportsResponse(rsp *http.Response) (*GetMonthlyCustom
 	return response, nil
 }
 
-// ParseGetSpecifiedMonthlyCustomReportsResponse parses an HTTP response from a GetSpecifiedMonthlyCustomReportsWithResponse call
-func ParseGetSpecifiedMonthlyCustomReportsResponse(rsp *http.Response) (*GetSpecifiedMonthlyCustomReportsResponse, error) {
+// ParseGetSpecifiedMonthlyCustomReportsResp parses an HTTP response from a GetSpecifiedMonthlyCustomReportsWithResponse call
+func ParseGetSpecifiedMonthlyCustomReportsResp(rsp *http.Response) (*GetSpecifiedMonthlyCustomReportsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSpecifiedMonthlyCustomReportsResponse{
+	response := &GetSpecifiedMonthlyCustomReportsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54600,15 +54600,15 @@ func ParseGetSpecifiedMonthlyCustomReportsResponse(rsp *http.Response) (*GetSpec
 	return response, nil
 }
 
-// ParseListNotebooksResponse parses an HTTP response from a ListNotebooksWithResponse call
-func ParseListNotebooksResponse(rsp *http.Response) (*ListNotebooksResponse, error) {
+// ParseListNotebooksResp parses an HTTP response from a ListNotebooksWithResponse call
+func ParseListNotebooksResp(rsp *http.Response) (*ListNotebooksResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListNotebooksResponse{
+	response := &ListNotebooksResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54647,15 +54647,15 @@ func ParseListNotebooksResponse(rsp *http.Response) (*ListNotebooksResponse, err
 	return response, nil
 }
 
-// ParseCreateNotebookResponse parses an HTTP response from a CreateNotebookWithResponse call
-func ParseCreateNotebookResponse(rsp *http.Response) (*CreateNotebookResponse, error) {
+// ParseCreateNotebookResp parses an HTTP response from a CreateNotebookWithResponse call
+func ParseCreateNotebookResp(rsp *http.Response) (*CreateNotebookResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateNotebookResponse{
+	response := &CreateNotebookResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54694,15 +54694,15 @@ func ParseCreateNotebookResponse(rsp *http.Response) (*CreateNotebookResponse, e
 	return response, nil
 }
 
-// ParseDeleteNotebookResponse parses an HTTP response from a DeleteNotebookWithResponse call
-func ParseDeleteNotebookResponse(rsp *http.Response) (*DeleteNotebookResponse, error) {
+// ParseDeleteNotebookResp parses an HTTP response from a DeleteNotebookWithResponse call
+func ParseDeleteNotebookResp(rsp *http.Response) (*DeleteNotebookResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteNotebookResponse{
+	response := &DeleteNotebookResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54741,15 +54741,15 @@ func ParseDeleteNotebookResponse(rsp *http.Response) (*DeleteNotebookResponse, e
 	return response, nil
 }
 
-// ParseGetNotebookResponse parses an HTTP response from a GetNotebookWithResponse call
-func ParseGetNotebookResponse(rsp *http.Response) (*GetNotebookResponse, error) {
+// ParseGetNotebookResp parses an HTTP response from a GetNotebookWithResponse call
+func ParseGetNotebookResp(rsp *http.Response) (*GetNotebookResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetNotebookResponse{
+	response := &GetNotebookResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54795,15 +54795,15 @@ func ParseGetNotebookResponse(rsp *http.Response) (*GetNotebookResponse, error) 
 	return response, nil
 }
 
-// ParseUpdateNotebookResponse parses an HTTP response from a UpdateNotebookWithResponse call
-func ParseUpdateNotebookResponse(rsp *http.Response) (*UpdateNotebookResponse, error) {
+// ParseUpdateNotebookResp parses an HTTP response from a UpdateNotebookWithResponse call
+func ParseUpdateNotebookResp(rsp *http.Response) (*UpdateNotebookResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateNotebookResponse{
+	response := &UpdateNotebookResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54856,15 +54856,15 @@ func ParseUpdateNotebookResponse(rsp *http.Response) (*UpdateNotebookResponse, e
 	return response, nil
 }
 
-// ParseListOrgsResponse parses an HTTP response from a ListOrgsWithResponse call
-func ParseListOrgsResponse(rsp *http.Response) (*ListOrgsResponse, error) {
+// ParseListOrgsResp parses an HTTP response from a ListOrgsWithResponse call
+func ParseListOrgsResp(rsp *http.Response) (*ListOrgsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListOrgsResponse{
+	response := &ListOrgsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54896,15 +54896,15 @@ func ParseListOrgsResponse(rsp *http.Response) (*ListOrgsResponse, error) {
 	return response, nil
 }
 
-// ParseCreateChildOrgResponse parses an HTTP response from a CreateChildOrgWithResponse call
-func ParseCreateChildOrgResponse(rsp *http.Response) (*CreateChildOrgResponse, error) {
+// ParseCreateChildOrgResp parses an HTTP response from a CreateChildOrgWithResponse call
+func ParseCreateChildOrgResp(rsp *http.Response) (*CreateChildOrgResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateChildOrgResponse{
+	response := &CreateChildOrgResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54943,15 +54943,15 @@ func ParseCreateChildOrgResponse(rsp *http.Response) (*CreateChildOrgResponse, e
 	return response, nil
 }
 
-// ParseGetOrgResponse parses an HTTP response from a GetOrgWithResponse call
-func ParseGetOrgResponse(rsp *http.Response) (*GetOrgResponse, error) {
+// ParseGetOrgResp parses an HTTP response from a GetOrgWithResponse call
+func ParseGetOrgResp(rsp *http.Response) (*GetOrgResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetOrgResponse{
+	response := &GetOrgResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -54990,15 +54990,15 @@ func ParseGetOrgResponse(rsp *http.Response) (*GetOrgResponse, error) {
 	return response, nil
 }
 
-// ParseUpdateOrgResponse parses an HTTP response from a UpdateOrgWithResponse call
-func ParseUpdateOrgResponse(rsp *http.Response) (*UpdateOrgResponse, error) {
+// ParseUpdateOrgResp parses an HTTP response from a UpdateOrgWithResponse call
+func ParseUpdateOrgResp(rsp *http.Response) (*UpdateOrgResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateOrgResponse{
+	response := &UpdateOrgResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55037,15 +55037,15 @@ func ParseUpdateOrgResponse(rsp *http.Response) (*UpdateOrgResponse, error) {
 	return response, nil
 }
 
-// ParseDowngradeOrgResponse parses an HTTP response from a DowngradeOrgWithResponse call
-func ParseDowngradeOrgResponse(rsp *http.Response) (*DowngradeOrgResponse, error) {
+// ParseDowngradeOrgResp parses an HTTP response from a DowngradeOrgWithResponse call
+func ParseDowngradeOrgResp(rsp *http.Response) (*DowngradeOrgResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DowngradeOrgResponse{
+	response := &DowngradeOrgResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55084,15 +55084,15 @@ func ParseDowngradeOrgResponse(rsp *http.Response) (*DowngradeOrgResponse, error
 	return response, nil
 }
 
-// ParseUploadIdPForOrgResponse parses an HTTP response from a UploadIdPForOrgWithResponse call
-func ParseUploadIdPForOrgResponse(rsp *http.Response) (*UploadIdPForOrgResponse, error) {
+// ParseUploadIdPForOrgResp parses an HTTP response from a UploadIdPForOrgWithResponse call
+func ParseUploadIdPForOrgResp(rsp *http.Response) (*UploadIdPForOrgResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UploadIdPForOrgResponse{
+	response := &UploadIdPForOrgResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55138,15 +55138,15 @@ func ParseUploadIdPForOrgResponse(rsp *http.Response) (*UploadIdPForOrgResponse,
 	return response, nil
 }
 
-// ParseQueryMetricsResponse parses an HTTP response from a QueryMetricsWithResponse call
-func ParseQueryMetricsResponse(rsp *http.Response) (*QueryMetricsResponse, error) {
+// ParseQueryMetricsResp parses an HTTP response from a QueryMetricsWithResponse call
+func ParseQueryMetricsResp(rsp *http.Response) (*QueryMetricsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &QueryMetricsResponse{
+	response := &QueryMetricsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55185,15 +55185,15 @@ func ParseQueryMetricsResponse(rsp *http.Response) (*QueryMetricsResponse, error
 	return response, nil
 }
 
-// ParseListMetricsResponse parses an HTTP response from a ListMetricsWithResponse call
-func ParseListMetricsResponse(rsp *http.Response) (*ListMetricsResponse, error) {
+// ParseListMetricsResp parses an HTTP response from a ListMetricsWithResponse call
+func ParseListMetricsResp(rsp *http.Response) (*ListMetricsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListMetricsResponse{
+	response := &ListMetricsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55232,15 +55232,15 @@ func ParseListMetricsResponse(rsp *http.Response) (*ListMetricsResponse, error) 
 	return response, nil
 }
 
-// ParseAddSecurityMonitoringSignalToIncidentResponse parses an HTTP response from a AddSecurityMonitoringSignalToIncidentWithResponse call
-func ParseAddSecurityMonitoringSignalToIncidentResponse(rsp *http.Response) (*AddSecurityMonitoringSignalToIncidentResponse, error) {
+// ParseAddSecurityMonitoringSignalToIncidentResp parses an HTTP response from a AddSecurityMonitoringSignalToIncidentWithResponse call
+func ParseAddSecurityMonitoringSignalToIncidentResp(rsp *http.Response) (*AddSecurityMonitoringSignalToIncidentResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &AddSecurityMonitoringSignalToIncidentResponse{
+	response := &AddSecurityMonitoringSignalToIncidentResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55286,15 +55286,15 @@ func ParseAddSecurityMonitoringSignalToIncidentResponse(rsp *http.Response) (*Ad
 	return response, nil
 }
 
-// ParseEditSecurityMonitoringSignalAssigneeResponse parses an HTTP response from a EditSecurityMonitoringSignalAssigneeWithResponse call
-func ParseEditSecurityMonitoringSignalAssigneeResponse(rsp *http.Response) (*EditSecurityMonitoringSignalAssigneeResponse, error) {
+// ParseEditSecurityMonitoringSignalAssigneeResp parses an HTTP response from a EditSecurityMonitoringSignalAssigneeWithResponse call
+func ParseEditSecurityMonitoringSignalAssigneeResp(rsp *http.Response) (*EditSecurityMonitoringSignalAssigneeResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &EditSecurityMonitoringSignalAssigneeResponse{
+	response := &EditSecurityMonitoringSignalAssigneeResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55340,15 +55340,15 @@ func ParseEditSecurityMonitoringSignalAssigneeResponse(rsp *http.Response) (*Edi
 	return response, nil
 }
 
-// ParseEditSecurityMonitoringSignalStateResponse parses an HTTP response from a EditSecurityMonitoringSignalStateWithResponse call
-func ParseEditSecurityMonitoringSignalStateResponse(rsp *http.Response) (*EditSecurityMonitoringSignalStateResponse, error) {
+// ParseEditSecurityMonitoringSignalStateResp parses an HTTP response from a EditSecurityMonitoringSignalStateWithResponse call
+func ParseEditSecurityMonitoringSignalStateResp(rsp *http.Response) (*EditSecurityMonitoringSignalStateResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &EditSecurityMonitoringSignalStateResponse{
+	response := &EditSecurityMonitoringSignalStateResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55394,15 +55394,15 @@ func ParseEditSecurityMonitoringSignalStateResponse(rsp *http.Response) (*EditSe
 	return response, nil
 }
 
-// ParseSubmitMetricsResponse parses an HTTP response from a SubmitMetricsWithResponse call
-func ParseSubmitMetricsResponse(rsp *http.Response) (*SubmitMetricsResponse, error) {
+// ParseSubmitMetricsResp parses an HTTP response from a SubmitMetricsWithResponse call
+func ParseSubmitMetricsResp(rsp *http.Response) (*SubmitMetricsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SubmitMetricsResponse{
+	response := &SubmitMetricsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55420,15 +55420,15 @@ func ParseSubmitMetricsResponse(rsp *http.Response) (*SubmitMetricsResponse, err
 	return response, nil
 }
 
-// ParseListSLOsResponse parses an HTTP response from a ListSLOsWithResponse call
-func ParseListSLOsResponse(rsp *http.Response) (*ListSLOsResponse, error) {
+// ParseListSLOsResp parses an HTTP response from a ListSLOsWithResponse call
+func ParseListSLOsResp(rsp *http.Response) (*ListSLOsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListSLOsResponse{
+	response := &ListSLOsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55474,15 +55474,15 @@ func ParseListSLOsResponse(rsp *http.Response) (*ListSLOsResponse, error) {
 	return response, nil
 }
 
-// ParseCreateSLOResponse parses an HTTP response from a CreateSLOWithResponse call
-func ParseCreateSLOResponse(rsp *http.Response) (*CreateSLOResponse, error) {
+// ParseCreateSLOResp parses an HTTP response from a CreateSLOWithResponse call
+func ParseCreateSLOResp(rsp *http.Response) (*CreateSLOResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateSLOResponse{
+	response := &CreateSLOResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55521,15 +55521,15 @@ func ParseCreateSLOResponse(rsp *http.Response) (*CreateSLOResponse, error) {
 	return response, nil
 }
 
-// ParseDeleteSLOTimeframeInBulkResponse parses an HTTP response from a DeleteSLOTimeframeInBulkWithResponse call
-func ParseDeleteSLOTimeframeInBulkResponse(rsp *http.Response) (*DeleteSLOTimeframeInBulkResponse, error) {
+// ParseDeleteSLOTimeframeInBulkResp parses an HTTP response from a DeleteSLOTimeframeInBulkWithResponse call
+func ParseDeleteSLOTimeframeInBulkResp(rsp *http.Response) (*DeleteSLOTimeframeInBulkResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteSLOTimeframeInBulkResponse{
+	response := &DeleteSLOTimeframeInBulkResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55568,15 +55568,15 @@ func ParseDeleteSLOTimeframeInBulkResponse(rsp *http.Response) (*DeleteSLOTimefr
 	return response, nil
 }
 
-// ParseCheckCanDeleteSLOResponse parses an HTTP response from a CheckCanDeleteSLOWithResponse call
-func ParseCheckCanDeleteSLOResponse(rsp *http.Response) (*CheckCanDeleteSLOHTTPResponse, error) {
+// ParseCheckCanDeleteSLOResp parses an HTTP response from a CheckCanDeleteSLOWithResponse call
+func ParseCheckCanDeleteSLOResp(rsp *http.Response) (*CheckCanDeleteSLOResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CheckCanDeleteSLOHTTPResponse{
+	response := &CheckCanDeleteSLOResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55622,15 +55622,15 @@ func ParseCheckCanDeleteSLOResponse(rsp *http.Response) (*CheckCanDeleteSLOHTTPR
 	return response, nil
 }
 
-// ParseListSLOCorrectionResponse parses an HTTP response from a ListSLOCorrectionWithResponse call
-func ParseListSLOCorrectionResponse(rsp *http.Response) (*ListSLOCorrectionResponse, error) {
+// ParseListSLOCorrectionResp parses an HTTP response from a ListSLOCorrectionWithResponse call
+func ParseListSLOCorrectionResp(rsp *http.Response) (*ListSLOCorrectionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListSLOCorrectionResponse{
+	response := &ListSLOCorrectionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55662,15 +55662,15 @@ func ParseListSLOCorrectionResponse(rsp *http.Response) (*ListSLOCorrectionRespo
 	return response, nil
 }
 
-// ParseCreateSLOCorrectionResponse parses an HTTP response from a CreateSLOCorrectionWithResponse call
-func ParseCreateSLOCorrectionResponse(rsp *http.Response) (*CreateSLOCorrectionResponse, error) {
+// ParseCreateSLOCorrectionResp parses an HTTP response from a CreateSLOCorrectionWithResponse call
+func ParseCreateSLOCorrectionResp(rsp *http.Response) (*CreateSLOCorrectionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateSLOCorrectionResponse{
+	response := &CreateSLOCorrectionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55716,15 +55716,15 @@ func ParseCreateSLOCorrectionResponse(rsp *http.Response) (*CreateSLOCorrectionR
 	return response, nil
 }
 
-// ParseDeleteSLOCorrectionResponse parses an HTTP response from a DeleteSLOCorrectionWithResponse call
-func ParseDeleteSLOCorrectionResponse(rsp *http.Response) (*DeleteSLOCorrectionResponse, error) {
+// ParseDeleteSLOCorrectionResp parses an HTTP response from a DeleteSLOCorrectionWithResponse call
+func ParseDeleteSLOCorrectionResp(rsp *http.Response) (*DeleteSLOCorrectionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteSLOCorrectionResponse{
+	response := &DeleteSLOCorrectionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55756,15 +55756,15 @@ func ParseDeleteSLOCorrectionResponse(rsp *http.Response) (*DeleteSLOCorrectionR
 	return response, nil
 }
 
-// ParseGetSLOCorrectionResponse parses an HTTP response from a GetSLOCorrectionWithResponse call
-func ParseGetSLOCorrectionResponse(rsp *http.Response) (*GetSLOCorrectionResponse, error) {
+// ParseGetSLOCorrectionResp parses an HTTP response from a GetSLOCorrectionWithResponse call
+func ParseGetSLOCorrectionResp(rsp *http.Response) (*GetSLOCorrectionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSLOCorrectionResponse{
+	response := &GetSLOCorrectionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55803,15 +55803,15 @@ func ParseGetSLOCorrectionResponse(rsp *http.Response) (*GetSLOCorrectionRespons
 	return response, nil
 }
 
-// ParseUpdateSLOCorrectionResponse parses an HTTP response from a UpdateSLOCorrectionWithResponse call
-func ParseUpdateSLOCorrectionResponse(rsp *http.Response) (*UpdateSLOCorrectionResponse, error) {
+// ParseUpdateSLOCorrectionResp parses an HTTP response from a UpdateSLOCorrectionWithResponse call
+func ParseUpdateSLOCorrectionResp(rsp *http.Response) (*UpdateSLOCorrectionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateSLOCorrectionResponse{
+	response := &UpdateSLOCorrectionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55857,15 +55857,15 @@ func ParseUpdateSLOCorrectionResponse(rsp *http.Response) (*UpdateSLOCorrectionR
 	return response, nil
 }
 
-// ParseSearchSLOResponse parses an HTTP response from a SearchSLOWithResponse call
-func ParseSearchSLOResponse(rsp *http.Response) (*SearchSLOHTTPResponse, error) {
+// ParseSearchSLOResp parses an HTTP response from a SearchSLOWithResponse call
+func ParseSearchSLOResp(rsp *http.Response) (*SearchSLOResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SearchSLOHTTPResponse{
+	response := &SearchSLOResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55904,15 +55904,15 @@ func ParseSearchSLOResponse(rsp *http.Response) (*SearchSLOHTTPResponse, error) 
 	return response, nil
 }
 
-// ParseDeleteSLOResponse parses an HTTP response from a DeleteSLOWithResponse call
-func ParseDeleteSLOResponse(rsp *http.Response) (*DeleteSLOResponse, error) {
+// ParseDeleteSLOResp parses an HTTP response from a DeleteSLOWithResponse call
+func ParseDeleteSLOResp(rsp *http.Response) (*DeleteSLOResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteSLOResponse{
+	response := &DeleteSLOResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -55958,15 +55958,15 @@ func ParseDeleteSLOResponse(rsp *http.Response) (*DeleteSLOResponse, error) {
 	return response, nil
 }
 
-// ParseGetSLOResponse parses an HTTP response from a GetSLOWithResponse call
-func ParseGetSLOResponse(rsp *http.Response) (*GetSLOResponse, error) {
+// ParseGetSLOResp parses an HTTP response from a GetSLOWithResponse call
+func ParseGetSLOResp(rsp *http.Response) (*GetSLOResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSLOResponse{
+	response := &GetSLOResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56005,15 +56005,15 @@ func ParseGetSLOResponse(rsp *http.Response) (*GetSLOResponse, error) {
 	return response, nil
 }
 
-// ParseUpdateSLOResponse parses an HTTP response from a UpdateSLOWithResponse call
-func ParseUpdateSLOResponse(rsp *http.Response) (*UpdateSLOResponse, error) {
+// ParseUpdateSLOResp parses an HTTP response from a UpdateSLOWithResponse call
+func ParseUpdateSLOResp(rsp *http.Response) (*UpdateSLOResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateSLOResponse{
+	response := &UpdateSLOResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56059,15 +56059,15 @@ func ParseUpdateSLOResponse(rsp *http.Response) (*UpdateSLOResponse, error) {
 	return response, nil
 }
 
-// ParseGetSLOCorrectionsResponse parses an HTTP response from a GetSLOCorrectionsWithResponse call
-func ParseGetSLOCorrectionsResponse(rsp *http.Response) (*GetSLOCorrectionsResponse, error) {
+// ParseGetSLOCorrectionsResp parses an HTTP response from a GetSLOCorrectionsWithResponse call
+func ParseGetSLOCorrectionsResp(rsp *http.Response) (*GetSLOCorrectionsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSLOCorrectionsResponse{
+	response := &GetSLOCorrectionsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56113,15 +56113,15 @@ func ParseGetSLOCorrectionsResponse(rsp *http.Response) (*GetSLOCorrectionsRespo
 	return response, nil
 }
 
-// ParseGetSLOHistoryResponse parses an HTTP response from a GetSLOHistoryWithResponse call
-func ParseGetSLOHistoryResponse(rsp *http.Response) (*GetSLOHistoryResponse, error) {
+// ParseGetSLOHistoryResp parses an HTTP response from a GetSLOHistoryWithResponse call
+func ParseGetSLOHistoryResp(rsp *http.Response) (*GetSLOHistoryResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSLOHistoryResponse{
+	response := &GetSLOHistoryResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56167,15 +56167,15 @@ func ParseGetSLOHistoryResponse(rsp *http.Response) (*GetSLOHistoryResponse, err
 	return response, nil
 }
 
-// ParseGetSyntheticsCIBatchResponse parses an HTTP response from a GetSyntheticsCIBatchWithResponse call
-func ParseGetSyntheticsCIBatchResponse(rsp *http.Response) (*GetSyntheticsCIBatchResponse, error) {
+// ParseGetSyntheticsCIBatchResp parses an HTTP response from a GetSyntheticsCIBatchWithResponse call
+func ParseGetSyntheticsCIBatchResp(rsp *http.Response) (*GetSyntheticsCIBatchResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSyntheticsCIBatchResponse{
+	response := &GetSyntheticsCIBatchResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56207,15 +56207,15 @@ func ParseGetSyntheticsCIBatchResponse(rsp *http.Response) (*GetSyntheticsCIBatc
 	return response, nil
 }
 
-// ParseListLocationsResponse parses an HTTP response from a ListLocationsWithResponse call
-func ParseListLocationsResponse(rsp *http.Response) (*ListLocationsResponse, error) {
+// ParseListLocationsResp parses an HTTP response from a ListLocationsWithResponse call
+func ParseListLocationsResp(rsp *http.Response) (*ListLocationsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListLocationsResponse{
+	response := &ListLocationsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56240,15 +56240,15 @@ func ParseListLocationsResponse(rsp *http.Response) (*ListLocationsResponse, err
 	return response, nil
 }
 
-// ParseCreatePrivateLocationResponse parses an HTTP response from a CreatePrivateLocationWithResponse call
-func ParseCreatePrivateLocationResponse(rsp *http.Response) (*CreatePrivateLocationResponse, error) {
+// ParseCreatePrivateLocationResp parses an HTTP response from a CreatePrivateLocationWithResponse call
+func ParseCreatePrivateLocationResp(rsp *http.Response) (*CreatePrivateLocationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreatePrivateLocationResponse{
+	response := &CreatePrivateLocationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56287,15 +56287,15 @@ func ParseCreatePrivateLocationResponse(rsp *http.Response) (*CreatePrivateLocat
 	return response, nil
 }
 
-// ParseDeletePrivateLocationResponse parses an HTTP response from a DeletePrivateLocationWithResponse call
-func ParseDeletePrivateLocationResponse(rsp *http.Response) (*DeletePrivateLocationResponse, error) {
+// ParseDeletePrivateLocationResp parses an HTTP response from a DeletePrivateLocationWithResponse call
+func ParseDeletePrivateLocationResp(rsp *http.Response) (*DeletePrivateLocationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeletePrivateLocationResponse{
+	response := &DeletePrivateLocationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56320,55 +56320,15 @@ func ParseDeletePrivateLocationResponse(rsp *http.Response) (*DeletePrivateLocat
 	return response, nil
 }
 
-// ParseGetPrivateLocationResponse parses an HTTP response from a GetPrivateLocationWithResponse call
-func ParseGetPrivateLocationResponse(rsp *http.Response) (*GetPrivateLocationResponse, error) {
+// ParseGetPrivateLocationResp parses an HTTP response from a GetPrivateLocationWithResponse call
+func ParseGetPrivateLocationResp(rsp *http.Response) (*GetPrivateLocationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetPrivateLocationResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest SyntheticsPrivateLocation
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest APIErrorResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
-		var dest TooManyRequestsResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON429 = &dest
-
-	}
-
-	return response, nil
-}
-
-// ParseUpdatePrivateLocationResponse parses an HTTP response from a UpdatePrivateLocationWithResponse call
-func ParseUpdatePrivateLocationResponse(rsp *http.Response) (*UpdatePrivateLocationResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &UpdatePrivateLocationResponse{
+	response := &GetPrivateLocationResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56400,15 +56360,55 @@ func ParseUpdatePrivateLocationResponse(rsp *http.Response) (*UpdatePrivateLocat
 	return response, nil
 }
 
-// ParseGetSyntheticsDefaultLocationsResponse parses an HTTP response from a GetSyntheticsDefaultLocationsWithResponse call
-func ParseGetSyntheticsDefaultLocationsResponse(rsp *http.Response) (*GetSyntheticsDefaultLocationsResponse, error) {
+// ParseUpdatePrivateLocationResp parses an HTTP response from a UpdatePrivateLocationWithResponse call
+func ParseUpdatePrivateLocationResp(rsp *http.Response) (*UpdatePrivateLocationResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetSyntheticsDefaultLocationsResponse{
+	response := &UpdatePrivateLocationResp{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest SyntheticsPrivateLocation
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest APIErrorResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest TooManyRequestsResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseGetSyntheticsDefaultLocationsResp parses an HTTP response from a GetSyntheticsDefaultLocationsWithResponse call
+func ParseGetSyntheticsDefaultLocationsResp(rsp *http.Response) (*GetSyntheticsDefaultLocationsResp, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &GetSyntheticsDefaultLocationsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56433,15 +56433,15 @@ func ParseGetSyntheticsDefaultLocationsResponse(rsp *http.Response) (*GetSynthet
 	return response, nil
 }
 
-// ParseListTestsResponse parses an HTTP response from a ListTestsWithResponse call
-func ParseListTestsResponse(rsp *http.Response) (*ListTestsResponse, error) {
+// ParseListTestsResp parses an HTTP response from a ListTestsWithResponse call
+func ParseListTestsResp(rsp *http.Response) (*ListTestsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListTestsResponse{
+	response := &ListTestsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56480,15 +56480,15 @@ func ParseListTestsResponse(rsp *http.Response) (*ListTestsResponse, error) {
 	return response, nil
 }
 
-// ParseCreateSyntheticsAPITestResponse parses an HTTP response from a CreateSyntheticsAPITestWithResponse call
-func ParseCreateSyntheticsAPITestResponse(rsp *http.Response) (*CreateSyntheticsAPITestResponse, error) {
+// ParseCreateSyntheticsAPITestResp parses an HTTP response from a CreateSyntheticsAPITestWithResponse call
+func ParseCreateSyntheticsAPITestResp(rsp *http.Response) (*CreateSyntheticsAPITestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateSyntheticsAPITestResponse{
+	response := &CreateSyntheticsAPITestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56534,15 +56534,15 @@ func ParseCreateSyntheticsAPITestResponse(rsp *http.Response) (*CreateSynthetics
 	return response, nil
 }
 
-// ParseGetAPITestResponse parses an HTTP response from a GetAPITestWithResponse call
-func ParseGetAPITestResponse(rsp *http.Response) (*GetAPITestResponse, error) {
+// ParseGetAPITestResp parses an HTTP response from a GetAPITestWithResponse call
+func ParseGetAPITestResp(rsp *http.Response) (*GetAPITestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetAPITestResponse{
+	response := &GetAPITestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56581,15 +56581,15 @@ func ParseGetAPITestResponse(rsp *http.Response) (*GetAPITestResponse, error) {
 	return response, nil
 }
 
-// ParseUpdateAPITestResponse parses an HTTP response from a UpdateAPITestWithResponse call
-func ParseUpdateAPITestResponse(rsp *http.Response) (*UpdateAPITestResponse, error) {
+// ParseUpdateAPITestResp parses an HTTP response from a UpdateAPITestWithResponse call
+func ParseUpdateAPITestResp(rsp *http.Response) (*UpdateAPITestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateAPITestResponse{
+	response := &UpdateAPITestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56635,15 +56635,15 @@ func ParseUpdateAPITestResponse(rsp *http.Response) (*UpdateAPITestResponse, err
 	return response, nil
 }
 
-// ParseCreateSyntheticsBrowserTestResponse parses an HTTP response from a CreateSyntheticsBrowserTestWithResponse call
-func ParseCreateSyntheticsBrowserTestResponse(rsp *http.Response) (*CreateSyntheticsBrowserTestResponse, error) {
+// ParseCreateSyntheticsBrowserTestResp parses an HTTP response from a CreateSyntheticsBrowserTestWithResponse call
+func ParseCreateSyntheticsBrowserTestResp(rsp *http.Response) (*CreateSyntheticsBrowserTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateSyntheticsBrowserTestResponse{
+	response := &CreateSyntheticsBrowserTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56689,15 +56689,15 @@ func ParseCreateSyntheticsBrowserTestResponse(rsp *http.Response) (*CreateSynthe
 	return response, nil
 }
 
-// ParseGetBrowserTestResponse parses an HTTP response from a GetBrowserTestWithResponse call
-func ParseGetBrowserTestResponse(rsp *http.Response) (*GetBrowserTestResponse, error) {
+// ParseGetBrowserTestResp parses an HTTP response from a GetBrowserTestWithResponse call
+func ParseGetBrowserTestResp(rsp *http.Response) (*GetBrowserTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetBrowserTestResponse{
+	response := &GetBrowserTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56736,15 +56736,15 @@ func ParseGetBrowserTestResponse(rsp *http.Response) (*GetBrowserTestResponse, e
 	return response, nil
 }
 
-// ParseUpdateBrowserTestResponse parses an HTTP response from a UpdateBrowserTestWithResponse call
-func ParseUpdateBrowserTestResponse(rsp *http.Response) (*UpdateBrowserTestResponse, error) {
+// ParseUpdateBrowserTestResp parses an HTTP response from a UpdateBrowserTestWithResponse call
+func ParseUpdateBrowserTestResp(rsp *http.Response) (*UpdateBrowserTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateBrowserTestResponse{
+	response := &UpdateBrowserTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56790,15 +56790,15 @@ func ParseUpdateBrowserTestResponse(rsp *http.Response) (*UpdateBrowserTestRespo
 	return response, nil
 }
 
-// ParseGetBrowserTestLatestResultsResponse parses an HTTP response from a GetBrowserTestLatestResultsWithResponse call
-func ParseGetBrowserTestLatestResultsResponse(rsp *http.Response) (*GetBrowserTestLatestResultsResponse, error) {
+// ParseGetBrowserTestLatestResultsResp parses an HTTP response from a GetBrowserTestLatestResultsWithResponse call
+func ParseGetBrowserTestLatestResultsResp(rsp *http.Response) (*GetBrowserTestLatestResultsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetBrowserTestLatestResultsResponse{
+	response := &GetBrowserTestLatestResultsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56837,15 +56837,15 @@ func ParseGetBrowserTestLatestResultsResponse(rsp *http.Response) (*GetBrowserTe
 	return response, nil
 }
 
-// ParseGetBrowserTestResultResponse parses an HTTP response from a GetBrowserTestResultWithResponse call
-func ParseGetBrowserTestResultResponse(rsp *http.Response) (*GetBrowserTestResultResponse, error) {
+// ParseGetBrowserTestResultResp parses an HTTP response from a GetBrowserTestResultWithResponse call
+func ParseGetBrowserTestResultResp(rsp *http.Response) (*GetBrowserTestResultResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetBrowserTestResultResponse{
+	response := &GetBrowserTestResultResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56884,15 +56884,15 @@ func ParseGetBrowserTestResultResponse(rsp *http.Response) (*GetBrowserTestResul
 	return response, nil
 }
 
-// ParseDeleteTestsResponse parses an HTTP response from a DeleteTestsWithResponse call
-func ParseDeleteTestsResponse(rsp *http.Response) (*DeleteTestsResponse, error) {
+// ParseDeleteTestsResp parses an HTTP response from a DeleteTestsWithResponse call
+func ParseDeleteTestsResp(rsp *http.Response) (*DeleteTestsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteTestsResponse{
+	response := &DeleteTestsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56938,15 +56938,15 @@ func ParseDeleteTestsResponse(rsp *http.Response) (*DeleteTestsResponse, error) 
 	return response, nil
 }
 
-// ParseCreateSyntheticsMobileTestResponse parses an HTTP response from a CreateSyntheticsMobileTestWithResponse call
-func ParseCreateSyntheticsMobileTestResponse(rsp *http.Response) (*CreateSyntheticsMobileTestResponse, error) {
+// ParseCreateSyntheticsMobileTestResp parses an HTTP response from a CreateSyntheticsMobileTestWithResponse call
+func ParseCreateSyntheticsMobileTestResp(rsp *http.Response) (*CreateSyntheticsMobileTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateSyntheticsMobileTestResponse{
+	response := &CreateSyntheticsMobileTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -56992,15 +56992,15 @@ func ParseCreateSyntheticsMobileTestResponse(rsp *http.Response) (*CreateSynthet
 	return response, nil
 }
 
-// ParseGetMobileTestResponse parses an HTTP response from a GetMobileTestWithResponse call
-func ParseGetMobileTestResponse(rsp *http.Response) (*GetMobileTestResponse, error) {
+// ParseGetMobileTestResp parses an HTTP response from a GetMobileTestWithResponse call
+func ParseGetMobileTestResp(rsp *http.Response) (*GetMobileTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetMobileTestResponse{
+	response := &GetMobileTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57039,15 +57039,15 @@ func ParseGetMobileTestResponse(rsp *http.Response) (*GetMobileTestResponse, err
 	return response, nil
 }
 
-// ParseUpdateMobileTestResponse parses an HTTP response from a UpdateMobileTestWithResponse call
-func ParseUpdateMobileTestResponse(rsp *http.Response) (*UpdateMobileTestResponse, error) {
+// ParseUpdateMobileTestResp parses an HTTP response from a UpdateMobileTestWithResponse call
+func ParseUpdateMobileTestResp(rsp *http.Response) (*UpdateMobileTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateMobileTestResponse{
+	response := &UpdateMobileTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57093,15 +57093,15 @@ func ParseUpdateMobileTestResponse(rsp *http.Response) (*UpdateMobileTestRespons
 	return response, nil
 }
 
-// ParseSearchTestsResponse parses an HTTP response from a SearchTestsWithResponse call
-func ParseSearchTestsResponse(rsp *http.Response) (*SearchTestsResponse, error) {
+// ParseSearchTestsResp parses an HTTP response from a SearchTestsWithResponse call
+func ParseSearchTestsResp(rsp *http.Response) (*SearchTestsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SearchTestsResponse{
+	response := &SearchTestsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57140,15 +57140,15 @@ func ParseSearchTestsResponse(rsp *http.Response) (*SearchTestsResponse, error) 
 	return response, nil
 }
 
-// ParseTriggerTestsResponse parses an HTTP response from a TriggerTestsWithResponse call
-func ParseTriggerTestsResponse(rsp *http.Response) (*TriggerTestsResponse, error) {
+// ParseTriggerTestsResp parses an HTTP response from a TriggerTestsWithResponse call
+func ParseTriggerTestsResp(rsp *http.Response) (*TriggerTestsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &TriggerTestsResponse{
+	response := &TriggerTestsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57180,15 +57180,15 @@ func ParseTriggerTestsResponse(rsp *http.Response) (*TriggerTestsResponse, error
 	return response, nil
 }
 
-// ParseTriggerCITestsResponse parses an HTTP response from a TriggerCITestsWithResponse call
-func ParseTriggerCITestsResponse(rsp *http.Response) (*TriggerCITestsResponse, error) {
+// ParseTriggerCITestsResp parses an HTTP response from a TriggerCITestsWithResponse call
+func ParseTriggerCITestsResp(rsp *http.Response) (*TriggerCITestsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &TriggerCITestsResponse{
+	response := &TriggerCITestsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57220,15 +57220,15 @@ func ParseTriggerCITestsResponse(rsp *http.Response) (*TriggerCITestsResponse, e
 	return response, nil
 }
 
-// ParseFetchUptimesResponse parses an HTTP response from a FetchUptimesWithResponse call
-func ParseFetchUptimesResponse(rsp *http.Response) (*FetchUptimesResponse, error) {
+// ParseFetchUptimesResp parses an HTTP response from a FetchUptimesWithResponse call
+func ParseFetchUptimesResp(rsp *http.Response) (*FetchUptimesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &FetchUptimesResponse{
+	response := &FetchUptimesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57267,15 +57267,15 @@ func ParseFetchUptimesResponse(rsp *http.Response) (*FetchUptimesResponse, error
 	return response, nil
 }
 
-// ParseGetTestResponse parses an HTTP response from a GetTestWithResponse call
-func ParseGetTestResponse(rsp *http.Response) (*GetTestResponse, error) {
+// ParseGetTestResp parses an HTTP response from a GetTestWithResponse call
+func ParseGetTestResp(rsp *http.Response) (*GetTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetTestResponse{
+	response := &GetTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57314,15 +57314,15 @@ func ParseGetTestResponse(rsp *http.Response) (*GetTestResponse, error) {
 	return response, nil
 }
 
-// ParsePatchTestResponse parses an HTTP response from a PatchTestWithResponse call
-func ParsePatchTestResponse(rsp *http.Response) (*PatchTestResponse, error) {
+// ParsePatchTestResp parses an HTTP response from a PatchTestWithResponse call
+func ParsePatchTestResp(rsp *http.Response) (*PatchTestResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &PatchTestResponse{
+	response := &PatchTestResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57368,15 +57368,15 @@ func ParsePatchTestResponse(rsp *http.Response) (*PatchTestResponse, error) {
 	return response, nil
 }
 
-// ParseGetAPITestLatestResultsResponse parses an HTTP response from a GetAPITestLatestResultsWithResponse call
-func ParseGetAPITestLatestResultsResponse(rsp *http.Response) (*GetAPITestLatestResultsResponse, error) {
+// ParseGetAPITestLatestResultsResp parses an HTTP response from a GetAPITestLatestResultsWithResponse call
+func ParseGetAPITestLatestResultsResp(rsp *http.Response) (*GetAPITestLatestResultsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetAPITestLatestResultsResponse{
+	response := &GetAPITestLatestResultsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57415,15 +57415,15 @@ func ParseGetAPITestLatestResultsResponse(rsp *http.Response) (*GetAPITestLatest
 	return response, nil
 }
 
-// ParseGetAPITestResultResponse parses an HTTP response from a GetAPITestResultWithResponse call
-func ParseGetAPITestResultResponse(rsp *http.Response) (*GetAPITestResultResponse, error) {
+// ParseGetAPITestResultResp parses an HTTP response from a GetAPITestResultWithResponse call
+func ParseGetAPITestResultResp(rsp *http.Response) (*GetAPITestResultResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetAPITestResultResponse{
+	response := &GetAPITestResultResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57462,15 +57462,15 @@ func ParseGetAPITestResultResponse(rsp *http.Response) (*GetAPITestResultRespons
 	return response, nil
 }
 
-// ParseUpdateTestPauseStatusResponse parses an HTTP response from a UpdateTestPauseStatusWithResponse call
-func ParseUpdateTestPauseStatusResponse(rsp *http.Response) (*UpdateTestPauseStatusResponse, error) {
+// ParseUpdateTestPauseStatusResp parses an HTTP response from a UpdateTestPauseStatusWithResponse call
+func ParseUpdateTestPauseStatusResp(rsp *http.Response) (*UpdateTestPauseStatusResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateTestPauseStatusResponse{
+	response := &UpdateTestPauseStatusResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57516,15 +57516,15 @@ func ParseUpdateTestPauseStatusResponse(rsp *http.Response) (*UpdateTestPauseSta
 	return response, nil
 }
 
-// ParseListGlobalVariablesResponse parses an HTTP response from a ListGlobalVariablesWithResponse call
-func ParseListGlobalVariablesResponse(rsp *http.Response) (*ListGlobalVariablesResponse, error) {
+// ParseListGlobalVariablesResp parses an HTTP response from a ListGlobalVariablesWithResponse call
+func ParseListGlobalVariablesResp(rsp *http.Response) (*ListGlobalVariablesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListGlobalVariablesResponse{
+	response := &ListGlobalVariablesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57556,15 +57556,15 @@ func ParseListGlobalVariablesResponse(rsp *http.Response) (*ListGlobalVariablesR
 	return response, nil
 }
 
-// ParseCreateGlobalVariableResponse parses an HTTP response from a CreateGlobalVariableWithResponse call
-func ParseCreateGlobalVariableResponse(rsp *http.Response) (*CreateGlobalVariableResponse, error) {
+// ParseCreateGlobalVariableResp parses an HTTP response from a CreateGlobalVariableWithResponse call
+func ParseCreateGlobalVariableResp(rsp *http.Response) (*CreateGlobalVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateGlobalVariableResponse{
+	response := &CreateGlobalVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57610,15 +57610,15 @@ func ParseCreateGlobalVariableResponse(rsp *http.Response) (*CreateGlobalVariabl
 	return response, nil
 }
 
-// ParseDeleteGlobalVariableResponse parses an HTTP response from a DeleteGlobalVariableWithResponse call
-func ParseDeleteGlobalVariableResponse(rsp *http.Response) (*DeleteGlobalVariableResponse, error) {
+// ParseDeleteGlobalVariableResp parses an HTTP response from a DeleteGlobalVariableWithResponse call
+func ParseDeleteGlobalVariableResp(rsp *http.Response) (*DeleteGlobalVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteGlobalVariableResponse{
+	response := &DeleteGlobalVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57657,15 +57657,15 @@ func ParseDeleteGlobalVariableResponse(rsp *http.Response) (*DeleteGlobalVariabl
 	return response, nil
 }
 
-// ParseGetGlobalVariableResponse parses an HTTP response from a GetGlobalVariableWithResponse call
-func ParseGetGlobalVariableResponse(rsp *http.Response) (*GetGlobalVariableResponse, error) {
+// ParseGetGlobalVariableResp parses an HTTP response from a GetGlobalVariableWithResponse call
+func ParseGetGlobalVariableResp(rsp *http.Response) (*GetGlobalVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetGlobalVariableResponse{
+	response := &GetGlobalVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57704,15 +57704,15 @@ func ParseGetGlobalVariableResponse(rsp *http.Response) (*GetGlobalVariableRespo
 	return response, nil
 }
 
-// ParseEditGlobalVariableResponse parses an HTTP response from a EditGlobalVariableWithResponse call
-func ParseEditGlobalVariableResponse(rsp *http.Response) (*EditGlobalVariableResponse, error) {
+// ParseEditGlobalVariableResp parses an HTTP response from a EditGlobalVariableWithResponse call
+func ParseEditGlobalVariableResp(rsp *http.Response) (*EditGlobalVariableResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &EditGlobalVariableResponse{
+	response := &EditGlobalVariableResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57751,15 +57751,15 @@ func ParseEditGlobalVariableResponse(rsp *http.Response) (*EditGlobalVariableRes
 	return response, nil
 }
 
-// ParseListHostTagsResponse parses an HTTP response from a ListHostTagsWithResponse call
-func ParseListHostTagsResponse(rsp *http.Response) (*ListHostTagsResponse, error) {
+// ParseListHostTagsResp parses an HTTP response from a ListHostTagsWithResponse call
+func ParseListHostTagsResp(rsp *http.Response) (*ListHostTagsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListHostTagsResponse{
+	response := &ListHostTagsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57798,15 +57798,15 @@ func ParseListHostTagsResponse(rsp *http.Response) (*ListHostTagsResponse, error
 	return response, nil
 }
 
-// ParseDeleteHostTagsResponse parses an HTTP response from a DeleteHostTagsWithResponse call
-func ParseDeleteHostTagsResponse(rsp *http.Response) (*DeleteHostTagsResponse, error) {
+// ParseDeleteHostTagsResp parses an HTTP response from a DeleteHostTagsWithResponse call
+func ParseDeleteHostTagsResp(rsp *http.Response) (*DeleteHostTagsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DeleteHostTagsResponse{
+	response := &DeleteHostTagsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57838,15 +57838,15 @@ func ParseDeleteHostTagsResponse(rsp *http.Response) (*DeleteHostTagsResponse, e
 	return response, nil
 }
 
-// ParseGetHostTagsResponse parses an HTTP response from a GetHostTagsWithResponse call
-func ParseGetHostTagsResponse(rsp *http.Response) (*GetHostTagsResponse, error) {
+// ParseGetHostTagsResp parses an HTTP response from a GetHostTagsWithResponse call
+func ParseGetHostTagsResp(rsp *http.Response) (*GetHostTagsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetHostTagsResponse{
+	response := &GetHostTagsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57885,15 +57885,15 @@ func ParseGetHostTagsResponse(rsp *http.Response) (*GetHostTagsResponse, error) 
 	return response, nil
 }
 
-// ParseCreateHostTagsResponse parses an HTTP response from a CreateHostTagsWithResponse call
-func ParseCreateHostTagsResponse(rsp *http.Response) (*CreateHostTagsResponse, error) {
+// ParseCreateHostTagsResp parses an HTTP response from a CreateHostTagsWithResponse call
+func ParseCreateHostTagsResp(rsp *http.Response) (*CreateHostTagsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateHostTagsResponse{
+	response := &CreateHostTagsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57932,15 +57932,15 @@ func ParseCreateHostTagsResponse(rsp *http.Response) (*CreateHostTagsResponse, e
 	return response, nil
 }
 
-// ParseUpdateHostTagsResponse parses an HTTP response from a UpdateHostTagsWithResponse call
-func ParseUpdateHostTagsResponse(rsp *http.Response) (*UpdateHostTagsResponse, error) {
+// ParseUpdateHostTagsResp parses an HTTP response from a UpdateHostTagsWithResponse call
+func ParseUpdateHostTagsResp(rsp *http.Response) (*UpdateHostTagsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateHostTagsResponse{
+	response := &UpdateHostTagsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -57979,15 +57979,15 @@ func ParseUpdateHostTagsResponse(rsp *http.Response) (*UpdateHostTagsResponse, e
 	return response, nil
 }
 
-// ParseGetUsageAnalyzedLogsResponse parses an HTTP response from a GetUsageAnalyzedLogsWithResponse call
-func ParseGetUsageAnalyzedLogsResponse(rsp *http.Response) (*GetUsageAnalyzedLogsResponse, error) {
+// ParseGetUsageAnalyzedLogsResp parses an HTTP response from a GetUsageAnalyzedLogsWithResponse call
+func ParseGetUsageAnalyzedLogsResp(rsp *http.Response) (*GetUsageAnalyzedLogsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageAnalyzedLogsResponse{
+	response := &GetUsageAnalyzedLogsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58026,15 +58026,15 @@ func ParseGetUsageAnalyzedLogsResponse(rsp *http.Response) (*GetUsageAnalyzedLog
 	return response, nil
 }
 
-// ParseGetUsageAuditLogsResponse parses an HTTP response from a GetUsageAuditLogsWithResponse call
-func ParseGetUsageAuditLogsResponse(rsp *http.Response) (*GetUsageAuditLogsResponse, error) {
+// ParseGetUsageAuditLogsResp parses an HTTP response from a GetUsageAuditLogsWithResponse call
+func ParseGetUsageAuditLogsResp(rsp *http.Response) (*GetUsageAuditLogsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageAuditLogsResponse{
+	response := &GetUsageAuditLogsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58073,15 +58073,15 @@ func ParseGetUsageAuditLogsResponse(rsp *http.Response) (*GetUsageAuditLogsRespo
 	return response, nil
 }
 
-// ParseGetUsageLambdaResponse parses an HTTP response from a GetUsageLambdaWithResponse call
-func ParseGetUsageLambdaResponse(rsp *http.Response) (*GetUsageLambdaResponse, error) {
+// ParseGetUsageLambdaResp parses an HTTP response from a GetUsageLambdaWithResponse call
+func ParseGetUsageLambdaResp(rsp *http.Response) (*GetUsageLambdaResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageLambdaResponse{
+	response := &GetUsageLambdaResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58120,15 +58120,15 @@ func ParseGetUsageLambdaResponse(rsp *http.Response) (*GetUsageLambdaResponse, e
 	return response, nil
 }
 
-// ParseGetUsageBillableSummaryResponse parses an HTTP response from a GetUsageBillableSummaryWithResponse call
-func ParseGetUsageBillableSummaryResponse(rsp *http.Response) (*GetUsageBillableSummaryResponse, error) {
+// ParseGetUsageBillableSummaryResp parses an HTTP response from a GetUsageBillableSummaryWithResponse call
+func ParseGetUsageBillableSummaryResp(rsp *http.Response) (*GetUsageBillableSummaryResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageBillableSummaryResponse{
+	response := &GetUsageBillableSummaryResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58167,15 +58167,15 @@ func ParseGetUsageBillableSummaryResponse(rsp *http.Response) (*GetUsageBillable
 	return response, nil
 }
 
-// ParseGetUsageCIAppResponse parses an HTTP response from a GetUsageCIAppWithResponse call
-func ParseGetUsageCIAppResponse(rsp *http.Response) (*GetUsageCIAppResponse, error) {
+// ParseGetUsageCIAppResp parses an HTTP response from a GetUsageCIAppWithResponse call
+func ParseGetUsageCIAppResp(rsp *http.Response) (*GetUsageCIAppResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageCIAppResponse{
+	response := &GetUsageCIAppResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58214,15 +58214,15 @@ func ParseGetUsageCIAppResponse(rsp *http.Response) (*GetUsageCIAppResponse, err
 	return response, nil
 }
 
-// ParseGetUsageCloudSecurityPostureManagementResponse parses an HTTP response from a GetUsageCloudSecurityPostureManagementWithResponse call
-func ParseGetUsageCloudSecurityPostureManagementResponse(rsp *http.Response) (*GetUsageCloudSecurityPostureManagementResponse, error) {
+// ParseGetUsageCloudSecurityPostureManagementResp parses an HTTP response from a GetUsageCloudSecurityPostureManagementWithResponse call
+func ParseGetUsageCloudSecurityPostureManagementResp(rsp *http.Response) (*GetUsageCloudSecurityPostureManagementResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageCloudSecurityPostureManagementResponse{
+	response := &GetUsageCloudSecurityPostureManagementResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58261,15 +58261,15 @@ func ParseGetUsageCloudSecurityPostureManagementResponse(rsp *http.Response) (*G
 	return response, nil
 }
 
-// ParseGetUsageCWSResponse parses an HTTP response from a GetUsageCWSWithResponse call
-func ParseGetUsageCWSResponse(rsp *http.Response) (*GetUsageCWSResponse, error) {
+// ParseGetUsageCWSResp parses an HTTP response from a GetUsageCWSWithResponse call
+func ParseGetUsageCWSResp(rsp *http.Response) (*GetUsageCWSResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageCWSResponse{
+	response := &GetUsageCWSResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58308,15 +58308,15 @@ func ParseGetUsageCWSResponse(rsp *http.Response) (*GetUsageCWSResponse, error) 
 	return response, nil
 }
 
-// ParseGetUsageDBMResponse parses an HTTP response from a GetUsageDBMWithResponse call
-func ParseGetUsageDBMResponse(rsp *http.Response) (*GetUsageDBMResponse, error) {
+// ParseGetUsageDBMResp parses an HTTP response from a GetUsageDBMWithResponse call
+func ParseGetUsageDBMResp(rsp *http.Response) (*GetUsageDBMResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageDBMResponse{
+	response := &GetUsageDBMResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58355,15 +58355,15 @@ func ParseGetUsageDBMResponse(rsp *http.Response) (*GetUsageDBMResponse, error) 
 	return response, nil
 }
 
-// ParseGetUsageFargateResponse parses an HTTP response from a GetUsageFargateWithResponse call
-func ParseGetUsageFargateResponse(rsp *http.Response) (*GetUsageFargateResponse, error) {
+// ParseGetUsageFargateResp parses an HTTP response from a GetUsageFargateWithResponse call
+func ParseGetUsageFargateResp(rsp *http.Response) (*GetUsageFargateResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageFargateResponse{
+	response := &GetUsageFargateResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58402,15 +58402,15 @@ func ParseGetUsageFargateResponse(rsp *http.Response) (*GetUsageFargateResponse,
 	return response, nil
 }
 
-// ParseGetUsageHostsResponse parses an HTTP response from a GetUsageHostsWithResponse call
-func ParseGetUsageHostsResponse(rsp *http.Response) (*GetUsageHostsResponse, error) {
+// ParseGetUsageHostsResp parses an HTTP response from a GetUsageHostsWithResponse call
+func ParseGetUsageHostsResp(rsp *http.Response) (*GetUsageHostsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageHostsResponse{
+	response := &GetUsageHostsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58449,15 +58449,15 @@ func ParseGetUsageHostsResponse(rsp *http.Response) (*GetUsageHostsResponse, err
 	return response, nil
 }
 
-// ParseGetHourlyUsageAttributionResponse parses an HTTP response from a GetHourlyUsageAttributionWithResponse call
-func ParseGetHourlyUsageAttributionResponse(rsp *http.Response) (*GetHourlyUsageAttributionResponse, error) {
+// ParseGetHourlyUsageAttributionResp parses an HTTP response from a GetHourlyUsageAttributionWithResponse call
+func ParseGetHourlyUsageAttributionResp(rsp *http.Response) (*GetHourlyUsageAttributionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetHourlyUsageAttributionResponse{
+	response := &GetHourlyUsageAttributionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58489,15 +58489,15 @@ func ParseGetHourlyUsageAttributionResponse(rsp *http.Response) (*GetHourlyUsage
 	return response, nil
 }
 
-// ParseGetIncidentManagementResponse parses an HTTP response from a GetIncidentManagementWithResponse call
-func ParseGetIncidentManagementResponse(rsp *http.Response) (*GetIncidentManagementResponse, error) {
+// ParseGetIncidentManagementResp parses an HTTP response from a GetIncidentManagementWithResponse call
+func ParseGetIncidentManagementResp(rsp *http.Response) (*GetIncidentManagementResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetIncidentManagementResponse{
+	response := &GetIncidentManagementResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58536,15 +58536,15 @@ func ParseGetIncidentManagementResponse(rsp *http.Response) (*GetIncidentManagem
 	return response, nil
 }
 
-// ParseGetUsageIndexedSpansResponse parses an HTTP response from a GetUsageIndexedSpansWithResponse call
-func ParseGetUsageIndexedSpansResponse(rsp *http.Response) (*GetUsageIndexedSpansResponse, error) {
+// ParseGetUsageIndexedSpansResp parses an HTTP response from a GetUsageIndexedSpansWithResponse call
+func ParseGetUsageIndexedSpansResp(rsp *http.Response) (*GetUsageIndexedSpansResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageIndexedSpansResponse{
+	response := &GetUsageIndexedSpansResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58583,15 +58583,15 @@ func ParseGetUsageIndexedSpansResponse(rsp *http.Response) (*GetUsageIndexedSpan
 	return response, nil
 }
 
-// ParseGetIngestedSpansResponse parses an HTTP response from a GetIngestedSpansWithResponse call
-func ParseGetIngestedSpansResponse(rsp *http.Response) (*GetIngestedSpansResponse, error) {
+// ParseGetIngestedSpansResp parses an HTTP response from a GetIngestedSpansWithResponse call
+func ParseGetIngestedSpansResp(rsp *http.Response) (*GetIngestedSpansResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetIngestedSpansResponse{
+	response := &GetIngestedSpansResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58630,15 +58630,15 @@ func ParseGetIngestedSpansResponse(rsp *http.Response) (*GetIngestedSpansRespons
 	return response, nil
 }
 
-// ParseGetUsageInternetOfThingsResponse parses an HTTP response from a GetUsageInternetOfThingsWithResponse call
-func ParseGetUsageInternetOfThingsResponse(rsp *http.Response) (*GetUsageInternetOfThingsResponse, error) {
+// ParseGetUsageInternetOfThingsResp parses an HTTP response from a GetUsageInternetOfThingsWithResponse call
+func ParseGetUsageInternetOfThingsResp(rsp *http.Response) (*GetUsageInternetOfThingsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageInternetOfThingsResponse{
+	response := &GetUsageInternetOfThingsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58677,15 +58677,15 @@ func ParseGetUsageInternetOfThingsResponse(rsp *http.Response) (*GetUsageInterne
 	return response, nil
 }
 
-// ParseGetUsageLogsResponse parses an HTTP response from a GetUsageLogsWithResponse call
-func ParseGetUsageLogsResponse(rsp *http.Response) (*GetUsageLogsResponse, error) {
+// ParseGetUsageLogsResp parses an HTTP response from a GetUsageLogsWithResponse call
+func ParseGetUsageLogsResp(rsp *http.Response) (*GetUsageLogsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageLogsResponse{
+	response := &GetUsageLogsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58724,15 +58724,15 @@ func ParseGetUsageLogsResponse(rsp *http.Response) (*GetUsageLogsResponse, error
 	return response, nil
 }
 
-// ParseGetUsageLogsByRetentionResponse parses an HTTP response from a GetUsageLogsByRetentionWithResponse call
-func ParseGetUsageLogsByRetentionResponse(rsp *http.Response) (*GetUsageLogsByRetentionResponse, error) {
+// ParseGetUsageLogsByRetentionResp parses an HTTP response from a GetUsageLogsByRetentionWithResponse call
+func ParseGetUsageLogsByRetentionResp(rsp *http.Response) (*GetUsageLogsByRetentionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageLogsByRetentionResponse{
+	response := &GetUsageLogsByRetentionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58771,15 +58771,15 @@ func ParseGetUsageLogsByRetentionResponse(rsp *http.Response) (*GetUsageLogsByRe
 	return response, nil
 }
 
-// ParseGetUsageLogsByIndexResponse parses an HTTP response from a GetUsageLogsByIndexWithResponse call
-func ParseGetUsageLogsByIndexResponse(rsp *http.Response) (*GetUsageLogsByIndexResponse, error) {
+// ParseGetUsageLogsByIndexResp parses an HTTP response from a GetUsageLogsByIndexWithResponse call
+func ParseGetUsageLogsByIndexResp(rsp *http.Response) (*GetUsageLogsByIndexResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageLogsByIndexResponse{
+	response := &GetUsageLogsByIndexResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58818,15 +58818,15 @@ func ParseGetUsageLogsByIndexResponse(rsp *http.Response) (*GetUsageLogsByIndexR
 	return response, nil
 }
 
-// ParseGetMonthlyUsageAttributionResponse parses an HTTP response from a GetMonthlyUsageAttributionWithResponse call
-func ParseGetMonthlyUsageAttributionResponse(rsp *http.Response) (*GetMonthlyUsageAttributionResponse, error) {
+// ParseGetMonthlyUsageAttributionResp parses an HTTP response from a GetMonthlyUsageAttributionWithResponse call
+func ParseGetMonthlyUsageAttributionResp(rsp *http.Response) (*GetMonthlyUsageAttributionResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetMonthlyUsageAttributionResponse{
+	response := &GetMonthlyUsageAttributionResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58858,15 +58858,15 @@ func ParseGetMonthlyUsageAttributionResponse(rsp *http.Response) (*GetMonthlyUsa
 	return response, nil
 }
 
-// ParseGetUsageNetworkFlowsResponse parses an HTTP response from a GetUsageNetworkFlowsWithResponse call
-func ParseGetUsageNetworkFlowsResponse(rsp *http.Response) (*GetUsageNetworkFlowsResponse, error) {
+// ParseGetUsageNetworkFlowsResp parses an HTTP response from a GetUsageNetworkFlowsWithResponse call
+func ParseGetUsageNetworkFlowsResp(rsp *http.Response) (*GetUsageNetworkFlowsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageNetworkFlowsResponse{
+	response := &GetUsageNetworkFlowsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58905,15 +58905,15 @@ func ParseGetUsageNetworkFlowsResponse(rsp *http.Response) (*GetUsageNetworkFlow
 	return response, nil
 }
 
-// ParseGetUsageNetworkHostsResponse parses an HTTP response from a GetUsageNetworkHostsWithResponse call
-func ParseGetUsageNetworkHostsResponse(rsp *http.Response) (*GetUsageNetworkHostsResponse, error) {
+// ParseGetUsageNetworkHostsResp parses an HTTP response from a GetUsageNetworkHostsWithResponse call
+func ParseGetUsageNetworkHostsResp(rsp *http.Response) (*GetUsageNetworkHostsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageNetworkHostsResponse{
+	response := &GetUsageNetworkHostsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58952,15 +58952,15 @@ func ParseGetUsageNetworkHostsResponse(rsp *http.Response) (*GetUsageNetworkHost
 	return response, nil
 }
 
-// ParseGetUsageOnlineArchiveResponse parses an HTTP response from a GetUsageOnlineArchiveWithResponse call
-func ParseGetUsageOnlineArchiveResponse(rsp *http.Response) (*GetUsageOnlineArchiveResponse, error) {
+// ParseGetUsageOnlineArchiveResp parses an HTTP response from a GetUsageOnlineArchiveWithResponse call
+func ParseGetUsageOnlineArchiveResp(rsp *http.Response) (*GetUsageOnlineArchiveResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageOnlineArchiveResponse{
+	response := &GetUsageOnlineArchiveResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -58999,15 +58999,15 @@ func ParseGetUsageOnlineArchiveResponse(rsp *http.Response) (*GetUsageOnlineArch
 	return response, nil
 }
 
-// ParseGetUsageProfilingResponse parses an HTTP response from a GetUsageProfilingWithResponse call
-func ParseGetUsageProfilingResponse(rsp *http.Response) (*GetUsageProfilingResponse, error) {
+// ParseGetUsageProfilingResp parses an HTTP response from a GetUsageProfilingWithResponse call
+func ParseGetUsageProfilingResp(rsp *http.Response) (*GetUsageProfilingResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageProfilingResponse{
+	response := &GetUsageProfilingResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59046,15 +59046,15 @@ func ParseGetUsageProfilingResponse(rsp *http.Response) (*GetUsageProfilingRespo
 	return response, nil
 }
 
-// ParseGetUsageRumUnitsResponse parses an HTTP response from a GetUsageRumUnitsWithResponse call
-func ParseGetUsageRumUnitsResponse(rsp *http.Response) (*GetUsageRumUnitsResponse, error) {
+// ParseGetUsageRumUnitsResp parses an HTTP response from a GetUsageRumUnitsWithResponse call
+func ParseGetUsageRumUnitsResp(rsp *http.Response) (*GetUsageRumUnitsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageRumUnitsResponse{
+	response := &GetUsageRumUnitsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59093,15 +59093,15 @@ func ParseGetUsageRumUnitsResponse(rsp *http.Response) (*GetUsageRumUnitsRespons
 	return response, nil
 }
 
-// ParseGetUsageRumSessionsResponse parses an HTTP response from a GetUsageRumSessionsWithResponse call
-func ParseGetUsageRumSessionsResponse(rsp *http.Response) (*GetUsageRumSessionsResponse, error) {
+// ParseGetUsageRumSessionsResp parses an HTTP response from a GetUsageRumSessionsWithResponse call
+func ParseGetUsageRumSessionsResp(rsp *http.Response) (*GetUsageRumSessionsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageRumSessionsResponse{
+	response := &GetUsageRumSessionsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59140,15 +59140,15 @@ func ParseGetUsageRumSessionsResponse(rsp *http.Response) (*GetUsageRumSessionsR
 	return response, nil
 }
 
-// ParseGetUsageSDSResponse parses an HTTP response from a GetUsageSDSWithResponse call
-func ParseGetUsageSDSResponse(rsp *http.Response) (*GetUsageSDSResponse, error) {
+// ParseGetUsageSDSResp parses an HTTP response from a GetUsageSDSWithResponse call
+func ParseGetUsageSDSResp(rsp *http.Response) (*GetUsageSDSResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageSDSResponse{
+	response := &GetUsageSDSResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59187,15 +59187,15 @@ func ParseGetUsageSDSResponse(rsp *http.Response) (*GetUsageSDSResponse, error) 
 	return response, nil
 }
 
-// ParseGetUsageSNMPResponse parses an HTTP response from a GetUsageSNMPWithResponse call
-func ParseGetUsageSNMPResponse(rsp *http.Response) (*GetUsageSNMPResponse, error) {
+// ParseGetUsageSNMPResp parses an HTTP response from a GetUsageSNMPWithResponse call
+func ParseGetUsageSNMPResp(rsp *http.Response) (*GetUsageSNMPResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageSNMPResponse{
+	response := &GetUsageSNMPResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59234,15 +59234,15 @@ func ParseGetUsageSNMPResponse(rsp *http.Response) (*GetUsageSNMPResponse, error
 	return response, nil
 }
 
-// ParseGetUsageSummaryResponse parses an HTTP response from a GetUsageSummaryWithResponse call
-func ParseGetUsageSummaryResponse(rsp *http.Response) (*GetUsageSummaryResponse, error) {
+// ParseGetUsageSummaryResp parses an HTTP response from a GetUsageSummaryWithResponse call
+func ParseGetUsageSummaryResp(rsp *http.Response) (*GetUsageSummaryResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageSummaryResponse{
+	response := &GetUsageSummaryResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59281,15 +59281,15 @@ func ParseGetUsageSummaryResponse(rsp *http.Response) (*GetUsageSummaryResponse,
 	return response, nil
 }
 
-// ParseGetUsageSyntheticsResponse parses an HTTP response from a GetUsageSyntheticsWithResponse call
-func ParseGetUsageSyntheticsResponse(rsp *http.Response) (*GetUsageSyntheticsResponse, error) {
+// ParseGetUsageSyntheticsResp parses an HTTP response from a GetUsageSyntheticsWithResponse call
+func ParseGetUsageSyntheticsResp(rsp *http.Response) (*GetUsageSyntheticsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageSyntheticsResponse{
+	response := &GetUsageSyntheticsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59328,15 +59328,15 @@ func ParseGetUsageSyntheticsResponse(rsp *http.Response) (*GetUsageSyntheticsRes
 	return response, nil
 }
 
-// ParseGetUsageSyntheticsAPIResponse parses an HTTP response from a GetUsageSyntheticsAPIWithResponse call
-func ParseGetUsageSyntheticsAPIResponse(rsp *http.Response) (*GetUsageSyntheticsAPIResponse, error) {
+// ParseGetUsageSyntheticsAPIResp parses an HTTP response from a GetUsageSyntheticsAPIWithResponse call
+func ParseGetUsageSyntheticsAPIResp(rsp *http.Response) (*GetUsageSyntheticsAPIResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageSyntheticsAPIResponse{
+	response := &GetUsageSyntheticsAPIResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59375,15 +59375,15 @@ func ParseGetUsageSyntheticsAPIResponse(rsp *http.Response) (*GetUsageSynthetics
 	return response, nil
 }
 
-// ParseGetUsageSyntheticsBrowserResponse parses an HTTP response from a GetUsageSyntheticsBrowserWithResponse call
-func ParseGetUsageSyntheticsBrowserResponse(rsp *http.Response) (*GetUsageSyntheticsBrowserResponse, error) {
+// ParseGetUsageSyntheticsBrowserResp parses an HTTP response from a GetUsageSyntheticsBrowserWithResponse call
+func ParseGetUsageSyntheticsBrowserResp(rsp *http.Response) (*GetUsageSyntheticsBrowserResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageSyntheticsBrowserResponse{
+	response := &GetUsageSyntheticsBrowserResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59422,15 +59422,15 @@ func ParseGetUsageSyntheticsBrowserResponse(rsp *http.Response) (*GetUsageSynthe
 	return response, nil
 }
 
-// ParseGetUsageTimeseriesResponse parses an HTTP response from a GetUsageTimeseriesWithResponse call
-func ParseGetUsageTimeseriesResponse(rsp *http.Response) (*GetUsageTimeseriesResponse, error) {
+// ParseGetUsageTimeseriesResp parses an HTTP response from a GetUsageTimeseriesWithResponse call
+func ParseGetUsageTimeseriesResp(rsp *http.Response) (*GetUsageTimeseriesResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageTimeseriesResponse{
+	response := &GetUsageTimeseriesResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59469,15 +59469,15 @@ func ParseGetUsageTimeseriesResponse(rsp *http.Response) (*GetUsageTimeseriesRes
 	return response, nil
 }
 
-// ParseGetUsageTopAvgMetricsResponse parses an HTTP response from a GetUsageTopAvgMetricsWithResponse call
-func ParseGetUsageTopAvgMetricsResponse(rsp *http.Response) (*GetUsageTopAvgMetricsResponse, error) {
+// ParseGetUsageTopAvgMetricsResp parses an HTTP response from a GetUsageTopAvgMetricsWithResponse call
+func ParseGetUsageTopAvgMetricsResp(rsp *http.Response) (*GetUsageTopAvgMetricsResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUsageTopAvgMetricsResponse{
+	response := &GetUsageTopAvgMetricsResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59516,15 +59516,15 @@ func ParseGetUsageTopAvgMetricsResponse(rsp *http.Response) (*GetUsageTopAvgMetr
 	return response, nil
 }
 
-// ParseListUsersResponse parses an HTTP response from a ListUsersWithResponse call
-func ParseListUsersResponse(rsp *http.Response) (*ListUsersResponse, error) {
+// ParseListUsersResp parses an HTTP response from a ListUsersWithResponse call
+func ParseListUsersResp(rsp *http.Response) (*ListUsersResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ListUsersResponse{
+	response := &ListUsersResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59556,15 +59556,15 @@ func ParseListUsersResponse(rsp *http.Response) (*ListUsersResponse, error) {
 	return response, nil
 }
 
-// ParseCreateUserResponse parses an HTTP response from a CreateUserWithResponse call
-func ParseCreateUserResponse(rsp *http.Response) (*CreateUserResponse, error) {
+// ParseCreateUserResp parses an HTTP response from a CreateUserWithResponse call
+func ParseCreateUserResp(rsp *http.Response) (*CreateUserResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &CreateUserResponse{
+	response := &CreateUserResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59610,15 +59610,15 @@ func ParseCreateUserResponse(rsp *http.Response) (*CreateUserResponse, error) {
 	return response, nil
 }
 
-// ParseDisableUserResponse parses an HTTP response from a DisableUserWithResponse call
-func ParseDisableUserResponse(rsp *http.Response) (*DisableUserResponse, error) {
+// ParseDisableUserResp parses an HTTP response from a DisableUserWithResponse call
+func ParseDisableUserResp(rsp *http.Response) (*DisableUserResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &DisableUserResponse{
+	response := &DisableUserResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59664,15 +59664,15 @@ func ParseDisableUserResponse(rsp *http.Response) (*DisableUserResponse, error) 
 	return response, nil
 }
 
-// ParseGetUserResponse parses an HTTP response from a GetUserWithResponse call
-func ParseGetUserResponse(rsp *http.Response) (*GetUserResponse, error) {
+// ParseGetUserResp parses an HTTP response from a GetUserWithResponse call
+func ParseGetUserResp(rsp *http.Response) (*GetUserResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &GetUserResponse{
+	response := &GetUserResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59711,15 +59711,15 @@ func ParseGetUserResponse(rsp *http.Response) (*GetUserResponse, error) {
 	return response, nil
 }
 
-// ParseUpdateUserResponse parses an HTTP response from a UpdateUserWithResponse call
-func ParseUpdateUserResponse(rsp *http.Response) (*UpdateUserResponse, error) {
+// ParseUpdateUserResp parses an HTTP response from a UpdateUserWithResponse call
+func ParseUpdateUserResp(rsp *http.Response) (*UpdateUserResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &UpdateUserResponse{
+	response := &UpdateUserResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59765,15 +59765,15 @@ func ParseUpdateUserResponse(rsp *http.Response) (*UpdateUserResponse, error) {
 	return response, nil
 }
 
-// ParseValidateResponse parses an HTTP response from a ValidateWithResponse call
-func ParseValidateResponse(rsp *http.Response) (*ValidateResponse, error) {
+// ParseValidateResp parses an HTTP response from a ValidateWithResponse call
+func ParseValidateResp(rsp *http.Response) (*ValidateResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &ValidateResponse{
+	response := &ValidateResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -59805,15 +59805,15 @@ func ParseValidateResponse(rsp *http.Response) (*ValidateResponse, error) {
 	return response, nil
 }
 
-// ParseSubmitLogResponse parses an HTTP response from a SubmitLogWithResponse call
-func ParseSubmitLogResponse(rsp *http.Response) (*SubmitLogResponse, error) {
+// ParseSubmitLogResp parses an HTTP response from a SubmitLogWithResponse call
+func ParseSubmitLogResp(rsp *http.Response) (*SubmitLogResp, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
 	defer func() { _ = rsp.Body.Close() }()
 	if err != nil {
 		return nil, err
 	}
 
-	response := &SubmitLogResponse{
+	response := &SubmitLogResp{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
