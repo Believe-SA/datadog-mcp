@@ -42,20 +42,6 @@ make lint-openapi-v2
 make lint-openapi-file FILE=path/to/your/openapi.yaml
 ```
 
-### Docker-based Linting (Alternative)
-
-If you encounter system-level issues with the native Spectral installation, use Docker:
-
-```bash
-# Lint both v1 and v2 OpenAPI specifications with Docker
-make lint-openapi-docker
-
-# Lint only DataDog API v1 specification with Docker
-make lint-openapi-docker-v1
-
-# Lint only DataDog API v2 specification with Docker
-make lint-openapi-docker-v2
-```
 
 ### Installation
 
@@ -331,13 +317,7 @@ If Spectral encounters system-level issues, consider these alternatives:
    - [Spectral Online](https://stoplight.io/open-source/spectral) for web-based linting
    - [Swagger Editor](https://editor.swagger.io/) for validation
 
-2. **Docker Approach**:
-   ```bash
-   # Run Spectral in Docker to avoid system restrictions
-   docker run --rm -v $(pwd):/workspace stoplight/spectral:latest lint /workspace/schemas/v1/openapi.yaml
-   ```
-
-3. **CI/CD Integration**: Run Spectral in CI/CD environments where system restrictions are typically less strict
+2. **CI/CD Integration**: Run Spectral in CI/CD environments where system restrictions are typically less strict
 
 ### System Compatibility
 

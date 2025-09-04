@@ -227,7 +227,7 @@ generate: generate-v1 generate-v2
 generate-v1: install-oapi-codegen download-schemas
 	@echo "Generating API client code for DataDog API v1..."
 	@mkdir -p internal/api/v1
-	oapi-codegen -generate types,client -package v1 $(V1_FILE) > internal/api/v1/client.gen.go
+	oapi-codegen --config oapi-codegen-config.yaml -package v1 $(V1_FILE) > internal/api/v1/client.gen.go
 
 generate-v2: install-oapi-codegen download-schemas
 	@echo "Generating API client code for DataDog API v2..."
@@ -284,23 +284,6 @@ lint-openapi-file: install-spectral
 	spectral lint $(FILE) --ruleset .spectral.yml
 	@echo "✅ OpenAPI file linting completed"
 
-# Lint OpenAPI specifications using Docker (alternative approach)
-lint-openapi-docker: lint-openapi-docker-v1 lint-openapi-docker-v2
-	@echo "OpenAPI specifications linted with Docker:"
-	@echo "  - schemas/v1/openapi.yaml (DataDog API v1)"
-	@echo "  - schemas/v2/openapi.yaml (DataDog API v2)"
-
-# Lint DataDog API v1 OpenAPI specification using Docker
-lint-openapi-docker-v1:
-	@echo "Linting DataDog API v1 OpenAPI specification with Docker..."
-	docker run --rm -v $(PWD):/workspace stoplight/spectral:latest lint /workspace/schemas/v1/openapi.yaml --ruleset /workspace/.spectral.yml
-	@echo "✅ DataDog API v1 OpenAPI Docker linting completed"
-
-# Lint DataDog API v2 OpenAPI specification using Docker
-lint-openapi-docker-v2:
-	@echo "Linting DataDog API v2 OpenAPI specification with Docker..."
-	docker run --rm -v $(PWD):/workspace stoplight/spectral:latest lint /workspace/schemas/v2/openapi.yaml --ruleset /workspace/.spectral.yml
-	@echo "✅ DataDog API v2 OpenAPI Docker linting completed"
 
 # Build Docker image
 docker-build:
@@ -443,11 +426,6 @@ help:
 	@echo "  \033[1;32mlint-openapi-v2\033[0m  - Lint DataDog API v2 OpenAPI spec"
 	@echo "  \033[1;32mlint-openapi-file\033[0m- Lint specific OpenAPI file (FILE=path)"
 	@echo "  \033[1;32minstall-spectral\033[0m - Install Spectral CLI tool"
-	@echo ""
-	@echo "\033[1;33mOpenAPI Linting (Docker):\033[0m"
-	@echo "  \033[1;32mlint-openapi-docker\033[0m     - Lint both v1 and v2 OpenAPI specs with Docker"
-	@echo "  \033[1;32mlint-openapi-docker-v1\033[0m  - Lint DataDog API v1 OpenAPI spec with Docker"
-	@echo "  \033[1;32mlint-openapi-docker-v2\033[0m  - Lint DataDog API v2 OpenAPI spec with Docker"
 	@echo ""
 	@echo "\033[1;33mDependencies:\033[0m"
 	@echo "  \033[1;32mdeps\033[0m             - Install dependencies"
