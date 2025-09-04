@@ -115,18 +115,18 @@ ensure-binary:
 # Create mcp.json from template
 create-mcp-config:
 	@echo "Creating mcp.json from template..."
-	@if [ -z "$(DATADOG_API_KEY)" ]; then \
-		echo "Warning: DATADOG_API_KEY not set, using empty key"; \
-		DATADOG_API_KEY="" $(MAKE) _create-mcp-config; \
+	@if [ -z "$(DD_API_KEY)" ]; then \
+		echo "Warning: DD_API_KEY not set, using empty key"; \
+		DD_API_KEY="" $(MAKE) _create-mcp-config; \
 	else \
-		echo "Using DATADOG_API_KEY from environment"; \
+		echo "Using DD_API_KEY from environment"; \
 		$(MAKE) _create-mcp-config; \
 	fi
 
 # Internal target to create mcp.json
 _create-mcp-config:
 	@sed -e 's|path/to/bin/datadog-mcp-server|$(shell pwd)/$(BUILD_DIR)/$(BINARY_NAME)|g' \
-		 -e 's|"API_KEY": ""|"API_KEY": "$(DATADOG_API_KEY)"|g' \
+		 -e 's|"DD_API_KEY": ""|"DD_API_KEY": "$(DD_API_KEY)"|g' \
 		 mcp.json.tpl > mcp.json
 	@echo "mcp.json created with binary path: $(shell pwd)/$(BUILD_DIR)/$(BINARY_NAME)"
 
