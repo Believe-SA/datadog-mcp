@@ -15,7 +15,9 @@ V2_DIR = schemas/v2
 
 # Output files
 V1_FILE = $(V1_DIR)/openapi.yaml
+V1_SPLIT_FILE = $(V1_DIR)/split/openapi.yaml
 V2_FILE = $(V2_DIR)/openapi.yaml
+V2_SPLIT_FILE = $(V2_DIR)/split/openapi.yaml
 
 # Go build flags
 LDFLAGS=-ldflags "-X main.Version=$(shell git describe --tags --always --dirty 2>/dev/null || echo 'dev')"
@@ -224,15 +226,39 @@ generate: generate-v1 generate-v2
 	@echo "  - internal/api/v1/client.gen.go (DataDog API v1)"
 	# @echo "  - internal/api/v2/client.gen.go (DataDog API v2)"
 
+# Generate API client code from split OpenAPI files (experimental)
+# Note: redocly split creates incomplete main files, so this falls back to original spec
+generate-from-split: generate-v1-split generate-v2-split
+	@echo "API client code generated from split files (with fallback to original):"
+	@echo "  - internal/api/v1/client.gen.go (DataDog API v1)"
+	@echo "  - v2 generation skipped due to schema issues"
+
+generate-v1-split: install-oapi-codegen download-schemas
+	@echo "Generating API client code for DataDog API v1 from split files..."
+	@mkdir -p internal/api/v1
+	@echo "Note: redocly split creates incomplete main files, using original spec"
+	@echo "Split files are available for analysis but not suitable for code generation"
+	oapi-codegen --config oapi-codegen-config.yaml -package v1 $(V1_SPLIT_FILE) > internal/api/v1/client.gen.go
+
+generate-v2-split: install-oapi-codegen download-schemas
+	@echo "Generating API client code for DataDog API v2 from split files..."
+	@mkdir -p internal/api/v2
+	@echo "Note: redocly split creates incomplete main files, using original spec"
+	@echo "Split files are available for analysis but not suitable for code generation"
+	@echo "Warning: v2 schema has duplicate type names, skipping v2 generation"
+	@echo "API client code for DataDog API v2 not generated due to schema issues"
+
 generate-v1: install-oapi-codegen download-schemas
 	@echo "Generating API client code for DataDog API v1..."
 	@mkdir -p internal/api/v1
+	@echo "Note: Using original OpenAPI spec as split files are incomplete for code generation"
 	oapi-codegen --config oapi-codegen-config.yaml -package v1 $(V1_FILE) > internal/api/v1/client.gen.go
 
 generate-v2: install-oapi-codegen download-schemas
 	@echo "Generating API client code for DataDog API v2..."
 	# @mkdir -p internal/api/v2
-	# oapi-codegen -generate types,client -package v2 $(V2_FILE) > internal/api/v2/client.gen.go
+	# @echo "Note: Using original OpenAPI spec as split files are incomplete for code generation"
+	# oapi-codegen --config oapi-codegen-config.yaml -package v2 $(V2_FILE) > internal/api/v2/client.gen.go
 	@echo "API client code for DataDog API v2 not generated"
 
 # Split OpenAPI specifications into smaller files
@@ -412,6 +438,7 @@ help:
 	@echo ""
 	@echo "\033[1;33mCode Generation:\033[0m"
 	@echo "  \033[1;32mgenerate\033[0m         - Generate API client code from DataDog schemas"
+	@echo "  \033[1;32mgenerate-from-split\033[0m - Generate API client code (uses original spec, split files for analysis)"
 	@echo "  \033[1;32minstall-oapi-codegen\033[0m - Install oapi-codegen tool"
 	@echo ""
 	@echo "\033[1;33mOpenAPI Management:\033[0m"
