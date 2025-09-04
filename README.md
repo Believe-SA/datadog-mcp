@@ -63,6 +63,7 @@ DataDog is a leading observability platform that provides:
 - **[Available Tools](docs/tools.md)** - Complete list of implementable DataDog tools
 - **[Test Documentation](docs/tests.md)** - Test coverage and implementation details
 - **[OpenAPI Splitting](docs/openapi-splitting.md)** - How to split large OpenAPI specifications
+- **[Spectral Linting](docs/spectral-linting.md)** - OpenAPI specification validation and linting
 
 ## 🛠️ Available Tools
 
@@ -93,16 +94,20 @@ make generate
 # Split OpenAPI specifications
 make split
 
+# Lint OpenAPI specifications
+make lint-openapi
+
 # Build and test
 make build
 ```
 
 ### OpenAPI Management
 
-The project includes tools for managing large OpenAPI specifications:
+The project includes comprehensive tools for managing OpenAPI specifications:
 
 - **Split Specifications**: Break down large OpenAPI files into smaller, manageable pieces
+- **Spectral Linting**: Validate OpenAPI specifications with custom rules and best practices
 - **Code Generation**: Generate Go client code from OpenAPI specifications
 - **Version Support**: Separate handling for DataDog API v1 and v2
 
-See [OpenAPI Splitting Guide](docs/openapi-splitting.md) for detailed usage.
+See [OpenAPI Splitting Guide](docs/openapi-splitting.md) and [Spectral Linting Guide](docs/spectral-linting.md) for detailed usage.

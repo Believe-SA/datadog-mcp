@@ -198,7 +198,7 @@ lint: install-go-tools
 	fi
 
 # Install all development tools
-install-dev-tools: install-go-tools install-oapi-codegen install-redocly
+install-dev-tools: install-go-tools install-oapi-codegen install-redocly install-spectral
 	@echo "✅ All development tools installed"
 
 # Install oapi-codegen tool
@@ -211,6 +211,12 @@ install-redocly:
 	@echo "Installing redocly CLI tool..."
 	npm install -g @redocly/cli@latest
 	@echo "✅ redocly CLI installed"
+
+# Install Spectral CLI tool
+install-spectral:
+	@echo "Installing Spectral CLI tool..."
+	npm install -g @stoplight/spectral-cli@latest
+	@echo "✅ Spectral CLI installed"
 
 # Generate API client code from DataDog schemas
 generate: generate-v1 generate-v2
@@ -248,6 +254,53 @@ split-v2: install-redocly
 	@mkdir -p schemas/v2/split
 	redocly split $(V2_FILE) --outDir schemas/v2/split/
 	@echo "✅ DataDog API v2 OpenAPI split completed"
+
+# Lint OpenAPI specifications with Spectral
+lint-openapi: lint-openapi-v1 lint-openapi-v2
+	@echo "OpenAPI specifications linted:"
+	@echo "  - schemas/v1/openapi.yaml (DataDog API v1)"
+	@echo "  - schemas/v2/openapi.yaml (DataDog API v2)"
+
+# Lint DataDog API v1 OpenAPI specification
+lint-openapi-v1: install-spectral
+	@echo "Linting DataDog API v1 OpenAPI specification..."
+	spectral lint $(V1_FILE) --ruleset .spectral.yml
+	@echo "✅ DataDog API v1 OpenAPI linting completed"
+
+# Lint DataDog API v2 OpenAPI specification
+lint-openapi-v2: install-spectral
+	@echo "Linting DataDog API v2 OpenAPI specification..."
+	spectral lint $(V2_FILE) --ruleset .spectral.yml
+	@echo "✅ DataDog API v2 OpenAPI linting completed"
+
+# Lint specific OpenAPI file
+lint-openapi-file: install-spectral
+	@if [ -z "$(FILE)" ]; then \
+		echo "Error: FILE parameter is required"; \
+		echo "Usage: make lint-openapi-file FILE=path/to/openapi.yaml"; \
+		exit 1; \
+	fi
+	@echo "Linting OpenAPI file: $(FILE)"
+	spectral lint $(FILE) --ruleset .spectral.yml
+	@echo "✅ OpenAPI file linting completed"
+
+# Lint OpenAPI specifications using Docker (alternative approach)
+lint-openapi-docker: lint-openapi-docker-v1 lint-openapi-docker-v2
+	@echo "OpenAPI specifications linted with Docker:"
+	@echo "  - schemas/v1/openapi.yaml (DataDog API v1)"
+	@echo "  - schemas/v2/openapi.yaml (DataDog API v2)"
+
+# Lint DataDog API v1 OpenAPI specification using Docker
+lint-openapi-docker-v1:
+	@echo "Linting DataDog API v1 OpenAPI specification with Docker..."
+	docker run --rm -v $(PWD):/workspace stoplight/spectral:latest lint /workspace/schemas/v1/openapi.yaml --ruleset /workspace/.spectral.yml
+	@echo "✅ DataDog API v1 OpenAPI Docker linting completed"
+
+# Lint DataDog API v2 OpenAPI specification using Docker
+lint-openapi-docker-v2:
+	@echo "Linting DataDog API v2 OpenAPI specification with Docker..."
+	docker run --rm -v $(PWD):/workspace stoplight/spectral:latest lint /workspace/schemas/v2/openapi.yaml --ruleset /workspace/.spectral.yml
+	@echo "✅ DataDog API v2 OpenAPI Docker linting completed"
 
 # Build Docker image
 docker-build:
@@ -383,6 +436,18 @@ help:
 	@echo "  \033[1;32msplit-v1\033[0m         - Split DataDog API v1 OpenAPI spec"
 	@echo "  \033[1;32msplit-v2\033[0m         - Split DataDog API v2 OpenAPI spec"
 	@echo "  \033[1;32minstall-redocly\033[0m  - Install redocly CLI tool"
+	@echo ""
+	@echo "\033[1;33mOpenAPI Linting:\033[0m"
+	@echo "  \033[1;32mlint-openapi\033[0m     - Lint both v1 and v2 OpenAPI specs"
+	@echo "  \033[1;32mlint-openapi-v1\033[0m  - Lint DataDog API v1 OpenAPI spec"
+	@echo "  \033[1;32mlint-openapi-v2\033[0m  - Lint DataDog API v2 OpenAPI spec"
+	@echo "  \033[1;32mlint-openapi-file\033[0m- Lint specific OpenAPI file (FILE=path)"
+	@echo "  \033[1;32minstall-spectral\033[0m - Install Spectral CLI tool"
+	@echo ""
+	@echo "\033[1;33mOpenAPI Linting (Docker):\033[0m"
+	@echo "  \033[1;32mlint-openapi-docker\033[0m     - Lint both v1 and v2 OpenAPI specs with Docker"
+	@echo "  \033[1;32mlint-openapi-docker-v1\033[0m  - Lint DataDog API v1 OpenAPI spec with Docker"
+	@echo "  \033[1;32mlint-openapi-docker-v2\033[0m  - Lint DataDog API v2 OpenAPI spec with Docker"
 	@echo ""
 	@echo "\033[1;33mDependencies:\033[0m"
 	@echo "  \033[1;32mdeps\033[0m             - Install dependencies"
