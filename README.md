@@ -111,3 +111,7 @@ The project includes comprehensive tools for managing OpenAPI specifications:
 - **Version Support**: Separate handling for DataDog API v1 and v2
 
 See [OpenAPI Splitting Guide](docs/openapi-splitting.md) and [Spectral Linting Guide](docs/spectral-linting.md) for detailed usage.
+
+## 📚 Resources
+
+- [Model Context Protocol Introduction (Stytch Blog)](https://stytch.com/blog/model-context-protocol-introduction/)
