@@ -206,13 +206,17 @@ gitleaks: install-gitleaks
 	@echo "✅ gitleaks scan completed"
 
 # Install all development tools
-install-dev-tools: install-go-tools install-oapi-codegen install-redocly install-spectral install-gitleaks
+install-dev-tools: install-go-tools install-oapi-codegen install-openapi-generator install-redocly install-spectral install-gitleaks
 	@echo "✅ All development tools installed"
 
 # Install oapi-codegen tool
 install-oapi-codegen:
 	@echo "Installing oapi-codegen tool..."
 	go install github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen@latest
+
+# Install OpenAPI Generator tool
+install-openapi-generator:
+	@echo "OpenAPI Generator will be used via npx (no installation needed)"
 
 # Install redocly CLI tool
 install-redocly:
@@ -245,33 +249,62 @@ generate-from-split: generate-v1-split generate-v2-split
 	@echo "  - internal/api/v1/client.gen.go (DataDog API v1)"
 	@echo "  - v2 generation skipped due to schema issues"
 
-generate-v1-split: install-oapi-codegen download-schemas
-	@echo "Generating API client code for DataDog API v1 from split files..."
+generate-v1-split: install-openapi-generator download-schemas
+	@echo "Generating API client code for DataDog API v1 from split files using OpenAPI Generator..."
 	@mkdir -p internal/api/v1
-	@echo "Note: redocly split creates incomplete main files, using original spec"
-	@echo "Split files are available for analysis but not suitable for code generation"
-	oapi-codegen --config oapi-codegen-config.yaml -package v1 $(V1_SPLIT_FILE) > internal/api/v1/client.gen.go
+	@echo "Note: OpenAPI Generator can handle split files with $ref references"
+	@if [ -f "$(V1_SPLIT_FILE)" ]; then \
+		npx @openapitools/openapi-generator-cli generate \
+			-i $(V1_SPLIT_FILE) \
+			-g go \
+			-o internal/api/v1 \
+			--package-name v1 \
+			--additional-properties=packageName=v1,packageVersion=1.0.0,packageUrl=github.com/chussenot/datadog-mcp/internal/api/v1; \
+		echo "✅ DataDog API v1 client generated from split files"; \
+	else \
+		echo "Split file not found, falling back to original spec"; \
+		npx @openapitools/openapi-generator-cli generate \
+			-i $(V1_FILE) \
+			-g go \
+			-o internal/api/v1 \
+			--package-name v1 \
+			--additional-properties=packageName=v1,packageVersion=1.0.0,packageUrl=github.com/chussenot/datadog-mcp/internal/api/v1; \
+		echo "✅ DataDog API v1 client generated from original spec"; \
+	fi
 
-generate-v2-split: install-oapi-codegen download-schemas
-	@echo "Generating API client code for DataDog API v2 from split files..."
+generate-v2-split: install-openapi-generator download-schemas split-v2
+	@echo "Generating API client code for DataDog API v2 from split files using OpenAPI Generator..."
 	@mkdir -p internal/api/v2
-	@echo "Note: redocly split creates incomplete main files, using original spec"
-	@echo "Split files are available for analysis but not suitable for code generation"
-	@echo "Warning: v2 schema has duplicate type names, skipping v2 generation"
-	@echo "API client code for DataDog API v2 not generated due to schema issues"
+	@echo "Note: OpenAPI Generator can handle split files with $ref references"
+	npx @openapitools/openapi-generator-cli generate \
+		-i $(V2_SPLIT_FILE) \
+		-g go \
+		-o internal/api/v2 \
+		--package-name v2 \
+		--additional-properties=packageName=v2,packageVersion=1.0.0,packageUrl=github.com/chussenot/datadog-mcp/internal/api/v2
+	@echo "✅ DataDog API v2 client generated from split files"
 
-generate-v1: install-oapi-codegen download-schemas
-	@echo "Generating API client code for DataDog API v1..."
+generate-v1: install-openapi-generator download-schemas
+	@echo "Generating API client code for DataDog API v1 using OpenAPI Generator..."
 	@mkdir -p internal/api/v1
-	@echo "Note: Using original OpenAPI spec as split files are incomplete for code generation"
-	oapi-codegen --config oapi-codegen-config.yaml -package v1 $(V1_FILE) > internal/api/v1/client.gen.go
+	npx @openapitools/openapi-generator-cli generate \
+		-i $(V1_FILE) \
+		-g go \
+		-o internal/api/v1 \
+		--package-name v1 \
+		--additional-properties=packageName=v1,packageVersion=1.0.0,packageUrl=github.com/chussenot/datadog-mcp/internal/api/v1
+	@echo "✅ DataDog API v1 client generated"
 
-generate-v2: install-oapi-codegen download-schemas
-	@echo "Generating API client code for DataDog API v2..."
-	# @mkdir -p internal/api/v2
-	# @echo "Note: Using original OpenAPI spec as split files are incomplete for code generation"
-	# oapi-codegen --config oapi-codegen-config.yaml -package v2 $(V2_FILE) > internal/api/v2/client.gen.go
-	@echo "API client code for DataDog API v2 not generated"
+generate-v2: install-openapi-generator download-schemas
+	@echo "Generating API client code for DataDog API v2 using OpenAPI Generator..."
+	@mkdir -p internal/api/v2
+	npx @openapitools/openapi-generator-cli generate \
+		-i $(V2_FILE) \
+		-g go \
+		-o internal/api/v2 \
+		--package-name v2 \
+		--additional-properties=packageName=v2,packageVersion=1.0.0,packageUrl=github.com/chussenot/datadog-mcp/internal/api/v2
+	@echo "✅ DataDog API v2 client generated"
 
 # Split OpenAPI specifications into smaller files
 split: split-v1 split-v2
@@ -452,8 +485,9 @@ help:
 	@echo ""
 	@echo "\033[1;33mCode Generation:\033[0m"
 	@echo "  \033[1;32mgenerate\033[0m         - Generate API client code from DataDog schemas"
-	@echo "  \033[1;32mgenerate-from-split\033[0m - Generate API client code (uses original spec, split files for analysis)"
+	@echo "  \033[1;32mgenerate-from-split\033[0m - Generate API client code from split files"
 	@echo "  \033[1;32minstall-oapi-codegen\033[0m - Install oapi-codegen tool"
+	@echo "  \033[1;32minstall-openapi-generator\033[0m - Install OpenAPI Generator tool"
 	@echo ""
 	@echo "\033[1;33mOpenAPI Management:\033[0m"
 	@echo "  \033[1;32msplit\033[0m            - Split OpenAPI specs into smaller files"

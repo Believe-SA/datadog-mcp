@@ -1,0 +1,17 @@
+# MetricIntakeType
+
+## Enum
+
+
+* `UNSPECIFIED` (value: `0`)
+
+* `COUNT` (value: `1`)
+
+* `RATE` (value: `2`)
+
+* `GAUGE` (value: `3`)
+
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
