@@ -22,7 +22,7 @@ V2_SPLIT_FILE = $(V2_DIR)/split/openapi.yaml
 # Go build flags
 LDFLAGS=-ldflags "-X main.Version=$(shell git describe --tags --always --dirty 2>/dev/null || echo 'dev')"
 
-.PHONY: all download-schemas build clean test run help
+.PHONY: all download-schemas build clean test run help gitleaks install-gitleaks
 
 # Default target
 all: help
@@ -199,8 +199,14 @@ lint: install-go-tools
 		echo "✅ Basic linting completed"; \
 	fi
 
+# Run gitleaks to detect secrets
+gitleaks: install-gitleaks
+	@echo "Running gitleaks to detect secrets..."
+	gitleaks detect -v -s . --config gitleaks.toml
+	@echo "✅ gitleaks scan completed"
+
 # Install all development tools
-install-dev-tools: install-go-tools install-oapi-codegen install-redocly install-spectral
+install-dev-tools: install-go-tools install-oapi-codegen install-redocly install-spectral install-gitleaks
 	@echo "✅ All development tools installed"
 
 # Install oapi-codegen tool
@@ -219,6 +225,12 @@ install-spectral:
 	@echo "Installing Spectral CLI tool..."
 	npm install -g @stoplight/spectral-cli@latest
 	@echo "✅ Spectral CLI installed"
+
+# Install gitleaks tool
+install-gitleaks:
+	@echo "Installing gitleaks tool..."
+	go install github.com/zricethezav/gitleaks/v8@latest
+	@echo "✅ gitleaks installed"
 
 # Generate API client code from DataDog schemas
 generate: generate-v1 generate-v2
@@ -433,7 +445,9 @@ help:
 	@echo "\033[1;33mCode Quality:\033[0m"
 	@echo "  \033[1;32mfmt\033[0m              - Format code"
 	@echo "  \033[1;32mlint\033[0m             - Lint code"
+	@echo "  \033[1;32mgitleaks\033[0m         - Run gitleaks to detect secrets"
 	@echo "  \033[1;32minstall-go-tools\033[0m - Install Go linting tools"
+	@echo "  \033[1;32minstall-gitleaks\033[0m - Install gitleaks tool"
 	@echo "  \033[1;32minstall-dev-tools\033[0m- Install all development tools"
 	@echo ""
 	@echo "\033[1;33mCode Generation:\033[0m"
