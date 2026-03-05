@@ -205,7 +205,7 @@ jobs:
         go-version: ${{ env.GO_VERSION }}
 
     - name: Download build artifacts
-      uses: actions/download-artifact@v4
+      uses: actions/download-artifact@v8
       with:
         name: build-artifacts
         path: bin/
