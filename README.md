@@ -1,5 +1,10 @@
 # DataDog MCP Server
 
+[![CI](https://github.com/chussenot/datadog-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/chussenot/datadog-mcp/actions/workflows/ci.yml)
+[![Release](https://github.com/chussenot/datadog-mcp/actions/workflows/release.yml/badge.svg)](https://github.com/chussenot/datadog-mcp/actions/workflows/release.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/chussenot/datadog-mcp)](https://goreportcard.com/report/github.com/chussenot/datadog-mcp)
+[![codecov](https://codecov.io/gh/chussenot/datadog-mcp/branch/main/graph/badge.svg)](https://codecov.io/gh/chussenot/datadog-mcp)
+
 A Model Context Protocol (MCP) server that provides AI assistants with direct access to DataDog's observability platform through a standardized interface.
 
 ## 🎯 Purpose
@@ -64,6 +69,7 @@ DataDog is a leading observability platform that provides:
 - **[Test Documentation](docs/tests.md)** - Test coverage and implementation details
 - **[OpenAPI Splitting](docs/openapi-splitting.md)** - How to split large OpenAPI specifications
 - **[Spectral Linting](docs/spectral-linting.md)** - OpenAPI specification validation and linting
+- **[GitHub Actions](docs/github-actions.md)** - CI/CD pipeline documentation
 
 ## 🛠️ Available Tools
 
